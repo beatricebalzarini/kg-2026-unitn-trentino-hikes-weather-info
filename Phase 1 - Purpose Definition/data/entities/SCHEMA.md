@@ -8,25 +8,29 @@ Every row of a file has the same fields in the same order; `null` = not applicab
 
 | File | EType | Entities | Fields | Built from (`data/clean/`) |
 |---|---|---|---|---|
-| `routes.json` | Route | 1757 | 46 | trails, mtb, foot_routes, via_ferrata |
-| `segments.json` | Segment | 26047 | 17 | ways |
-| `landmarks.json` | Landmark | 9523 | 21 | landmarks, lakes, glaciers, cultural_landmarks |
-| `hospitality.json` | Hospitality | 5698 | 40 | huts (alpine and wilderness huts), accommodations, food_drink |
-| `facilities.json` | Facility | 6026 | 18 | water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters) |
-| `transport.json` | Transport | 3985 | 20 | transport_stops, aerialways |
+| `routes.json` | Route | 1757 | 41 | trails, mtb, foot_routes, via_ferrata |
+| `segments.json` | Segment | 26047 | 14 | ways |
+| `landmarks.json` | Landmark | 9523 | 16 | landmarks, lakes, glaciers, cultural_landmarks |
+| `hospitality.json` | Hospitality | 5698 | 19 | huts (alpine and wilderness huts), accommodations, food_drink |
+| `facilities.json` | Facility | 6026 | 15 | water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters) |
+| `transport.json` | Transport | 3985 | 17 | transport_stops, aerialways |
 | `municipalities.json` | Municipality | 166 | 13 | municipalities |
 | `province.json` | Province | 1 | 13 | province |
-| **total** | | **53203** | | |
+| `weather_points.json` | WeatherPoint | 166 | 7 | municipalities + DEM (fetch_weather.py) |
+| `weather_observations.json` | WeatherObservation | 124334 | 19 | Open-Meteo Historical Forecast API (fetch_weather.py, build_weather.py) |
+| **total** | | **177703** | | |
 
 ## References between files
 
 | From | To | Relationship |
 |---|---|---|
 | `routes.segment_ids` | `segments.id` | hasSegment (in the data) |
-| `routes.guidepost_ids` | `facilities.id` | passesBy, guideposts (in the data; 417 of 506 references are in facilities) |
 | `landmarks.municipalities_istat` | `municipalities.id` | locatedIn |
 | `hospitality / facilities / transport.municipality_istat` | `municipalities.id` | locatedIn |
 | `municipalities.province_id` | `province.id` | partOf |
+| `weather_points.municipality_istat / weather_observations.municipality_istat` | `municipalities.id` | the weather of a municipality |
+| `weather_observations.weather_point_id` | `weather_points.id` | observed at |
+| `routes ↔ weather` | `–` | via the municipality of the route (start/end or municipalities touched); to be computed (Phase 4) |
 | `routes ↔ landmarks / facilities / hospitality / transport / municipalities` | `–` | passesBy, nearTo, startsNear, crosses: spatial joins, to be computed (Phase 4) |
 | `transport (lift line) ↔ transport (lift station)` | `–` | hasStation: spatial join, to be computed |
 
@@ -52,7 +56,6 @@ A path that can be followed from start to end. Built from: trails, mtb, foot_rou
 | `reg_ref` | string | 62% | e.g. `E420A` | SAT cadastre code (E/O + number) |
 | `from` | string | 74% | e.g. `Le Laste (bivio 420)` | start place (text) |
 | `to` | string | 74% | e.g. `Trincee (bivio 403)` | end place (text) |
-| `description` | string | 5% | e.g. `Tratto interessato anche dalla Via Claudia Augusta` | OSM description |
 | `operator` | list | 78% | e.g. `["SAT"]` | list of operators, normalized (SAT, CAI, AVS, Trentino Trasporti, ...) |
 | `cai_scale` | string | 68% | `E` 865, `EE` 215, `EEA` 77, `T` 40 | CAI hiking difficulty: T, E, EE, EEA |
 | `ferrata_grade` | string | 4% | `D` 25, `PD` 25, `F` 17, `MD` 3 | grade of an EEA trail: F, PD, MD, D |
@@ -82,13 +85,9 @@ A path that can be followed from start to end. Built from: trails, mtb, foot_rou
 | `start` | object | 100% | e.g. `{"lat": 46.0903539, "lon": 11.1732962}` | start point {lat, lon} |
 | `end` | object | 100% | e.g. `{"lat": 46.0951284, "lon": 11.1715194}` | end point {lat, lon} |
 | `segment_ids` | list | 100% | e.g. `["way/27643821", "way/490020975", "way/490020976", "way/2764…` | ids of the segments, in order (→ segments.id): relation hasSegment |
-| `guidepost_ids` | list | 12% | e.g. `["node/14240816007", "node/14240816009", "node/437381164", "…` | ids of the guideposts of the route (→ facilities.id, when present) |
 | `province_rule` | string | 100% | `endpoint` 1742, `length_50` 15 | why it is in Trentino: `endpoint` (starts/ends inside) or `length_50` (≥ 50% inside) |
-| `osm_relation_id` | string | 0% | `relation/6323454` 1, `relation/13281842` 1, `relation/18248702` 1 | OSM relation of a rebuilt via ferrata |
-| `name_variants` | list | 0% | e.g. `["Via Ferrata Crepa Neigra", "Via Ferrata Crepa Neigra - Var…` | spellings merged into one via ferrata |
 | `wikidata` | string | 2% | e.g. `Q106283413` | Wikidata QID, for external linking |
 | `source_dataset` | string | 100% | `trails.json` 1585, `mtb.json` 134, `via_ferrata_routes.json` 26, `stroller.json` 12 | the raw OSM export the entity comes from (in `data/`) |
-| `merged_osm_ids` | null | 0% | – | other OSM objects merged into this entity (the same real object mapped more than once): list of `{osm_id, file}`, `file` = cleaned file in `data/clean/` where it was |
 
 ## Segment — `segments.json` (26047)
 
@@ -98,19 +97,16 @@ One stretch of a route (an OSM way), shared by the routes it belongs to. Built f
 |---|---|---|---|---|
 | `id` | string | 100% | e.g. `way/4699598` | identifying attribute: `{osm type}/{osm id}` (e.g. `way/123`); ISTAT code for municipalities and the province; `via_ferrata/<slug>` for via ferrata rebuilt from several ways. It becomes the entity URI |
 | `highway` | string | 100% | e.g. `path` | OSM way type (path, track, residential, steps, via_ferrata, ...) |
-| `aerialway` | string | 0% | `gondola` 8, `chair_lift` 4, `cable_car` 1 | lift type, when the segment is a lift |
 | `length_m` | float | 100% | 0.2 – 7539.5 | length computed from the geometry |
 | `surface` | string | 63% | e.g. `fine_gravel` | OSM surface (only from the tag) |
 | `surface_class` | string | 100% | `unpaved` 14263, `paved` 11705 | `paved` / `unpaved` |
 | `surface_source` | string | 100% | `tag` 16297, `inferred_highway` 6888, `inferred_tracktype` 2783 | `tag`, `inferred_highway`, `inferred_tracktype` |
 | `smoothness` | int | 9% | `2` 817, `1` 435, `3` 425, `4` 296, `5` 139, `6` 98, `7` 31, `8` 28 | 1 (excellent) – 8 (impassable) |
-| `incline_pct` | float | 2% | 0.0 – 80.0 | absolute slope in % (numeric tags only) |
 | `width_m` | float | 8% | 0.2 – 12.5 | width in metres |
 | `sac_scale` | int | 27% | `2` 3729, `1` 2146, `3` 756, `4` 217, `5` 88, `6` 54, `0` 17 | SAC hiking difficulty 0–6 |
 | `mtb_scale` | int | 16% | `0` 1570, `1` 1150, `2` 833, `3` 380, `4` 99, `5` 37, `6` 22 | MTB difficulty 0–6 |
 | `bicycle_allowed` | boolean | 23% | `True` 5068, `False` 987 | bicycles allowed |
 | `wheelchair` | string | 1% | `no` 178, `yes` 123, `limited` 14 | `yes` / `limited` / `no` (OSM tag) |
-| `stroller` | boolean | 0% | `True` 33, `False` 11 | stroller tag (rare) |
 | `via_ferrata_scale` | string | 1% | `2` 49, `3` 36, `1` 28, `1+` 21, `4` 14, `0` 11, `3-` 8, `2+` 7, `5` 3, `3+` 2, `6` 1, `4+` 1 | via ferrata difficulty |
 | `source_dataset` | string | 100% | `ways.json` 20201, `full_stroller_mtb.json` 5797, `via_ferrata_routes.json` 49 | the raw OSM export the entity comes from (in `data/`) |
 
@@ -126,13 +122,9 @@ A natural or cultural point of interest that a route reaches or passes by. Built
 | `name_osm` | string | 54% | e.g. `Cascata Zambel` | the OSM `name` tag, when there is one |
 | `category` | string | 100% | e.g. `viewpoint` | the subtype of the entity (see the values) |
 | `landmark_type` | string | 100% | `cultural` 4910, `natural` 4613 | `natural` or `cultural` |
-| `subtype` | string | 0% | e.g. `prison` | finer type inside the category |
 | `mountain_pass` | boolean | 4% | `True` 354 | the saddle is a mountain pass |
 | `area_km2` | float | 2% | 0.0 – 367.1768 | area (lakes, glaciers) |
 | `area_inside_pct` | float | 2% | 0.0 – 100.0 | % of the area inside Trentino (lakes, glaciers) |
-| `swimming` | boolean | 0% | `False` 4 | swimming allowed (lakes) |
-| `fishing` | string | 0% | `no` 3, `license` 2 | `yes` / `no` / `license` (lakes) |
-| `boat` | boolean | 0% | `True` 3, `False` 2 | boats allowed (lakes) |
 | `ele_m` | int | 100% | 64 – 3757 | elevation in metres |
 | `ele_source` | string | 100% | `dem` 6830, `tag` 2693 | `tag` (OSM), `dem` (Copernicus DEM GLO-30, see `dem.md`); routes: `tag+dem` when some of the ele_* fields are tags and the others DEM |
 | `lat` | float | 100% | 45.673151 – 46.5314225 | latitude (WGS84) of the representative point |
@@ -140,7 +132,6 @@ A natural or cultural point of interest that a route reaches or passes by. Built
 | `municipalities_istat` | list | 100% | e.g. `["022139"]` | ISTAT codes of the Trentino municipalities touched (→ municipalities.id); a lake can touch several |
 | `wikidata` | string | 16% | e.g. `Q110455128` | Wikidata QID, for external linking |
 | `source_dataset` | string | 100% | `mixed_pois.json` 4910, `huts_landmarks.json` 4386, `lakes_geom.json` 227 | the raw OSM export the entity comes from (in `data/`) |
-| `merged_osm_ids` | list | 0% | e.g. `[{"osm_id": "node/2069757454", "file": "cultural_landmarks.j…` | other OSM objects merged into this entity (the same real object mapped more than once): list of `{osm_id, file}`, `file` = cleaned file in `data/clean/` where it was |
 
 ## Hospitality — `hospitality.json` (5698)
 
@@ -157,26 +148,6 @@ A place where one can eat and/or sleep. Built from: huts (alpine and wilderness 
 | `food_service` | boolean | 56% | `True` 3164 | one can eat there: true only if stated (restaurant category or a tag), else null = not verified |
 | `food_service_source` | string | 56% | `category` 2957, `tag` 166, `duplicate_food_drink` 41 | `category`, `tag`, `duplicate_food_drink` |
 | `cuisine` | list | 19% | e.g. `["regional"]` | list of cuisines |
-| `capacity` | int | 2% | 0 – 130 | number of places/beds |
-| `capacity_source` | string | 2% | `capacity` 85, `beds` 24 | `capacity` or `beds` tag |
-| `stars` | int | 9% | `3` 369, `4` 112, `2` 44, `1` 7, `5` 5 | hotel stars (integer) |
-| `rooms` | int | 1% | 0 – 62 | number of rooms |
-| `winter_room` | boolean | 1% | `True` 28, `False` 6 | hut with a winter room |
-| `capacity_pitches` | int | 0% | 11 – 227 | camp site pitches |
-| `tents` | boolean | 1% | `True` 81, `False` 1 | camp site: tents |
-| `caravans` | boolean | 1% | `True` 83, `False` 2 | camp site: caravans |
-| `motorhome` | boolean | 1% | `True` 67 | camp site: motorhomes |
-| `opening_hours` | string | 15% | e.g. `Jun-Sep` | OSM opening hours (free syntax) |
-| `fee` | boolean | 1% | `False` 42, `True` 8 | fee required (huts) |
-| `wheelchair` | string | 9% | `yes` 375, `limited` 88, `no` 62 | `yes` / `limited` / `no` (OSM tag) |
-| `dog` | boolean | 1% | `True` 61, `False` 3 | dogs allowed |
-| `internet_access` | boolean | 6% | `True` 319, `False` 13 | internet available |
-| `outdoor_seating` | boolean | 13% | `True` 648, `False` 118 | outdoor seating |
-| `takeaway` | string | 3% | `yes` 148, `no` 20, `only` 15 | `yes` / `no` / `only` |
-| `diet_vegetarian` | string | 2% | `yes` 129, `no` 7, `only` 2 | `yes` / `no` / `limited` / `only` |
-| `diet_vegan` | string | 2% | `yes` 69, `no` 22, `limited` 4, `only` 3 | `yes` / `no` / `limited` / `only` |
-| `diet_gluten_free` | string | 1% | `yes` 21, `limited` 3, `no` 3, `only` 2 | `yes` / `no` / `limited` / `only` |
-| `operator` | list | 4% | e.g. `["SAT"]` | list of operators, normalized (SAT, CAI, AVS, Trentino Trasporti, ...) |
 | `phone` | list | 34% | e.g. `["+393453094967"]` | list of phone numbers (+39...) |
 | `email` | string | 18% | e.g. `rifugiodonziopisoni@gmail.com` | e-mail |
 | `website` | string | 29% | e.g. `https://www.rifugiopetina.it` | website |
@@ -187,7 +158,6 @@ A place where one can eat and/or sleep. Built from: huts (alpine and wilderness 
 | `municipality_istat` | string | 100% | e.g. `022245` | ISTAT code of the municipality containing the point (→ municipalities.id) |
 | `wikidata` | string | 3% | e.g. `Q2142849` | Wikidata QID, for external linking |
 | `source_dataset` | string | 100% | `amenities.json` 2957, `hotels.json` 1747, `accomodations.json` 600, `huts_landmarks.json` 394 | the raw OSM export the entity comes from (in `data/`) |
-| `merged_osm_ids` | list | 1% | e.g. `[{"osm_id": "way/151627477", "file": "food_drink.json"}]` | other OSM objects merged into this entity (the same real object mapped more than once): list of `{osm_id, file}`, `file` = cleaned file in `data/clean/` where it was |
 
 ## Facility — `facilities.json` (6026)
 
@@ -203,8 +173,6 @@ A service along the way. Built from: water_points, rest_areas, guideposts, touri
 | `subtype` | string | 72% | `drinking_water` 3926, `gazebo` 213, `office` 103, `picnic_shelter` 49, `fountain` 24, `sun_shelter` 2, `pavilion` 2, `visitor_centre` 2, `picnic_table` 1, `cabana` 1 | finer type inside the category |
 | `drinking` | boolean | 65% | `True` 3931, `False` 10 | drinkable water (water points) |
 | `on_kept_route` | boolean | 22% | `False` 935, `True` 417 | the guidepost belongs to a route of routes.json |
-| `capacity` | int | 0% | `6` 4, `4` 3, `7` 3, `12` 1, `10` 1, `0` 1, `3` 1 | number of places/beds |
-| `operator` | list | 0% | e.g. `["Sezione cacciatori Villalagarina"]` | list of operators, normalized (SAT, CAI, AVS, Trentino Trasporti, ...) |
 | `ele_m` | int | 100% | 64 – 2897 | elevation in metres |
 | `ele_source` | string | 100% | `dem` 5122, `tag` 904 | `tag` (OSM), `dem` (Copernicus DEM GLO-30, see `dem.md`); routes: `tag+dem` when some of the ele_* fields are tags and the others DEM |
 | `lat` | float | 100% | 45.6926359 – 46.5227642 | latitude (WGS84) of the representative point |
@@ -212,7 +180,6 @@ A service along the way. Built from: water_points, rest_areas, guideposts, touri
 | `municipality_istat` | string | 100% | e.g. `022172` | ISTAT code of the municipality containing the point (→ municipalities.id) |
 | `wikidata` | string | 0% | e.g. `Q21235056` | Wikidata QID, for external linking |
 | `source_dataset` | string | 100% | `mixed_pois.json` 5407, `huts_landmarks.json` 619 | the raw OSM export the entity comes from (in `data/`) |
-| `merged_osm_ids` | null | 0% | – | other OSM objects merged into this entity (the same real object mapped more than once): list of `{osm_id, file}`, `file` = cleaned file in `data/clean/` where it was |
 
 ## Transport — `transport.json` (3985)
 
@@ -226,11 +193,9 @@ Where one boards a means of transport, or a lift line. Built from: transport_sto
 | `name_osm` | string | 88% | e.g. `Brentonico- Fraz. Cazzano` | the OSM `name` tag, when there is one |
 | `category` | string | 100% | `bus_stop` 3122, `lift_station` 562, `chair_lift` 137, `train_station` 68, `gondola` 51, `bus_station` 27, `cable_car` 13, `lift_unknown` 3, `funicular_station` 2 | the subtype of the entity (see the values) |
 | `mode` | string | 100% | `bus` 3149, `aerialway` 766, `train` 68, `funicular` 2 | `bus`, `train`, `funicular`, `aerialway` |
-| `operator` | list | 13% | e.g. `["Trentino Trasporti"]` | list of operators, normalized (SAT, CAI, AVS, Trentino Trasporti, ...) |
 | `has_shelter` | boolean | 44% | `False` 1095, `True` 663 | the stop has a shelter |
 | `has_shelter_source` | string | 44% | `tag` 1717, `pending_bus_shelter` 41 | `tag` or `pending_bus_shelter` (matched shelter within 30 m) |
 | `wheelchair` | string | 8% | `yes` 280, `no` 33, `limited` 11 | `yes` / `limited` / `no` (OSM tag) |
-| `summer_access` | string | 3% | `no` 83, `both` 36, `exit` 2, `entry` 1 | lifts: usable in summer (`no`, `both`, `entry`, `exit`) |
 | `duration_min` | float | 2% | 1.17 – 15.0 | lift ride time (lift lines) |
 | `ele_m` | int | 100% | 67 – 3031 | elevation in metres |
 | `ele_source` | string | 100% | `dem` 3898, `tag` 87 | `tag` (OSM), `dem` (Copernicus DEM GLO-30, see `dem.md`); routes: `tag+dem` when some of the ele_* fields are tags and the others DEM |
@@ -239,7 +204,6 @@ Where one boards a means of transport, or a lift line. Built from: transport_sto
 | `municipality_istat` | string | 100% | e.g. `022025` | ISTAT code of the municipality containing the point (→ municipalities.id) |
 | `wikidata` | string | 2% | e.g. `Q3969434` | Wikidata QID, for external linking |
 | `source_dataset` | string | 100% | `public_transportation.json` 3985 | the raw OSM export the entity comes from (in `data/`) |
-| `merged_osm_ids` | list | 23% | e.g. `[{"osm_id": "node/10001326031", "file": "transport_stops.jso…` | other OSM objects merged into this entity (the same real object mapped more than once): list of `{osm_id, file}`, `file` = cleaned file in `data/clean/` where it was |
 
 ## Municipality — `municipalities.json` (166)
 
@@ -280,3 +244,43 @@ The Autonomous Province of Trento. Built from: province.
 | `bounds` | object | 100% | e.g. `{"minlat": 45.6728669, "minlon": 10.4522048, "maxlat": 46.53…` | bounding box |
 | `wikidata` | string | 100% | `Q16289` 1 | Wikidata QID, for external linking |
 | `source_dataset` | string | 100% | `province_boundaries.json` 1 | the raw OSM export the entity comes from (in `data/`) |
+
+## WeatherPoint — `weather_points.json` (166)
+
+The point of a municipality for which the weather is downloaded (centre of the municipality, representative elevation). Built from: municipalities + DEM (fetch_weather.py).
+
+| Field | Type | Filled | Values | Meaning |
+|---|---|---|---|---|
+| `id` | string | 100% | e.g. `weather_point/022001` | identifying attribute: `weather_point/{municipality ISTAT code}` (one point per municipality) |
+| `name` | string | 100% | e.g. `Weather point – Ala` | label; unnamed objects get a generated label `{type} – {municipality}` |
+| `category` | string | 100% | `municipality_point` 166 | the subtype of the entity (see the values) |
+| `municipality_istat` | string | 100% | e.g. `022001` | ISTAT code of the municipality containing the point (→ municipalities.id) |
+| `lat` | float | 100% | 45.733793 – 46.4768809 | latitude (WGS84) of the representative point |
+| `lon` | float | 100% | 10.5515367 – 11.9430584 | longitude (WGS84) of the representative point |
+| `ele_m` | int | 100% | 188 – 2426 | elevation passed to the API = median of the Copernicus DEM inside the municipality (it corrects the temperature only; source and licence of the weather values are in `weather_manifest.json`, not repeated in every row) |
+
+## WeatherObservation — `weather_observations.json` (124334)
+
+The weather of one municipality in one day (daily values + derived flags), 2024-11-01 → day of the run. Built from: Open-Meteo Historical Forecast API (fetch_weather.py, build_weather.py).
+
+| Field | Type | Filled | Values | Meaning |
+|---|---|---|---|---|
+| `id` | string | 100% | e.g. `weather_obs/022001_2024-11-01` | identifying attribute: `weather_obs/{municipality ISTAT code}_{date}` |
+| `name` | string | 100% | e.g. `Weather – Ala – 2024-11-01` | label; unnamed objects get a generated label `{type} – {municipality}` |
+| `category` | string | 100% | `daily_observation` 124334 | the subtype of the entity (see the values) |
+| `weather_point_id` | string | 100% | e.g. `weather_point/022001` | → weather_points.id |
+| `municipality_istat` | string | 100% | e.g. `022001` | ISTAT code of the municipality containing the point (→ municipalities.id) |
+| `date` | string | 100% | e.g. `2024-11-01` | day (Europe/Rome), `YYYY-MM-DD` |
+| `weather_code` | int | 100% | 0 – 99 | WMO code of the day (the most severe weather of the day) |
+| `temp_max_c` | float | 100% | -12.9 – 39.7 | maximum temperature (°C), at the point elevation |
+| `temp_min_c` | float | 100% | -16.5 – 25.2 | minimum temperature (°C), at the point elevation |
+| `precipitation_mm` | float | 100% | 0.0 – 158.8 | precipitation of the day (rain + melted snow), mm |
+| `snowfall_cm` | float | 100% | 0.0 – 27.23 | snowfall of the day, cm |
+| `sunshine_h` | float | 100% | 0.0 – 15.27 | hours of sun |
+| `sunshine_ratio` | float | 100% | 0.0 – 0.988 | sunshine / daylight duration (0–1) |
+| `snow_depth_max_m` | float | 100% | 0.0 – 1.68 | maximum snow depth of the day (m) -- of the model grid cell, not corrected for the elevation |
+| `precip_prev3_mm` | float | 100% | 0.0 – 192.0 | precipitation of the 3 previous days D-3..D-1 (mm) |
+| `dry` | boolean | 100% | `False` 87226, `True` 37108 | derived: < 1 mm today and in the 3 previous days, and no snow on the ground; null if an input is missing |
+| `good_weather` | boolean | 100% | `True` 71822, `False` 52512 | derived: < 1 mm, sun ≥ 60% of the daylight and no fog/thunderstorm/snow (WMO code); null if an input is missing |
+| `snow` | boolean | 100% | `False` 97152, `True` 27182 | derived: snow on the ground ≥ 2 cm or snowfall ≥ 0.5 cm; null if an input is missing |
+| `frost` | boolean | 100% | `False` 94840, `True` 29494 | derived: minimum temperature < 0 °C; null if an input is missing |

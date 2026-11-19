@@ -8,9 +8,10 @@ Uniform schema (same in every file, see data/entities/SCHEMA.md):
   - `id` first; `name`, `name_source`, `name_osm`, `category` next; position, municipality, provenance last;
   - every row of a file has the same fields in the same order (null when not applicable);
   - `name_source` vocabulary: name, name_stage, name_disambiguated, ref_from_to, ref, from_to, generated;
-  - `merged_osm_ids` = [{"osm_id", "file"}] of the other OSM objects merged into this entity (same structure
-    mapped several times, in the same cleaned file or in another one); `ele_source` = "tag" when `ele_m` is set;
-  - `source_dataset` = the raw OSM export the entity comes from.
+  - `ele_source` = "tag" when `ele_m` is set; `source_dataset` = the raw OSM export the entity comes from;
+  - fields that no competency question needs, or that are almost always empty, are NOT carried to the entity files
+    (field review, issue #10: `Phase 2 - Language Definition/field-review.md`). They stay in data/clean/, together with
+    `merged_osm_ids` / `duplicates` (the trace of the OSM objects merged into one entity), described in the .md files there.
 """
 import json
 import re
@@ -55,14 +56,6 @@ def name_fields(r):
     return {"name": r["name"], "name_source": src, "name_osm": osm}
 
 
-def merged(r, file):
-    """merged_osm_ids (same file, ids only) + duplicates (other files) -> [{"osm_id", "file"}]"""
-    own = r.get("osm_id") or r.get("id")
-    items = [{"osm_id": i, "file": f"{file}.json"} for i in (r.get("merged_osm_ids") or []) if i != own]
-    items += r.get("duplicates") or []
-    return items or None
-
-
 def ele(r, key="ele_m"):
     return {"ele_m": r.get(key), "ele_source": "tag" if r.get(key) is not None else None}
 
@@ -72,8 +65,7 @@ def point(r):
 
 
 def common_tail(r, file):
-    return {"wikidata": r.get("wikidata"), "source_dataset": r.get("source_dataset") or RAW[file],
-            "merged_osm_ids": merged(r, file)}
+    return {"wikidata": r.get("wikidata"), "source_dataset": r.get("source_dataset") or RAW[file]}
 
 
 def uniform(rows, order):
@@ -84,13 +76,12 @@ def uniform(rows, order):
 
 
 # =============================== ROUTE ===============================
-ROUTE_ORDER = ["id", "name", "name_source", "name_osm", "category", "ref", "reg_ref", "from", "to", "description",
+ROUTE_ORDER = ["id", "name", "name_source", "name_osm", "category", "ref", "reg_ref", "from", "to",
                "operator", "cai_scale", "ferrata_grade", "via_ferrata_scale", "via_ferrata_scale_source",
                "mtb_scale", "cai_scale_mtb", "sac_scale_max", "distance_km", "distance_source", "length_km",
                "duration_forward_min", "duration_backward_min", "ascent_m", "descent_m", "ele_from_m", "ele_to_m",
                "ele_max_m", "ele_min_m", "ele_source", "roundtrip", "roundtrip_source", "start", "end",
-               "segment_ids", "guidepost_ids", "province_rule", "osm_relation_id", "name_variants",
-               "wikidata", "source_dataset", "merged_osm_ids"]
+               "segment_ids", "province_rule", "wikidata", "source_dataset"]
 routes = []
 for file, cat in [("trails", "trail"), ("mtb", None), ("foot_routes", "foot"), ("via_ferrata", "via_ferrata")]:
     for r in load(file):
@@ -100,28 +91,28 @@ for file, cat in [("trails", "trail"), ("mtb", None), ("foot_routes", "foot"), (
             "id": r.get("osm_id") or r["id"], **name_fields(r), "category": cat or r["kind"],
             "distance_source": r.get("distance_source") or ("distance" if r.get("distance_km") is not None else None),
             "length_km": r["length_km_computed"], "ele_source": "tag" if has_ele else None,
-            "segment_ids": r["main_way_ids"], "guidepost_ids": r.get("guidepost_node_ids") or None,
+            "segment_ids": r["main_way_ids"],
             **common_tail(r, file),
         })
         routes.append(x)
 routes = uniform(routes, ROUTE_ORDER)
 
 # =============================== SEGMENT ===============================
-SEGMENT_ORDER = ["id", "highway", "aerialway", "length_m", "surface", "surface_class", "surface_source",
-                 "smoothness", "incline_pct", "width_m", "sac_scale", "mtb_scale", "bicycle_allowed",
-                 "wheelchair", "stroller", "via_ferrata_scale", "source_dataset"]
+SEGMENT_ORDER = ["id", "highway", "length_m", "surface", "surface_class", "surface_source",
+                 "smoothness", "width_m", "sac_scale", "mtb_scale", "bicycle_allowed",
+                 "wheelchair", "via_ferrata_scale", "source_dataset"]
 segments = []
 for r in load("ways"):
     x = {k: v for k, v in r.items() if k in SEGMENT_ORDER}
-    x.update({"id": r["osm_id"], "stroller": {"yes": True, "no": False}.get(r["stroller"])})
+    x.update({"id": r["osm_id"]})
     segments.append(x)
 segments = uniform(segments, SEGMENT_ORDER)
 
 # =============================== LANDMARK ===============================
-LANDMARK_ORDER = ["id", "name", "name_source", "name_osm", "category", "landmark_type", "subtype",
-                  "mountain_pass", "area_km2", "area_inside_pct", "swimming", "fishing", "boat",
+LANDMARK_ORDER = ["id", "name", "name_source", "name_osm", "category", "landmark_type",
+                  "mountain_pass", "area_km2", "area_inside_pct",
                   "ele_m", "ele_source", "lat", "lon", "municipalities_istat",
-                  "wikidata", "source_dataset", "merged_osm_ids"]
+                  "wikidata", "source_dataset"]
 landmarks = []
 for file, ltype, cat in [("landmarks", "natural", None), ("lakes", "natural", "lake"),
                          ("glaciers", "natural", "glacier"), ("cultural_landmarks", "cultural", None)]:
@@ -136,12 +127,9 @@ landmarks = uniform(landmarks, LANDMARK_ORDER)
 
 # =============================== HOSPITALITY ===============================
 HOSP_ORDER = ["id", "name", "name_source", "name_osm", "category", "overnight", "food_service",
-              "food_service_source", "cuisine", "capacity", "capacity_source", "stars", "rooms", "winter_room",
-              "capacity_pitches", "tents", "caravans", "motorhome", "opening_hours", "fee", "wheelchair", "dog",
-              "internet_access", "outdoor_seating", "takeaway", "diet_vegetarian", "diet_vegan",
-              "diet_gluten_free", "operator", "phone", "email", "website",
+              "food_service_source", "cuisine", "phone", "email", "website",
               "ele_m", "ele_source", "lat", "lon", "municipality_istat",
-              "wikidata", "source_dataset", "merged_osm_ids"]
+              "wikidata", "source_dataset"]
 hospitality, facilities = [], []
 for r in load("huts"):
     if r["category"] == "emergency_shelter":
@@ -164,12 +152,11 @@ hospitality = uniform(hospitality, HOSP_ORDER)
 
 # =============================== FACILITY ===============================
 FAC_ORDER = ["id", "name", "name_source", "name_osm", "category", "subtype", "drinking", "on_kept_route",
-             "capacity", "operator", "ele_m", "ele_source", "lat", "lon", "municipality_istat",
-             "wikidata", "source_dataset", "merged_osm_ids"]
+             "ele_m", "ele_source", "lat", "lon", "municipality_istat",
+             "wikidata", "source_dataset"]
 fac_rows = []
 for file, r in facilities:                                           # emergency shelters
-    fac_rows.append({"id": r["osm_id"], **name_fields(r), "category": "emergency_shelter", "capacity": r["capacity"],
-                     "operator": r["operator"], **ele(r), **point(r), "municipality_istat": r["municipality_istat"],
+    fac_rows.append({"id": r["osm_id"], **name_fields(r), "category": "emergency_shelter", **ele(r), **point(r), "municipality_istat": r["municipality_istat"],
                      **common_tail(r, file)})
 for file, cat in [("water_points", "water_point"), ("rest_areas", "rest_area"), ("guideposts", "guidepost"),
                   ("tourist_info", "tourist_info")]:
@@ -182,9 +169,9 @@ for file, cat in [("water_points", "water_point"), ("rest_areas", "rest_area"), 
 facilities = uniform(fac_rows, FAC_ORDER)
 
 # =============================== TRANSPORT ===============================
-TRANS_ORDER = ["id", "name", "name_source", "name_osm", "category", "mode", "operator", "has_shelter",
-               "has_shelter_source", "wheelchair", "summer_access", "duration_min",
-               "ele_m", "ele_source", "lat", "lon", "municipality_istat", "wikidata", "source_dataset", "merged_osm_ids"]
+TRANS_ORDER = ["id", "name", "name_source", "name_osm", "category", "mode", "has_shelter",
+               "has_shelter_source", "wheelchair", "duration_min",
+               "ele_m", "ele_source", "lat", "lon", "municipality_istat", "wikidata", "source_dataset"]
 STOP_CAT = {("bus", "stop"): "bus_stop", ("bus", "station"): "bus_station", ("train", "station"): "train_station",
             ("funicular", "station"): "funicular_station", ("aerialway", "station"): "lift_station"}
 transport = []
@@ -234,8 +221,6 @@ for name in ("hospitality", "facilities", "transport"):
     assert all(r["municipality_istat"] in istat for r in ENTITIES[name]), name
 assert all(set(r["municipalities_istat"]) <= istat for r in landmarks)
 assert set(province[0]["municipality_ids"]) == istat
-fac_ids = {f["id"] for f in facilities}
-refs = {g for r in routes for g in (r["guidepost_ids"] or [])}
 
 # =============================== write ===============================
 for name, rows in ENTITIES.items():
@@ -276,5 +261,4 @@ for name, rows in ENTITIES.items():
     cats = Counter(r.get("category") for r in rows) if "category" in rows[0] else {}
     print(f"{name:15} {len(rows):6}  fields: {len(rows[0]):2}  {dict(cats) if len(cats) <= 16 else f'{len(cats)} categories'}")
 print(f"{'TOTAL':15} {total:6}")
-print(f"route guidepost references found in facilities: {len(refs & fac_ids)} of {len(refs)}")
 print("written:", ", ".join(sorted(p.name for p in OUT.glob('*.json*'))))

@@ -1,0 +1,59 @@
+{
+ "source": "Open-Meteo Historical Forecast API (CC BY 4.0), https://open-meteo.com",
+ "api": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+ "api_note": "archived model runs (historical forecast), taken as true; Open-Meteo chooses the model by date (best_match); not a measurement, not a reanalysis",
+ "timezone": "Europe/Rome",
+ "period_start": "2024-11-01",
+ "period_end": "2026-11-19",
+ "preload_days_for_prev3": 3,
+ "fetched_on": "2026-11-19",
+ "weather_points": 166,
+ "observations": 124334,
+ "flags": {
+  "dry": {
+   "true": 37108,
+   "false": 87226,
+   "null": 0
+  },
+  "good_weather": {
+   "true": 71822,
+   "false": 52512,
+   "null": 0
+  },
+  "snow": {
+   "true": 27182,
+   "false": 97152,
+   "null": 0
+  },
+  "frost": {
+   "true": 29494,
+   "false": 94840,
+   "null": 0
+  }
+ },
+ "rules": "weather_rules.py (R2)",
+ "thresholds": {
+  "DRY_MM": 1.0,
+  "GOOD_PRECIP_MM": 1.0,
+  "GOOD_SUN_RATIO": 0.6,
+  "SNOW_DEPTH_M": 0.02,
+  "SNOWFALL_CM": 0.5,
+  "FROST_TMIN_C": 0.0,
+  "PREV_DAYS": 3,
+  "BAD_CODES": [
+   45,
+   48,
+   71,
+   73,
+   75,
+   77,
+   85,
+   86,
+   95,
+   96,
+   99
+  ]
+ },
+ "elevation_source": "dem_median_polygon: `ele_m` of weather_points = median of the Copernicus DEM GLO-30 inside the municipality; passed to the API as `elevation`, it corrects the temperature only (not precipitation or snow depth)",
+ "note": "source, elevation source and licence are the same for every row of weather_points / weather_observations, so they are written here once instead of in every row"
+}

@@ -2,7 +2,7 @@
 
 This document explains, step by step, how the data of the Trentino hikes KG went from the raw OpenStreetMap (OSM) exports to the files we have now. It is meant for the project team: after reading it you should know what each file is, why it looks the way it does, which decisions were taken and where to find the details.
 
-Scope: Phase 1 (Purpose Definition, information gathering), OSM data only. The weather data is handled separately by another team member and is not covered here.
+Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the weather data (Open-Meteo, section 7b). The field review that decides which attributes the entity files keep is a Phase 2 record: `Phase 2 - Language Definition/field-review.md`.
 
 **Where things are** (all paths inside `Phase 1 - Purpose Definition/`):
 
@@ -129,7 +129,7 @@ Three things were not possible with the first exports and needed new Overpass qu
 - **Lakes had no polygons**, so large lakes (Garda) and border glaciers could not be filtered by province → `lakes_geom.json`.
 - **Car parks** (optional): exported, not cleaned.
 
-Remaining and decided points are in `data/clean/OPEN_ISSUES.md` (weather handled separately; no trailhead entity; car parks on hold; ...).
+Remaining and decided points are in `data/clean/OPEN_ISSUES.md` (weather: solved; field review: mostly done; trailheads and car parks: decided, plan to approve; ...).
 
 ---
 
@@ -147,7 +147,7 @@ The ER model did not change: only existing empty fields were filled, plus `Route
 ---
 
 ## 7. From the sources to the ER model
-With the ER model of `ER-model.md` (8 entity types) fixed, the cleaned files were regrouped into **one file per entity type** by `build_entities.py`:
+With the ER model of `ER-model.md` (10 entity types: 8 OSM + 2 weather) fixed, the cleaned files were regrouped into **one file per entity type** by `build_entities.py`:
 
 | Entity file | Entities | Built from (`data/clean/`) |
 |---|---|---|
@@ -159,7 +159,9 @@ With the ER model of `ER-model.md` (8 entity types) fixed, the cleaned files wer
 | `transport.json` | 3985 | transport_stops, aerialways |
 | `municipalities.json` (+ boundaries) | 166 | municipalities |
 | `province.json` (+ boundary) | 1 | province |
-| **total** | **53,203** | |
+| `weather_points.json` | 166 | municipalities + DEM (see section 7b) |
+| `weather_observations.json` | 124,334 | Open-Meteo Historical Forecast API (see section 7b) |
+| **total** | **177,703** (OSM 53,203) | |
 
 Modelling choices behind the grouping: lakes and glaciers are Landmarks (reached or seen along a route); fountains, rest areas, signposts and tourist offices are Facilities (otherwise "at least 3 landmarks" would be flooded by 4000 fountains); huts, accommodation and food & drink places are one Hospitality entity with two attributes, `overnight` and `food_service` (CQ #5 and #4); stops and lift lines are one Transport entity; Municipality and Province stay separate to keep the `partOf` relationship.
 
@@ -169,12 +171,25 @@ Shared rules (distances, operator normalization) are in `normalize.py`, one plac
 
 ---
 
+## 7b. Weather
+The weather was added as two entity types, `WeatherPoint` and `WeatherObservation` (full documentation: `data/entities/weather.md`).
+- **Source**: Open-Meteo Historical Forecast API (archived runs of the weather models, taken as true; CC BY 4.0). One source for the whole period: it has no missing value and arrives up to the day of the run (the ERA5 reanalysis lags 6 days and `ecmwf_ifs` alone lacks temperature and snow until autumn 2025).
+- **One point per municipality** (166): the centre of the municipality, at the median elevation of the Copernicus DEM inside the polygon (it corrects the temperature only). Period 2024-11-01 → day of the run; 124,334 daily rows on 2026-11-19.
+- **Derived flags** (rules R2, `cleaning/weather_rules.py`): `dry`, `good_weather`, `snow`, `frost`, `null` when an input is missing. Only the 1 mm threshold (WMO wet day) and 0 °C follow a convention; 60% of sun, 2 cm and 0.5 cm of snow, 3 days of rain history and the excluded weather codes are project choices, documented as arbitrary.
+- **Run**: incremental (only the missing days are downloaded; resumable cache in `data/weather/`, in `.gitignore`); the free API limits (per minute, per hour) make the first download slow (about 1.5 hours here). The output changes with the date of the run.
+
+## 7c. Review of the attributes
+Phase 2 record: `Phase 2 - Language Definition/field-review.md`. The structural sparsity (a field that exists for one category only) was separated from the real one; the fields no CQ needs and that are almost always empty were removed from the entity files, **only in `build_entities.py`** (the files in `data/clean/` keep everything). Example: `hospitality.json` goes from 40 to 19 fields.
+
+---
+
 ## 8. What is not done yet (next steps)
 - **Derived Route attributes**: `paved_pct`, `stroller_suitable`, `wheelchair_suitable`, from the segments (rules to be agreed, e.g. no steps, paved or compact surface, low SAC scale).
 - **Relationships** that need spatial joins: `passesBy`, `nearTo`, `startsNear`, `crosses`, `hasStation`, with the distances to be fixed.
-- **Weather** (separate): to be linked to routes with a weather cell and an elevation band; the "elevation of the route" is now available.
+- **Weather link**: the weather is downloaded (section 7b); linking it to the routes (through the municipality of the start/end or the municipalities crossed) is a spatial join for Phase 4.
+- **Trailheads and car parks**: decided (a `Trailhead` entity derived from the route endpoints; public car parks as Facility, those within 300 m of a start/end linked to the trailhead); plan to be approved, then implemented.
 - **Metadata** for the catalogue in `Metadata/` (from the `.md` files described here).
-- **Review of the `null` values**: too many fields of the entity files are mostly empty (the *Filled* column of `data/entities/SCHEMA.md` shows how much). Planned work: decide which fields are really needed (by the CQs and the ER model); **drop the sparse fields that are not needed**; for the sparse fields that are needed, decide how to handle them (derive them from other data, fill them from another source, or accept partial answers and document the limit). Also tracked as issue #10 in `data/clean/OPEN_ISSUES.md`.
+- **Review of the `null` values**: done for the entity files (section 7c); still open: the `mtb_scale` derivation rule and the rules of the derived Route attributes. Also tracked as issue #10 in `data/clean/OPEN_ISSUES.md`.
 
 ---
 
@@ -185,7 +200,7 @@ From the repository root (needs `shapely`, `pyproj`, `rasterio`, installed in `.
 .venv/bin/python "Phase 1 - Purpose Definition/cleaning/run_all.py"
 ```
 
-It runs 18 steps in order (several scripts read the outputs of the previous ones), then runs integrity checks: ids unique and in the uniform format, every `segment_id` of a route exists, every municipality code exists, the province lists exactly the 166 municipalities. It writes a hash of every output in `cleaning/last_run_hashes.json`: **two consecutive runs give identical files**.
+It runs 20 steps in order (several scripts read the outputs of the previous ones), then runs integrity checks: ids unique and in the uniform format, every `segment_id` of a route exists, every municipality code exists, the province lists exactly the 166 municipalities. It writes a hash of every output in `cleaning/last_run_hashes.json`: **two consecutive runs give identical files**.
 
 | # | Step | Produces |
 |---|---|---|
@@ -196,7 +211,8 @@ It runs 18 steps in order (several scripts read the outputs of the previous ones
 | 14 | `dedup_cross_files` | removes the duplicates between files |
 | 15 | `build_entities` | `data/entities/` (one file per ER entity) |
 | 16–17 | `fetch_dem`, `enrich_dem` | missing elevations, ascent, slope |
-| 18 | `schema_report` | `data/entities/SCHEMA.md` |
+| 18–19 | `fetch_weather`, `build_weather` | weather points, daily observations, manifest (section 7b) |
+| 20 | `schema_report` | `data/entities/SCHEMA.md` |
 
 **Important**: always rebuild with `run_all.py`. Running a single script alone can leave the files inconsistent (for example `clean_mixed_pois.py` rewrites files that `dedup_cross_files.py` then corrects).
 
@@ -208,5 +224,7 @@ It runs 18 steps in order (several scripts read the outputs of the previous ones
 | Decisions still open | `data/clean/OPEN_ISSUES.md` |
 | Fields of the final files | `data/entities/SCHEMA.md`, `data/entities/README.md` |
 | Elevation enrichment | `data/entities/dem.md` |
+| Weather (source, rules, thresholds, limits) | `data/entities/weather.md`, `data/entities/weather_manifest.json` |
+| Which attributes the entity files keep, and why | `Phase 2 - Language Definition/field-review.md` |
 | ER model, CQ coverage | `ER-model.md`, `initial-proposals.md` |
 | Raw exports | `data/<name>.md` |

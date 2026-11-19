@@ -1,8 +1,10 @@
 # data/entities — one file per entity type (ER model)
 
-The final data of Phase 1: **one JSON file per entity type** of the ER model (`../../ER-model.md`), built from the cleaned files in `../clean/` by `cleaning/build_entities.py` (last steps of `cleaning/run_all.py`). OSM data © OpenStreetMap contributors, ODbL.
+The final data of Phase 1: **one JSON file per entity type** of the ER model (10 files: the OSM ones and the weather ones) (`../../ER-model.md`), built from the cleaned files in `../clean/` by `cleaning/build_entities.py` (last steps of `cleaning/run_all.py`). OSM data © OpenStreetMap contributors, ODbL.
 
 **`dem.md`** documents the elevation enrichment with the Copernicus DEM (missing elevations, ascent/descent, `max_incline_pct`), with its validation in `dem_validation.json`.
+
+**`weather.md`** documents the weather data (Open-Meteo, one point per municipality, 2024-11-01 → day of the run): source, decisions, derived flags with the origin of every threshold, limits. `weather_manifest.json` holds the period, the run date and the thresholds.
 
 **`SCHEMA.md`** describes every file and every field (type, how often it is filled, values, meaning) and the references between files. It is generated from the data by `cleaning/schema_report.py`, so it always matches the files.
 
@@ -16,7 +18,9 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (`.
 | `transport.json` | Transport | 3985 |
 | `municipalities.json` (+ `municipalities_boundaries.geojson`) | Municipality | 166 |
 | `province.json` (+ `province_boundary.geojson`) | Province | 1 |
-| **total** | | **53,203** |
+| `weather_points.json` | WeatherPoint | 166 |
+| `weather_observations.json` | WeatherObservation | 124,334 |
+| **total** | | **177,703** (OSM: 53,203; weather: 124,500) |
 
 ## Uniform schema
 - Every row of a file has the **same fields in the same order**; `null` = not applicable or not known.
@@ -24,7 +28,9 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (`.
 - Then `name`, `name_source` (`name`, `name_stage`, `name_disambiguated`, `ref_from_to`, `ref`, `from_to`, `generated`), `name_osm` (the OSM name tag) and `category` (the subtype).
 - Position: `lat`/`lon` for points, `start`/`end` (+ line geometry) for routes.
 - `municipality_istat` (or `municipalities_istat` for landmarks, since a lake can touch several municipalities) → `municipalities.id`.
-- Provenance last: `wikidata`, `source_dataset` (raw OSM export), `merged_osm_ids` (`[{osm_id, file}]` of the other OSM objects merged into the entity); every inferred value has a `*_source` field; `ele_source = "tag"`.
+- Provenance last: `wikidata`, `source_dataset` (raw OSM export); every inferred value has a `*_source` field; `ele_source = "tag"`. The trace of the OSM objects merged into one entity (`merged_osm_ids`, `duplicates`) is **not** in these files: it stays in `../clean/` (see `../clean/cross_file_duplicates.md`).
+- The weather files are the exception: no `name_source`, `name_osm`, `wikidata`, `source_dataset` (source in `weather_manifest.json`).
+- Fields that no CQ needs, or that are almost always empty, are not carried here: see `../../../Phase 2 - Language Definition/field-review.md`.
 
 ## What changed with respect to `../clean/`
 | Change | Why |
@@ -34,9 +40,9 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (`.
 | huts (alpine/wilderness) + accommodations + food_drink → `hospitality.json`, with `overnight` and `food_service` | CQ #4 and #5 become two attributes of one EType |
 | water_points + rest_areas + guideposts + tourist_info + emergency shelters → `facilities.json` | services along the way; emergency shelters are not hospitality |
 | transport_stops + aerialways → `transport.json`, `category` = bus_stop, bus_station, train_station, funicular_station, lift_station, chair_lift, gondola, cable_car, lift_unknown | one Transport EType |
-| `osm_id` → `id`; `main_way_ids` → `segment_ids`; `guidepost_node_ids` → `guidepost_ids`; `length_km_computed` → `length_km`; municipality `centre` → `lat`/`lon`; `province_istat` → `province_id` | uniform names |
+| `osm_id` → `id`; `main_way_ids` → `segment_ids`; `length_km_computed` → `length_km`; municipality `centre` → `lat`/`lon`; `province_istat` → `province_id` | uniform names |
 | `name_source` values unified (`osm` → `name`, `osm_basin`/`osm_part`/`osm_municipality` → `name_disambiguated`, `osm_id` → `generated`); `name_osm` added everywhere | one vocabulary |
-| `merged_osm_ids` (same file) and `duplicates` (other files) → one `merged_osm_ids` list of `{osm_id, file}`, without the entity's own id | one field |
+| `merged_osm_ids` and `duplicates` stay in `../clean/` only | the trace is for the cleaning record, not for the language of the KG (field review) |
 | `ele_source`, `source_dataset` added everywhere; segment `stroller` yes/no → boolean; food & drink places get `food_service = true` (`food_service_source = category`) and `overnight = false` | uniform provenance and types |
 
 Elevations: every missing elevation, ascent/descent and `max_incline_pct` are filled from the Copernicus DEM (`dem.md`); OSM tags always win.
