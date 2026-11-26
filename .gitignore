@@ -2,3 +2,5 @@
 __pycache__/
 Phase 1 - Purpose Definition/data/dem/
 Phase 1 - Purpose Definition/data/weather/
+*.tex
+kg-report-example.pdf
