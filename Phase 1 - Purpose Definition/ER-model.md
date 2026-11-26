@@ -1,11 +1,11 @@
 # ER model — Trentino hikes KG (Phase 1, Purpose Definition)
 
-First (graphical) version of the KG structure: entity types (ETypes), their attributes and the relationships between them, derived from the personas, scenarios and competency questions in `initial-proposals.md` and checked against the cleaned data in `data/clean/`.
+First (graphical) version of the KG structure: entity types (ETypes), their attributes and the relationships between them, derived from the personas, scenarios and competency questions in the project report (final CQ numbering; `initial-proposals.md` holds the earlier drafts) and checked against the cleaned data in `data/clean/`.
 
 Scope of this version:
 - **weather** is in as two entity types, `WeatherPoint` and `WeatherObservation` (Open-Meteo, one point per municipality; see `data/entities/weather.md`);
 - attributes that no competency question needs, or that are almost always empty, were removed in the field review (`Phase 2 - Language Definition/field-review.md`);
-- the **focus** of each EType (Common / Core / Contextual) is not assigned yet (team decision).
+- the **focus** of each EType: Core = Route, Hospitality, Transport, WeatherObservation; Common = Landmark, Municipality, Province; Contextual = Segment, Facility, WeatherPoint (the classification of properties and relationships is in the project report, Concept Identification).
 
 ## Entity types (10)
 
@@ -23,7 +23,7 @@ Scope of this version:
 | **WeatherObservation** | the weather of one municipality in one day (daily values + derived flags `dry`, `good_weather`, `snow`, `frost`) | `daily_observation` | – (Open-Meteo, `cleaning/build_weather.py`) |
 
 Design choices:
-- **Landmark** includes lakes and glaciers (they are reached or seen along a route, like a peak or a waterfall). Water points, rest areas, guideposts and tourist offices are **not** landmarks: they are services (**Facility**). Otherwise "passes by landmark X" (CQ #21) and "at least 3 landmarks" (student persona) would be flooded by ~4000 fountains.
+- **Landmark** includes lakes and glaciers (they are reached or seen along a route, like a peak or a waterfall). Water points, rest areas, guideposts and tourist offices are **not** landmarks: they are services (**Facility**). Otherwise "passes by landmark X" (CQ #16) and "at least 3 landmarks" (student persona) would be flooded by ~4000 fountains.
 - **Hospitality** merges huts, accommodations and food & drink places. CQ #4 (food) and CQ #5 (overnight stay) become two attributes of the same EType, `food_service` and `overnight`, and objects that are both (a hut with a kitchen, a hotel with a restaurant) are one entity.
 - **Emergency shelters** (lean-to, basic huts, rock shelters) are not hospitality: they are a **Facility**.
 - **Transport** merges stops/stations and lift lines. The line–station link is a relationship of Transport with itself (`hasStation`).
@@ -38,23 +38,23 @@ Identifying attributes (they uniquely identify an instance) are marked **(id)**.
 |---|---|---|
 | **osm_id (id)** | string (`relation/{id}`, `via_ferrata/{slug}`) | – |
 | ref | string (trail number) | label |
-| category | string | #10 (bike), #19 (equipped) |
+| category | string | #9 (bike), #14 (equipped) |
 | from, to | string | label |
-| cai_scale | string (T, E, EE, EEA) | difficulty, #19 |
-| via_ferrata_scale | string (1 … 6, with +/-) | #19 |
-| mtb_scale | int (0–6) | #10, MTB persona |
-| distance_km | float (declared) | #18 |
-| length_km | float (computed from geometry) | #18 |
-| duration_min | int | #8, student persona |
-| ascent_m, descent_m | int | #1, #6 |
-| ele_max_m, ele_min_m | int | #9, alpinist persona |
-| roundtrip | boolean | #20, alpinist persona |
-| start, end | point (lat, lon) | #11, #17, elderly persona |
+| cai_scale | string (T, E, EE, EEA) | difficulty, #14 |
+| via_ferrata_scale | string (1 … 6, with +/-) | #14 |
+| mtb_scale | int (0–6) | #9, MTB persona |
+| distance_km | float (declared) | #13 |
+| length_km | float (computed from geometry) | #13 |
+| duration_min | int | #7, student persona |
+| ascent_m, descent_m | int | #1 |
+| ele_max_m, ele_min_m | int | #8, alpinist persona |
+| roundtrip | boolean | #15, alpinist persona |
+| start, end | point (lat, lon) | #10, #12, elderly persona |
 | operator | string list | – |
-| paved_pct *(derived)* | float | #7, #16, couple persona |
+| paved_pct *(derived)* | float | #6, couple persona |
 | max_incline_pct *(derived)* | float | #2, MTB persona |
 | stroller_suitable *(derived)* | boolean | #3, family persona |
-| wheelchair_suitable *(derived)* | boolean | #15, elderly persona |
+| wheelchair_suitable *(derived)* | boolean | #11, elderly persona |
 
 ### Segment
 | Attribute | Type |
@@ -77,9 +77,9 @@ Segments are the input of the derived Route attributes (`paved_pct`, `stroller_s
 | Attribute | Type | CQ / persona |
 |---|---|---|
 | **osm_id (id)** | string | – |
-| category | string | #21 |
-| landmark_type | string (natural / cultural) | #21 |
-| ele_m | int | #9 |
+| category | string | #16 |
+| landmark_type | string (natural / cultural) | #16 |
+| ele_m | int | #8 |
 | location | point (lat, lon) | spatial joins |
 | area_km2 | float (lakes and glaciers only) | – |
 | mountain_pass | boolean (saddles) | – |
@@ -111,12 +111,12 @@ Segments are the input of the derived Route attributes (`paved_pct`, `stroller_s
 | Attribute | Type | CQ / persona |
 |---|---|---|
 | **osm_id (id)** | string | – |
-| category | string | #11 |
-| mode | string (bus, train, funicular, aerialway) | #11, student persona |
+| category | string | #10 |
+| mode | string (bus, train, funicular, aerialway) | #10, student persona |
 | has_shelter | boolean (stops) | – |
 | wheelchair | string (yes / limited / no) | elderly persona |
 | duration_min | float (lift lines) | – |
-| location | point (lat, lon) | #11 |
+| location | point (lat, lon) | #10 |
 
 ### Municipality
 | Attribute | Type |
@@ -138,16 +138,16 @@ Segments are the input of the derived Route attributes (`paved_pct`, `stroller_s
 | Attribute | Type | CQ / persona |
 |---|---|---|
 | **id (id)** | string (`weather_obs/{istat}_{date}`) | – |
-| date | date | #12–14, #22 |
-| temp_max_c, temp_min_c | float | #22, "temperature in January 2026" persona |
-| precipitation_mm, snowfall_cm | float | #13, #14, #22 |
-| sunshine_h, sunshine_ratio | float | #12 |
-| snow_depth_max_m | float | #14 |
-| weather_code | int (WMO) | #12 |
-| precip_prev3_mm | float (precipitation of D-3..D-1) | #13 |
-| dry *(derived)* | boolean | #13 |
-| good_weather *(derived)* | boolean | #12 |
-| snow *(derived)* | boolean | #14 |
+| date | date | #17, #18, #19 |
+| temp_max_c, temp_min_c | float | #19, "temperature in January 2026" persona |
+| precipitation_mm, snowfall_cm | float | #17, #18, #19 |
+| sunshine_h, sunshine_ratio | float | – |
+| snow_depth_max_m | float | #18 |
+| weather_code | int (WMO) | – |
+| precip_prev3_mm | float (precipitation of D-3..D-1) | #17 |
+| dry *(derived)* | boolean | #17 |
+| good_weather *(derived)* | boolean | – |
+| snow *(derived)* | boolean | #18 |
 | frost *(derived)* | boolean | – |
 
 Rules and thresholds of the derived flags: `cleaning/weather_rules.py`, described in `data/entities/weather.md`. `null` = an input is missing.
@@ -163,19 +163,19 @@ Rules and thresholds of the derived flags: `cleaning/weather_rules.py`, describe
 
 | Relationship | From → To | Cardinality | Source | CQ / persona |
 |---|---|---|---|---|
-| hasSegment | Route → Segment | N : M (a segment can belong to several routes) | in the data (`main_way_ids`) | #2, #3, #7, #15, #16 (via derived attributes) |
-| passesBy | Route → Landmark | N : M | spatial join (to compute) | #21, student persona (≥ 3 landmarks), couple persona |
+| hasSegment | Route → Segment | N : M (a segment can belong to several routes) | in the data (`main_way_ids`) | #2, #3, #6, #11 (via derived attributes) |
+| passesBy | Route → Landmark | N : M | spatial join (to compute) | #16, student persona (≥ 3 landmarks), couple persona |
 | passesBy | Route → Facility | N : M | spatial join (to compute) | water points / rest areas along the way |
 | nearTo | Route → Hospitality | N : M | spatial join (to compute) | #4, #5, alpinist persona (bivouacs) |
-| startsNear | Route → Transport | N : M | spatial join on `start`/`end` (to compute) | #11, student persona |
+| startsNear | Route → Transport | N : M | spatial join on `start`/`end` (to compute) | #10, student persona |
 | crosses | Route → Municipality | N : M (≥ 1) | spatial join (to compute) | zone queries |
-| hasStation | Transport (lift line) → Transport (station) | N : M | spatial join (to compute) | #11 |
+| hasStation | Transport (lift line) → Transport (station) | N : M | spatial join (to compute) | #10 |
 | locatedIn | Landmark → Municipality | N : M (a lake can touch several municipalities) | in the data (`municipality_istat`, `municipalities_istat`) | zone queries |
 | locatedIn | Hospitality, Facility, Transport → Municipality | N : 1 | in the data (`municipality_istat`) | zone queries |
 | partOf | Municipality → Province | N : 1 | in the data (`province_istat`) | – |
-| locatedIn | WeatherPoint → Municipality | 1 : 1 | in the data (`municipality_istat`) | #22 |
-| observedAt | WeatherObservation → WeatherPoint | N : 1 | in the data (`weather_point_id`) | #12, #13, #14, #22 |
-| hasWeather | Route → WeatherObservation | N : M | via the municipality of the route (`start`/`end` or the municipalities it crosses) and the date; to compute (Phase 4) | #12, #13, #14, persona "January 2026" |
+| locatedIn | WeatherPoint → Municipality | 1 : 1 | in the data (`municipality_istat`) | #19 |
+| observedAt | WeatherObservation → WeatherPoint | N : 1 | in the data (`weather_point_id`) | #17, #18, #19 |
+| hasWeather | Route → WeatherObservation | N : M | via the municipality of the route (`start`/`end` or the municipalities it crosses) and the date; to compute (Phase 4) | #17, #18, persona "January 2026" |
 
 ```mermaid
 erDiagram
@@ -283,29 +283,31 @@ erDiagram
 ```
 
 ## CQ coverage
+Numbering of the final list of 19 CQs (project report).
+
 | # | CQ | Path in the model |
 |---|---|---|
-| 1, 6 | height difference less than / equal to X | Route.ascent_m, descent_m (OSM tag, else DEM) |
+| 1 | elevation gain of a trail / of about X m | Route.ascent_m, descent_m (OSM tag, else DEM) |
 | 2 | maximum slope X | Route.max_incline_pct *(from the DEM, `data/entities/dem.md`)* |
 | 3 | stroller | Route.stroller_suitable *(derived from Segments)* |
 | 4 | food points | Route –nearTo→ Hospitality [food_service = true] |
 | 5 | overnight stay | Route –nearTo→ Hospitality [overnight = true] |
-| 7, 16 | no asphalt / totally asphalted | Route.paved_pct *(derived)*; Segment.surface |
-| 8 | less than X hours | Route.duration_min |
-| 9 | reach X m a.s.l. | Route.ele_max_m (OSM tag, else DEM); Landmark.ele_m of the landmarks it passes by |
-| 10 | by bike | Route.category ∈ {mtb, bicycle}; Segment.bicycle_allowed |
-| 11 | reachable by public transport | Route –startsNear→ Transport |
-| 15 | wheelchair | Route.wheelchair_suitable *(derived)* |
-| 17 | near me | Route.start / end (distance at query time) |
-| 18 | length X | Route.length_km / distance_km |
-| 19 | equipped | Route.category = via_ferrata, or via_ferrata_scale set, or cai_scale = EEA |
-| 20 | loop | Route.roundtrip |
-| 21 | passes by landmark X | Route –passesBy→ Landmark |
-| 12 | good weather in a day | Route –hasWeather→ WeatherObservation [`good_weather` = true, `date`] |
-| 13 | not wet | Route –hasWeather→ WeatherObservation [`dry` = true] |
-| 14 | not snowy | Route –hasWeather→ WeatherObservation [`snow` = false] |
-| 22 | weather for zone X | Municipality ← WeatherPoint ← WeatherObservation (temperature, precipitation) |
-| persona "January 2026" | temperature in January 2026 | WeatherObservation.`temp_max_c`, `temp_min_c` by `date` (the data start in 2024-11) |
+| 6 | share of asphalt / no asphalt / mostly asphalted | Route.paved_pct *(derived)*; Segment.surface |
+| 7 | less than X hours | Route.duration_min |
+| 8 | reach X m a.s.l. | Route.ele_max_m (OSM tag, else DEM); Landmark.ele_m of the landmarks it passes by |
+| 9 | by bike | Route.category ∈ {mtb, bicycle}; Segment.bicycle_allowed |
+| 10 | reachable by public transport | Route –startsNear→ Transport |
+| 11 | wheelchair | Route.wheelchair_suitable *(derived)* |
+| 12 | near me | Route.start / end (distance at query time) |
+| 13 | length X | Route.length_km / distance_km |
+| 14 | equipped | Route.category = via_ferrata, or via_ferrata_scale set, or cai_scale = EEA |
+| 15 | loop | Route.roundtrip |
+| 16 | passes by landmark X / number of landmarks | Route –passesBy→ Landmark |
+| 17 | not wet | Route –hasWeather→ WeatherObservation [`dry` = true] |
+| 18 | snow | Route –hasWeather→ WeatherObservation [`snow`] |
+| 19 | temperature in area X in the past | Municipality ← WeatherPoint ← WeatherObservation (`temp_max_c`, `temp_min_c`, by `date`; the data start in 2024-11) |
+
+The weather attributes `good_weather`, `sunshine_*` and `weather_code` no longer serve a CQ (the "good weather on a given day" question was removed: it needs a forecast).
 
 ## From the model to the data files
 The data follows this model in `data/entities/`: **one file per EType** (`routes`, `segments`, `landmarks`, `hospitality`, `facilities`, `transport`, `municipalities`, `province`, `weather_points`, `weather_observations`), with a uniform schema, built from the cleaned files in `data/clean/` by `cleaning/build_entities.py`. Every field is described in `data/entities/SCHEMA.md` (generated from the data). The derived Route attributes and the relationships marked "to compute" will be produced in the integration step (spatial joins).
