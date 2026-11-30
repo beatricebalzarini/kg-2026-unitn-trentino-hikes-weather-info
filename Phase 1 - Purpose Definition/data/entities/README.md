@@ -19,8 +19,8 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (10
 | `municipalities.json` (+ `municipalities_boundaries.geojson`) | Municipality | 166 |
 | `province.json` (+ `province_boundary.geojson`) | Province | 1 |
 | `weather_points.json` | WeatherPoint | 166 |
-| `weather_observations.json` | WeatherObservation | 124,334 |
-| **total** | | **177,703** (OSM: 53,203; weather: 124,500) |
+| `weather_observations.json` | WeatherObservation | 126,160 |
+| **total** | | **179,529** (OSM: 53,203; weather: 126,326) |
 
 ## Uniform schema
 - Every row of a file has the **same fields in the same order**; `null` = not applicable or not known.
@@ -30,7 +30,7 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (10
 - `municipality_istat` (or `municipalities_istat` for landmarks, since a lake can touch several municipalities) → `municipalities.id`.
 - Provenance last: `wikidata`, `source_dataset` (raw OSM export); every inferred value has a `*_source` field; `ele_source = "tag"`. The trace of the OSM objects merged into one entity (`merged_osm_ids`, `duplicates`) is **not** in these files: it stays in `../clean/` (see `../clean/cross_file_duplicates.md`).
 - The weather files are the exception: no `name_source`, `name_osm`, `wikidata`, `source_dataset` (source in `weather_manifest.json`).
-- Fields that no CQ needs, or that are almost always empty, are not carried here: see `../../../Phase 2 - Language Definition/field-review.md`.
+- Fields that no CQ needs, or that are almost always empty, are not carried here: see `../../field-review.md`.
 
 ## What changed with respect to `../clean/`
 | Change | Why |
@@ -47,4 +47,6 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (10
 
 Elevations: every missing elevation, ascent/descent and `max_incline_pct` are filled from the Copernicus DEM (`dem.md`); OSM tags always win.
 
-Not computed yet (integration step): the derived Route attributes (`paved_pct`, `stroller_suitable`, `wheelchair_suitable`) and the spatial relationships (`passesBy`, `nearTo`, `startsNear`, `crosses`, `hasStation`).
+Derived Route attributes (`derive_routes.py`): `paved_pct`, `paved_tagged_pct`, `stroller_suitable`, `wheelchair_suitable`, estimated walking durations (`duration_*_source = estimated`) and `municipalities_istat`. Rules, reasons and limits: `../../field-review.md` (D7-D11); check of the duration formula and counts: `derived_validation.json`.
+
+Not computed yet (integration step): the relationships (`passesBy`, `nearTo`, `startsNear`, `hasWeather`).

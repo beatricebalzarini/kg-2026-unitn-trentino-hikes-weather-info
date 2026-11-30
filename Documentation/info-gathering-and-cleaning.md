@@ -2,7 +2,7 @@
 
 This document explains, step by step, how the data of the Trentino hikes KG went from the raw OpenStreetMap (OSM) exports to the files we have now. It is meant for the project team: after reading it you should know what each file is, why it looks the way it does, which decisions were taken and where to find the details.
 
-Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the weather data (Open-Meteo, section 7b). The field review that decides which attributes the entity files keep is a Phase 2 record: `Phase 2 - Language Definition/field-review.md`.
+Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the weather data (Open-Meteo, section 7b). The field review that decides which attributes the entity files keep is also a Phase 1 record: `Phase 1 - Purpose Definition/field-review.md`.
 
 **Where things are** (all paths inside `Phase 1 - Purpose Definition/`):
 
@@ -160,8 +160,8 @@ With the ER model of `ER-model.md` (10 entity types: 8 OSM + 2 weather) fixed, t
 | `municipalities.json` (+ boundaries) | 166 | municipalities |
 | `province.json` (+ boundary) | 1 | province |
 | `weather_points.json` | 166 | municipalities + DEM (see section 7b) |
-| `weather_observations.json` | 124,334 | Open-Meteo Historical Forecast API (see section 7b) |
-| **total** | **177,703** (OSM 53,203) | |
+| `weather_observations.json` | 126,160 | Open-Meteo Historical Forecast API (see section 7b) |
+| **total** | **179,529** (OSM 53,203) | |
 
 Modelling choices behind the grouping: lakes and glaciers are Landmarks (reached or seen along a route); fountains, rest areas, signposts and tourist offices are Facilities (otherwise "at least 3 landmarks" would be flooded by 4000 fountains); huts, accommodation and food & drink places are one Hospitality entity with two attributes, `overnight` and `food_service` (CQ #5 and #4); stops and lift lines are one Transport entity; Municipality and Province stay separate to keep the `partOf` relationship.
 
@@ -174,22 +174,36 @@ Shared rules (distances, operator normalization) are in `normalize.py`, one plac
 ## 7b. Weather
 The weather was added as two entity types, `WeatherPoint` and `WeatherObservation` (full documentation: `data/entities/weather.md`).
 - **Source**: Open-Meteo Historical Forecast API (archived runs of the weather models, taken as true; CC BY 4.0). One source for the whole period: it has no missing value and arrives up to the day of the run (the ERA5 reanalysis lags 6 days and `ecmwf_ifs` alone lacks temperature and snow until autumn 2025).
-- **One point per municipality** (166): the centre of the municipality, at the median elevation of the Copernicus DEM inside the polygon (it corrects the temperature only). Period 2024-11-01 → day of the run; 124,334 daily rows on 2026-11-19.
+- **One point per municipality** (166): the centre of the municipality, at the median elevation of the Copernicus DEM inside the polygon (it corrects the temperature only). Period 2024-11-01 → day of the run; 126,160 daily rows up to 2026-11-30.
 - **Derived flags** (rules R2, `cleaning/weather_rules.py`): `dry`, `good_weather`, `snow`, `frost`, `null` when an input is missing. Only the 1 mm threshold (WMO wet day) and 0 °C follow a convention; 60% of sun, 2 cm and 0.5 cm of snow, 3 days of rain history and the excluded weather codes are project choices, documented as arbitrary.
 - **Run**: incremental (only the missing days are downloaded; resumable cache in `data/weather/`, in `.gitignore`); the free API limits (per minute, per hour) make the first download slow (about 1.5 hours here). The output changes with the date of the run.
 
 ## 7c. Review of the attributes
-Phase 2 record: `Phase 2 - Language Definition/field-review.md`. The structural sparsity (a field that exists for one category only) was separated from the real one; the fields no CQ needs and that are almost always empty were removed from the entity files, **only in `build_entities.py`** (the files in `data/clean/` keep everything). Example: `hospitality.json` goes from 40 to 19 fields.
+Record: `Phase 1 - Purpose Definition/field-review.md`. The structural sparsity (a field that exists for one category only) was separated from the real one; the fields no CQ needs and that are almost always empty were removed from the entity files, **only in `build_entities.py`** (the files in `data/clean/` keep everything). Example: `hospitality.json` goes from 40 to 19 fields.
+
+---
+
+## 7d. Derived Route attributes
+`derive_routes.py` adds to `routes.json` what several CQs need and no source states. The decisions, with the options compared, the reasons and the limits, are in `field-review.md` (D7-D11).
+
+| Attribute | Rule in short | Result (1757 routes) |
+|---|---|---|
+| `paved_pct`, `paved_tagged_pct` (CQ6) | paved share of the length with known surface class (at least 90%); share resting on tags | 1753 with a value |
+| `stroller_suitable` (CQ3) | slope <= 10%, admitted surfaces tagged everywhere, no steps, SAC <= 1 | 10 true, 1734 false, 13 not verified |
+| `wheelchair_suitable` (CQ11) | as above with slope <= 8% and stricter criteria | 7 true, 1740 false, 10 not verified |
+| `duration_*_min` (CQ7) | where missing, for `trail` and `foot`: 4 km/h, 350 m/h up, 500 m/h down; marked `estimated` | 1597 of 1623 walking routes |
+| `municipalities_istat` (CQ17, CQ18) | all municipalities crossed, longest stretch first | all routes |
+
+Checked: the counts coincide with the simulations used for the decisions, and no previously filled value changed.
 
 ---
 
 ## 8. What is not done yet (next steps)
-- **Derived Route attributes**: `paved_pct`, `stroller_suitable`, `wheelchair_suitable`, from the segments (rules to be agreed, e.g. no steps, paved or compact surface, low SAC scale).
-- **Relationships** that need spatial joins: `passesBy`, `nearTo`, `startsNear`, `crosses`, `hasStation`, with the distances to be fixed.
-- **Weather link**: the weather is downloaded (section 7b); linking it to the routes (through the municipality of the start/end or the municipalities crossed) is a spatial join for Phase 4.
+- **Relationships** that need spatial joins: `passesBy`, `nearTo`, `startsNear`, with the distances to be fixed (`crosses` is materialised as `routes.municipalities_istat`; the lift line – station link was dropped, `field-review.md` D12).
+- **Weather link**: the weather is downloaded (section 7b) and the routes have their municipalities (section 7d); the relation `hasWeather` is built in Phase 4.
 - **Trailheads and car parks**: decided (a `Trailhead` entity derived from the route endpoints; public car parks as Facility, those within 300 m of a start/end linked to the trailhead); plan to be approved, then implemented.
 - **Metadata** for the catalogue in `Metadata/` (from the `.md` files described here).
-- **Review of the `null` values**: done for the entity files (section 7c); still open: the `mtb_scale` derivation rule and the rules of the derived Route attributes. Also tracked as issue #10 in `data/clean/OPEN_ISSUES.md`.
+- **Review of the `null` values**: done for the entity files (section 7c); still open: the `mtb_scale` derivation rule and `facilities.on_kept_route`. Also tracked as issue #10 in `data/clean/OPEN_ISSUES.md`.
 
 ---
 
@@ -200,7 +214,7 @@ From the repository root (needs `shapely`, `pyproj`, `rasterio`, installed in `.
 .venv/bin/python "Phase 1 - Purpose Definition/cleaning/run_all.py"
 ```
 
-It runs 20 steps in order (several scripts read the outputs of the previous ones), then runs integrity checks: ids unique and in the uniform format, every `segment_id` of a route exists, every municipality code exists, the province lists exactly the 166 municipalities. It writes a hash of every output in `cleaning/last_run_hashes.json`: **two consecutive runs give identical files**.
+It runs 21 steps in order (several scripts read the outputs of the previous ones), then runs integrity checks: ids unique and in the uniform format, every `segment_id` of a route exists, every municipality code exists, the province lists exactly the 166 municipalities. It writes a hash of every output in `cleaning/last_run_hashes.json`: **two consecutive runs on the same day give identical files** (the weather files grow with the date of the run).
 
 | # | Step | Produces |
 |---|---|---|
@@ -211,8 +225,9 @@ It runs 20 steps in order (several scripts read the outputs of the previous ones
 | 14 | `dedup_cross_files` | removes the duplicates between files |
 | 15 | `build_entities` | `data/entities/` (one file per ER entity) |
 | 16–17 | `fetch_dem`, `enrich_dem` | missing elevations, ascent, slope |
-| 18–19 | `fetch_weather`, `build_weather` | weather points, daily observations, manifest (section 7b) |
-| 20 | `schema_report` | `data/entities/SCHEMA.md` |
+| 18 | `derive_routes` | derived Route attributes and their check (section 7d) |
+| 19–20 | `fetch_weather`, `build_weather` | weather points, daily observations, manifest (section 7b) |
+| 21 | `schema_report` | `data/entities/SCHEMA.md` |
 
 **Important**: always rebuild with `run_all.py`. Running a single script alone can leave the files inconsistent (for example `clean_mixed_pois.py` rewrites files that `dedup_cross_files.py` then corrects).
 
@@ -225,6 +240,6 @@ It runs 20 steps in order (several scripts read the outputs of the previous ones
 | Fields of the final files | `data/entities/SCHEMA.md`, `data/entities/README.md` |
 | Elevation enrichment | `data/entities/dem.md` |
 | Weather (source, rules, thresholds, limits) | `data/entities/weather.md`, `data/entities/weather_manifest.json` |
-| Which attributes the entity files keep, and why | `Phase 2 - Language Definition/field-review.md` |
+| Which attributes the entity files keep, and why | `Phase 1 - Purpose Definition/field-review.md` |
 | ER model, CQ coverage | `ER-model.md`, `initial-proposals.md` |
 | Raw exports | `data/<name>.md` |

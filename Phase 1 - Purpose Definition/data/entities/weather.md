@@ -7,7 +7,7 @@
 - **Raw cache**: `data/weather/raw/<istat>.json` (in `.gitignore`: it can be downloaded again).
 
 ## Why
-CQs #12 (good weather in a day), #13 (not wet), #14 (not snowy), #22 (weather for a zone) and the persona that asks for the temperature in January 2026 need weather values by place and day. Weather was left out of the first ER model (see `ER-model.md`); it enters as two entity types, `WeatherPoint` and `WeatherObservation`, linked to the `Municipality`.
+CQ17 (not wet), CQ18 (snow) and CQ19 (temperature of an area in a past period; the persona who asks for January 2026) need weather values by place and day (final numbering of the report; the question on good weather on a given day was removed, since it needs a forecast). Weather was left out of the first ER model (see `ER-model.md`); it enters as two entity types, `WeatherPoint` and `WeatherObservation`, linked to the `Municipality`.
 
 ## Decisions (with the reasons)
 | # | Decision | Reason / alternative discarded |
@@ -26,9 +26,9 @@ Daily rules. A flag is `null` if an input is missing and the rule cannot be deci
 
 | Flag | CQ | Rule |
 |---|---|---|
-| `dry` | 13 | `precipitation_mm` < 1 **and** `precip_prev3_mm` (D-3..D-1) < 1 **and** no snow on the ground (`snow_depth_max_m` < 2 cm) |
-| `good_weather` | 12 | `precipitation_mm` < 1 **and** `sunshine_ratio` ≥ 0.6 **and** `weather_code` not in {45, 48 fog; 95, 96, 99 thunderstorm; 71, 73, 75, 77, 85, 86 snow} |
-| `snow` | 14 | `snow_depth_max_m` ≥ 2 cm **or** `snowfall_cm` ≥ 0.5 |
+| `dry` | 17 | `precipitation_mm` < 1 **and** `precip_prev3_mm` (D-3..D-1) < 1 **and** no snow on the ground (`snow_depth_max_m` < 2 cm) |
+| `good_weather` | – | `precipitation_mm` < 1 **and** `sunshine_ratio` ≥ 0.6 **and** `weather_code` not in {45, 48 fog; 95, 96, 99 thunderstorm; 71, 73, 75, 77, 85, 86 snow} |
+| `snow` | 18 | `snow_depth_max_m` ≥ 2 cm **or** `snowfall_cm` ≥ 0.5 |
 | `frost` | – | `temp_min_c` < 0 °C (ice on the trail) |
 
 ### Where each threshold comes from
@@ -58,7 +58,7 @@ Discarded alternatives: ordinal levels (dry/damp/wet, none/patchy/covered: the C
 3. **The centre of the municipality and the representative elevation are different places** (the village is lower than the median of the territory).
 4. **Daily values of today** come from the model run of the day and may change on the next run: the last `REFRESH_DAYS` (3) stored days are downloaded again at every run.
 5. **Sunshine** is computed by the model without the shadow of the terrain: `good_weather` is optimistic in narrow valleys.
-6. **A route has no weather of its own**: it is linked to the municipality (of its start/end, or of the municipalities it touches); this link is a spatial join to be made in Phase 4.
+6. **A route has no weather of its own**: it is linked to the municipalities it crosses (`routes.municipalities_istat`). Agreed query rules (`field-review.md` D11): not wet = `dry` true in all of them; snowy = `snow` true in at least one. The relation `hasWeather` is built in Phase 4.
 
 ## How it is run
 - `run_all.py` runs `fetch_weather.py` and `build_weather.py` before `schema_report.py`.
@@ -67,25 +67,27 @@ Discarded alternatives: ordinal levels (dry/damp/wet, none/patchy/covered: the C
 - **The output changes with the date of the run** (new days are added): `last_run_hashes.json` for the weather files is not comparable between two runs on different days.
 - The two big files: `weather_observations.json` has one row per line (compact, easier to compare in git); it is about 60 MB.
 
-## Result (run of 2026-11-19)
+## Result (run of 2026-11-30)
 | | |
 |---|---|
-| Period | 2024-11-01 → 2026-11-19 (749 days) |
+| Period | 2024-11-01 → 2026-11-30 (760 days) |
 | `weather_points.json` | 166 rows (one per municipality), `ele_m` from 188 to 2426 m |
-| `weather_observations.json` | 124,334 rows (166 × 749), 60 MB |
+| `weather_observations.json` | 126,160 rows (166 × 760), 61 MB |
 | Missing values | **none**: every variable is filled on every day for every municipality (so no flag is `null`) |
-| API requests | 34 (10 municipalities × up to 400 days); the free limits (per minute and per hour) were hit and the script waited and resumed by itself |
+| API requests | first download (2026-11-19): 34; extension to 2026-11-30: 17 |
 
 Days with each flag, over all the rows:
 
 | Flag | true | false |
 |---|---|---|
-| `dry` | 37,108 (30%) | 87,226 |
-| `good_weather` | 71,822 (58%) | 52,512 |
-| `snow` | 27,182 (22%) | 97,152 |
-| `frost` | 29,494 (24%) | 94,840 |
+| `dry` | 37,180 (29%) | 88,980 |
+| `good_weather` | 72,665 (58%) | 53,495 |
+| `snow` | 28,063 (22%) | 98,097 |
+| `frost` | 30,620 (24%) | 95,540 |
 
-Two examples that show the effect of the elevation of the point (limit 2 above): **Canazei** (point at 2147 m): `snow` on 421 days of 749, `frost` on 379; **Trento** (point at 552 m): `snow` on 1 day, `frost` on 94.
+Two examples that show the effect of the elevation of the point (limit 2 above): **Canazei** (point at 2147 m): `snow` on 432 days of 760, `frost` on 390; **Trento** (point at 552 m): `snow` on 1 day, `frost` on 98.
+
+The extension to 2026-11-30 added 1826 rows and changed 86 rows of 2026-11-19 (the last day of the previous run, downloaded again as in limit 4); no earlier day changed. The values of 2026-11-30, the day of the run, may change at the next one.
 
 Checked: 166 municipalities with the same period and no gaps; ids unique; no `dry` day with rain or snow on the ground; no `good_weather` day with fog, thunderstorm or snow (WMO code).
 

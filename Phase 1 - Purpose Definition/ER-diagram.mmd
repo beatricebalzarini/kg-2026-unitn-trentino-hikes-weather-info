@@ -1,0 +1,138 @@
+%% ER model of the Trentino hikes KG. Companion of ER-model.md (attributes, relationships, CQ coverage).
+%% Colours = focus (see the legend boxes): blue = Common; green = Core; red = Contextual.
+erDiagram
+    ROUTE }o--|{ SEGMENT : hasSegment
+    ROUTE }o--o{ LANDMARK : passesBy
+    ROUTE }o--o{ FACILITY : passesBy
+    ROUTE }o--o{ HOSPITALITY : nearTo
+    ROUTE }o--o{ TRANSPORT : startsNear
+    ROUTE }o--|{ MUNICIPALITY : crosses
+    LANDMARK }o--|{ MUNICIPALITY : locatedIn
+    HOSPITALITY }o--|| MUNICIPALITY : locatedIn
+    FACILITY }o--|| MUNICIPALITY : locatedIn
+    TRANSPORT }o--|| MUNICIPALITY : locatedIn
+    MUNICIPALITY }|--|| PROVINCE : partOf
+    WEATHERPOINT ||--|| MUNICIPALITY : locatedIn
+    WEATHEROBSERVATION }|--|| WEATHERPOINT : observedAt
+    ROUTE }o--o{ WEATHEROBSERVATION : hasWeather
+
+    ROUTE {
+        string id
+        string name
+        string category
+        string cai_scale
+        string via_ferrata_scale
+        int mtb_scale
+        float length_km
+        float distance_km
+        int duration_forward_min
+        int duration_backward_min
+        string duration_forward_source
+        string duration_backward_source
+        int ascent_m
+        int descent_m
+        int ele_max_m
+        int ele_min_m
+        point start
+        point end
+        boolean roundtrip
+        float max_incline_pct
+        float paved_pct
+        float paved_tagged_pct
+        boolean stroller_suitable
+        boolean wheelchair_suitable
+    }
+    SEGMENT {
+        string id
+        string highway
+        float length_m
+        string surface
+        string surface_class
+        int smoothness
+        float width_m
+        int sac_scale
+        int mtb_scale
+        boolean bicycle_allowed
+        string wheelchair
+    }
+    LANDMARK {
+        string id
+        string name
+        string category
+        string landmark_type
+        int ele_m
+        float area_km2
+        float lat
+        float lon
+    }
+    HOSPITALITY {
+        string id
+        string name
+        string category
+        boolean food_service
+        boolean overnight
+        float lat
+        float lon
+    }
+    FACILITY {
+        string id
+        string name
+        string category
+        boolean drinking
+        float lat
+        float lon
+    }
+    TRANSPORT {
+        string id
+        string name
+        string category
+        string mode
+        boolean has_shelter
+        string wheelchair
+        float lat
+        float lon
+    }
+    MUNICIPALITY {
+        string id
+        string name
+        string postal_code
+        float lat
+        float lon
+    }
+    PROVINCE {
+        string id
+        string name
+        string iso3166_2
+    }
+    WEATHERPOINT {
+        string id
+        float lat
+        float lon
+        int ele_m
+    }
+    WEATHEROBSERVATION {
+        string id
+        date date
+        float temp_max_c
+        float temp_min_c
+        float precipitation_mm
+        float precip_prev3_mm
+        float snowfall_cm
+        float snow_depth_max_m
+        boolean dry
+        boolean snow
+        boolean frost
+        boolean good_weather
+    }
+
+    COMMON_LEGEND["Common Entity"]
+    CORE_LEGEND["Core Entity"]
+    CONTEXTUAL_LEGEND["Contextual Entity"]
+
+    classDef common fill:#d0ebff,stroke:#1864ab,stroke-width:2px,color:#000
+    classDef core fill:#d3f9d8,stroke:#2b8a3e,stroke-width:2px,color:#000
+    classDef contextual fill:#ffc9c9,stroke:#c92a2a,stroke-width:2px,color:#000
+
+    class LANDMARK,MUNICIPALITY,PROVINCE,COMMON_LEGEND common
+    class ROUTE,HOSPITALITY,TRANSPORT,WEATHEROBSERVATION,CORE_LEGEND core
+    class SEGMENT,FACILITY,WEATHERPOINT,CONTEXTUAL_LEGEND contextual

@@ -55,8 +55,15 @@ DOCS = {
         "mtb_scale": "MTB difficulty 0–6", "cai_scale_mtb": "CAI MTB difficulty (MC, OC, ...)",
         "sac_scale_max": "highest SAC difficulty of the segments (via ferrata, 0–6)",
         "distance_km": "declared length (OSM tag)", "distance_source": "`distance` or `length` tag",
-        "length_km": "length computed from the geometry", "duration_forward_min": "declared walking time, forward",
-        "duration_backward_min": "declared walking time, backward", "ascent_m": "ascent (OSM tag, else DEM; DEM values measured from `start` to `end`)",
+        "length_km": "length computed from the geometry",
+        "duration_forward_min": "walking time, forward (OSM tag, else estimated for `trail` and `foot`)",
+        "duration_backward_min": "walking time, backward (OSM tag, else estimated for `trail` and `foot`)",
+        "duration_forward_source": "`tag` or `estimated` (D10 in `field-review.md`)", "duration_backward_source": "`tag` or `estimated`",
+        "paved_pct": "derived: % of the length that is paved, over the segments with a known surface class (tagged or inferred); null if known on < 90% of the length",
+        "paved_tagged_pct": "derived: % of the length whose surface class comes from the `surface` tag (how much `paved_pct` rests on tags)",
+        "stroller_suitable": "derived (D8): false = something known excludes it; true = nothing excludes it, slope <= 10% and surface tagged and suitable everywhere; null = not verified",
+        "wheelchair_suitable": "derived (D9): as `stroller_suitable`, with slope <= 8% and stricter criteria; null = not verified",
+        "municipalities_istat": "ISTAT codes of the municipalities crossed by the route, longest stretch first (→ municipalities.id)", "ascent_m": "ascent (OSM tag, else DEM; DEM values measured from `start` to `end`)",
         "descent_m": "descent (OSM tag, else DEM; DEM values measured from `start` to `end`)", "ascent_source": "`tag` or `dem`", "descent_source": "`tag` or `dem`",
         "max_incline_pct": "slope of the steepest stretches: 95th percentile of the slope over 100 m windows (DEM, see `dem.md`)",
         "max_incline_source": "`dem`", "ele_from_m": "elevation of the start (tag, else DEM)", "ele_to_m": "elevation of the end (tag, else DEM)",
@@ -125,10 +132,10 @@ REFERENCES = [
     ("municipalities.province_id", "province.id", "partOf"),
     ("weather_points.municipality_istat / weather_observations.municipality_istat", "municipalities.id", "the weather of a municipality"),
     ("weather_observations.weather_point_id", "weather_points.id", "observed at"),
-    ("routes ↔ weather", "–", "via the municipality of the route (start/end or municipalities touched); to be computed (Phase 4)"),
-    ("routes ↔ landmarks / facilities / hospitality / transport / municipalities", "–",
-     "passesBy, nearTo, startsNear, crosses: spatial joins, to be computed (Phase 4)"),
-    ("transport (lift line) ↔ transport (lift station)", "–", "hasStation: spatial join, to be computed"),
+    ("routes.municipalities_istat", "municipalities.id", "municipalities crossed (in the data)"),
+    ("routes ↔ weather", "–", "via `routes.municipalities_istat` and the date; relation to be built (Phase 4)"),
+    ("routes ↔ landmarks / facilities / hospitality / transport", "–",
+     "passesBy, nearTo, startsNear: spatial joins, to be computed (Phase 4)"),
 ]
 GEOMETRY = {
     "routes_geometry.geojson": "line of every route (property `id` → routes.id)",
@@ -164,10 +171,10 @@ lines = ["# Entity files — schema", "",
          "`cleaning/run_all.py`). One file per entity type of `Phase 1 - Purpose Definition/ER-model.md`. "
          "OSM data © OpenStreetMap contributors, ODbL.", "",
          "Every row of a file has the same fields in the same order; `null` = not applicable or not known "
-         "(a value not stated by a tag is never guessed). Derived Route attributes of the ER model "
-         "(`paved_pct`, `stroller_suitable`, `wheelchair_suitable`) are not computed yet; `max_incline_pct` and the missing "
-         "elevations come from the DEM (`dem.md`) "
-         "(integration step).", "", "## Overview", "",
+         "(an inferred or estimated value is declared by a `*_source` field or by the description of the field). The derived Route "
+         "attributes follow the rules D7-D11 of `Phase 1 - Purpose Definition/field-review.md` (`derive_routes.py`, check in "
+         "`derived_validation.json`); `max_incline_pct` and the missing elevations come from the DEM (`dem.md`).",
+         "", "## Overview", "",
          "| File | EType | Entities | Fields | Built from (`data/clean/`) |", "|---|---|---|---|---|"]
 data = {f: json.load(open(ENT / f"{f}.json", encoding="utf-8")) for f in ENTITIES}
 for f, (et, _, src) in ENTITIES.items():

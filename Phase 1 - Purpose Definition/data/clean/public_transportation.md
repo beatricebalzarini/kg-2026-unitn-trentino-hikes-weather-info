@@ -88,5 +88,5 @@ Stops with the **same name**, the **same mode**, and linked by distances **≤ 1
 - Every stop and line falls inside a municipality.
 
 ## Open points
-- Lift lines have no geometry: the link "lift line → its stations" can only be done by distance, if needed.
+- Lift lines have no geometry. The relationship "lift line → its stations" was dropped from the model on 2026-11-30 (`field-review.md`, D12); if needed later, the raw export allows an exact link through shared way nodes.
 - Most stops have no `operator` (3275 of 3781).

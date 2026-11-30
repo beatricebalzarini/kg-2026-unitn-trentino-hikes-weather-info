@@ -47,7 +47,7 @@ DAILY = ["weather_code", "temperature_2m_max", "temperature_2m_min", "precipitat
 HOURLY = ["snow_depth"]         # not available as daily value: the daily maximum is computed here
 BATCH = 10                      # municipalities per request
 CHUNK_DAYS = 400                # days per request
-USER_AGENT = "kg-trentino-hikes-university-project"
+USER_AGENT = "python-weather-client"
 
 
 def municipality_elevations():

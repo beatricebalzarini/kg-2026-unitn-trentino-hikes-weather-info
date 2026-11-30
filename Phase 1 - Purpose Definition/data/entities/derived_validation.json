@@ -1,0 +1,130 @@
+{
+ "rules": "Phase 1 - Purpose Definition/field-review.md, D7-D11",
+ "parameters": {
+  "paved_min_known_share": 0.9,
+  "stroller": {
+   "max_incline_pct": 10,
+   "worst_smoothness": 3,
+   "min_width_m": 0.9,
+   "max_sac": 1,
+   "surfaces": [
+    "asphalt",
+    "paved",
+    "concrete",
+    "concrete:plates",
+    "paving_stones",
+    "compacted",
+    "fine_gravel"
+   ]
+  },
+  "wheelchair": {
+   "max_incline_pct": 8,
+   "worst_smoothness": 2,
+   "min_width_m": 0.9,
+   "max_sac": 1,
+   "surfaces": [
+    "asphalt",
+    "paved",
+    "concrete",
+    "concrete:plates",
+    "paving_stones",
+    "compacted"
+   ]
+  },
+  "duration": {
+   "km_h": 4,
+   "ascent_m_h": 350,
+   "descent_m_h": 500,
+   "categories": [
+    "trail",
+    "foot"
+   ]
+  }
+ },
+ "duration_validation": {
+  "A": {
+   "km_h": 4,
+   "ascent_m_h": 400,
+   "descent_m_h": 600,
+   "forward": {
+    "n": 1135,
+    "median_error_pct": -8.7,
+    "median_abs_error_pct": 13.6,
+    "within_20pct": 63.7,
+    "under_by_more_than_20pct": 30.5
+   },
+   "backward": {
+    "n": 1089,
+    "median_error_pct": 5.2,
+    "median_abs_error_pct": 14.8,
+    "within_20pct": 61.5,
+    "under_by_more_than_20pct": 11.9
+   }
+  },
+  "B": {
+   "km_h": 4,
+   "ascent_m_h": 350,
+   "descent_m_h": 500,
+   "forward": {
+    "n": 1135,
+    "median_error_pct": -0.1,
+    "median_abs_error_pct": 14.6,
+    "within_20pct": 68.0,
+    "under_by_more_than_20pct": 17.4
+   },
+   "backward": {
+    "n": 1089,
+    "median_error_pct": 16.3,
+    "median_abs_error_pct": 20.9,
+    "within_20pct": 47.7,
+    "under_by_more_than_20pct": 7.7
+   }
+  },
+  "C": {
+   "km_h": 4,
+   "ascent_m_h": 300,
+   "descent_m_h": 500,
+   "forward": {
+    "n": 1135,
+    "median_error_pct": 6.9,
+    "median_abs_error_pct": 19.3,
+    "within_20pct": 51.5,
+    "under_by_more_than_20pct": 14.6
+   },
+   "backward": {
+    "n": 1089,
+    "median_error_pct": 20.7,
+    "median_abs_error_pct": 24.0,
+    "within_20pct": 42.1,
+    "under_by_more_than_20pct": 7.0
+   }
+  }
+ },
+ "counts": {
+  "routes": 1757,
+  "paved_pct_filled": 1753,
+  "walking_routes": 1623,
+  "with_municipality": 1757,
+  "municipalities_per_route_mean": 1.78,
+  "stroller_suitable": {
+   "true": 10,
+   "false": 1734,
+   "null": 13
+  },
+  "wheelchair_suitable": {
+   "true": 7,
+   "false": 1740,
+   "null": 10
+  },
+  "walking_duration_forward_source": {
+   "tag": 1135,
+   "estimated": 462,
+   "None": 26
+  },
+  "walking_duration_backward_source": {
+   "tag": 1092,
+   "estimated": 505,
+   "None": 26
+  }
+ }
+}

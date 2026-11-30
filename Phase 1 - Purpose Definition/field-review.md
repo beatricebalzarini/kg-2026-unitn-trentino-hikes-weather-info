@@ -1,0 +1,223 @@
+# Field review: which attributes the entity files keep (issue #10, "too many `null` values")
+
+Phase 1 (Purpose Definition, information gathering) decision record. It decides **which attributes the entity files keep** (and, from D7, how the derived ones are computed), using the competency questions (CQs) of `Phase 1 - Purpose Definition/initial-proposals.md` and the ER model (`Phase 1 - Purpose Definition/ER-model.md`) as the criterion. Date: 2026-11-19. Open issue #10 of `Phase 1 - Purpose Definition/data/clean/OPEN_ISSUES.md`.
+
+## Why
+After the integration, many fields of `data/entities/` were mostly `null` (see the *Filled* column of `data/entities/SCHEMA.md`). A field that is empty and that no CQ asks for does not produce answers: it only makes the files and, later, the graph heavier. The review decides, field by field, whether to drop it, keep it, or keep it and document its limit.
+
+## Method
+1. For every field, the share of non-null values was computed **overall** and **inside each category** of the entity. This separates two kinds of sparse fields:
+   - **structural**: empty only because the field exists for one category (e.g. `area_km2` is 2% of `landmarks`, but 100% of the lakes; `tents` is 1% of `hospitality`, 85% of the camp sites). These are **not** a problem: they stay, and `SCHEMA.md` says to which category they apply;
+   - **truly sparse**: low in every category (e.g. `segments.incline_pct`, `hospitality.rooms`). These are the object of the decisions.
+2. Each truly sparse field was matched against the CQ table of `initial-proposals.md`: needed by a CQ, or not.
+
+## Decisions
+Taken by the team (user decisions), with the reason.
+
+### Fields removed from the entity files
+| Entity | Removed fields | Reason |
+|---|---|---|
+| Route | `merged_osm_ids`, `name_variants`, `osm_relation_id`, `description` | traceability or label details; no CQ; `description` 5% |
+| Route | **`guidepost_ids`** (decision D1) | the links route → guidepost were present on 12% of the routes only; guideposts are Facilities, not landmarks, so they are not needed for CQ #21. The relation `passesBy` Route → Facility will be a spatial join |
+| Segment | `aerialway`, `stroller` | 0% and 0.2% |
+| Segment | **`incline_pct`** (D2) | 1.6% filled; every route has `max_incline_pct` from the DEM (`data/entities/dem.md`), which answers CQ #2 and #3 |
+| Landmark | `swimming`, `fishing`, `boat`, `subtype`, `merged_osm_ids` | ≤ 0.5%; no CQ |
+| Hospitality | `diet_vegetarian`, `diet_vegan`, `diet_gluten_free`, `takeaway`, `outdoor_seating`, `internet_access`, `dog`, `fee`, `operator`, `merged_osm_ids` | 0.5–6% (`operator` 4%); no CQ |
+| Hospitality | `capacity`, `capacity_source`, `winter_room`, `rooms` | CQ #5 asks *whether* one can sleep there, not how many places: `overnight` is enough |
+| Hospitality | `opening_hours`, `wheelchair`, `stars` | no CQ (`wheelchair` of the CQ #15 refers to routes) |
+| Hospitality | **`capacity_pitches`, `tents`, `caravans`, `motorhome`** (D3) | details of the camp sites; no CQ |
+| Facility | `capacity`, `operator`, `merged_osm_ids` | 0–0.2% |
+| Transport | `summer_access`, `operator`, `merged_osm_ids` | 3%, 13%; see "Consequences" for `summer_access` |
+
+### Fields kept
+| Fields | Why they stay | Limit to document |
+|---|---|---|
+| `segments.surface`, `smoothness`, `width_m`, `wheelchair` | input of the derived Route attributes `paved_pct`, `stroller_suitable`, `wheelchair_suitable` (CQ #3, #7, #15, #16) | `smoothness` 9%, `width_m` 8%, `wheelchair` 1%: the derived attributes use a **three-valued logic**: `true` only if every segment is known and suitable; `false` if at least one is known to be unsuitable; `null` (= not verified) otherwise. No value is guessed. Rules and thresholds agreed on 2026-11-30: see D7-D9 below, which replace this general statement where they differ |
+| `wikidata` on every entity | external linking | sparse by nature |
+| the structural fields (`area_km2`, `area_inside_pct`, `cuisine`, `duration_min`, `via_ferrata_scale`, ...) | empty only outside their category | the category is written in `SCHEMA.md` |
+| `facilities.on_kept_route` | the guideposts on a kept route | see "Open"; it no longer has the link to the route |
+
+### Where the change is made (decision D6)
+The fields are removed **only in `Phase 1 - Purpose Definition/cleaning/build_entities.py`**, the script that builds `data/entities/` (the `*_ORDER` lists). The cleaned files in `data/clean/` and their `.md` documents are **not modified**: they keep every field extracted from OSM, including the trace of the OSM objects merged into one entity (`merged_osm_ids`, `duplicates`; described in `data/clean/cross_file_duplicates.md`, decision D5). Reason: the cleaning is the record of what the source contains; deciding which attributes the entity files keep is a separate choice, made on the basis of the CQs in a single place and can be changed without redoing the cleaning. The raw exports in `data/` are never modified.
+
+## Effect
+| File | Fields before | Fields after |
+|---|---|---|
+| `routes.json` | 46 | 41 |
+| `segments.json` | 17 | 14 |
+| `landmarks.json` | 21 | 16 |
+| `hospitality.json` | 40 | 19 |
+| `facilities.json` | 18 | 15 |
+| `transport.json` | 20 | 17 |
+| `municipalities.json`, `province.json` | 13, 13 | 13, 13 |
+
+The number of entities does not change (the review removes attributes, not entities). The ER model (`ER-model.md`) was updated to match (attributes of Segment, Hospitality, Transport). The files were rebuilt with `cleaning/run_all.py`; all the integrity checks passed, and the files in `data/clean/` have the same hashes as before.
+
+## Consequences to know
+- **CQ #11 and lifts**: `transport.summer_access` ("lift usable in summer") was the only field that supported the sub-question "reachable by a lift that works in summer". Without it, lifts are in the graph but their summer use is not.
+- **Hospitality**: only `overnight` and `food_service` answer CQ #4 and #5; there is no capacity, opening hours, stars or wheelchair information any more.
+- **Guideposts**: the route → guidepost link is gone from the routes; guideposts remain Facilities.
+
+## Open
+- **D4, `routes.mtb_scale`** (8 of 85 MTB routes, from the OSM tag): derive it from the segments (decided in principle; the rule is still to be chosen). On the 85 MTB routes the maximum of the segment values gives a value for 67 routes, but where the route has its own tag the two agree in only 2 of 8 cases, and only 19 routes have the tagged segments on ≥ 50% of the length. Options: A (maximum, any coverage), B (maximum only if ≥ 50% of the length is tagged; 19 routes + the 8 with the tag), C (do not derive). The OSM tag always wins and a `mtb_scale_source` field (`tag` / `segments_max`) says where the value comes from.
+- **`facilities.on_kept_route`** is kept for now; to be confirmed.
+
+## Derived Route attributes (decisions of 2026-11-30)
+User decisions, taken one attribute at a time. Status: **computed on 2026-11-30** by `Phase 1 - Purpose Definition/cleaning/derive_routes.py` (step of `run_all.py` after `enrich_dem.py`). The counts of the computed files coincide with the ones used to take the decisions; they are recorded in `data/entities/derived_validation.json`. The counts of this section are those of this run.
+
+### D7. `paved_pct` and `paved_tagged_pct` (CQ #6, share of asphalt)
+**Rule.** For each route, over its segments (`segment_ids`), weighted by `length_m`:
+- `paved_pct` = length with `surface_class = paved` / length with a known `surface_class` x 100. `surface_class` comes from the `surface` tag or, when the tag is missing, is inferred from `highway` / `tracktype` (`segments.surface_source`);
+- `paved_pct` = `null` if the known length is less than **90%** of the route;
+- `paved_tagged_pct` = share of the route length whose class comes from the `surface` tag (`surface_source = tag`): it says how much the value relies on inference.
+
+No threshold for "mostly asphalted" is stored: it is chosen in the query (e.g. `paved_pct > 50`; `paved_pct = 0` for no asphalt).
+
+| Option | Segments used | Minimum known length | Routes with a value (of 1757) |
+|---|---|---|---|
+| **A (chosen)** | tagged and inferred | 90% | **1753** |
+| B | tagged and inferred | 100% | 1698 |
+| C | tagged only | 90% | 466 |
+
+**Why A.** It gives a value to almost every route (1753 against 466 with tagged surfaces only), so CQ #6 can be asked on the whole set; B loses 55 routes for gaps shorter than 10% of their length. The inference is not hidden: `paved_tagged_pct` reports how much of each value rests on tags. No "mostly" threshold is stored, so that the query can serve different needs (no asphalt, mostly asphalted).
+
+**Limits.** The 90% threshold is a project choice (arbitrary, not from a convention). Part of the value relies on inferred classes: only 877 routes have a tagged surface on at least 50% of their length.
+
+### D8. `stroller_suitable` (CQ #3)
+**Rule** (three-valued).
+- `false` if at least one of these is known: `max_incline_pct` > **10**; a segment with a tagged `surface` outside the admitted list; `smoothness` worse than 3; `width_m` < **0.9**; `highway` = `steps` or `via_ferrata`, or a `via_ferrata_scale`; `sac_scale` >= 2.
+- `true` if nothing excludes the route, `max_incline_pct` is known and **every** segment has a tagged `surface`.
+- `null` (= not verified) otherwise.
+- Admitted surfaces: `asphalt`, `paved`, `concrete`, `concrete:plates`, `paving_stones`, `compacted`, `fine_gravel`.
+
+This replaces, for this attribute, the stricter statement of "Fields kept" (`true` only if *everything* is known): `smoothness` (9% filled) and `width_m` (8%) exclude a route only when tagged. An inferred surface class is not enough for `true`.
+
+| Option | Maximum slope | Admitted surfaces | `true` | `false` | `null` |
+|---|---|---|---|---|---|
+| **A (chosen)** | 10% | list above | **10** | 1734 | 13 |
+| B | 10% | list above + `gravel`, `sett` | 15 | 1726 | 16 |
+| C | 15% | list above + `gravel`, `sett` | 21 | 1705 | 31 |
+
+**Why A.** Gravel and setts are uncomfortable with a stroller, and the persona asks for short, flat, well-surfaced paths: a false `true` is worse than a missing one.
+
+**Limits.**
+- The thresholds (10%, 0.9 m, smoothness 3, SAC 2) and the surface list are project choices (arbitrary, not from a convention).
+- All 10 `true` routes are cycle routes (7 `bicycle`, 3 `mtb`), 0.3-4 km long; no hiking trail qualifies.
+- Main causes of exclusion (a route can have several): slope 1679 routes, surface 1279, SAC 1198.
+- A `true` does not exclude problems that are not tagged (width, smoothness).
+- The routes coming from `stroller.json` get no automatic `true`: nothing in the data declares them stroller-friendly (the filter was only in the query).
+
+### D9. `wheelchair_suitable` (CQ #11)
+**Rule** (three-valued).
+- `false` if at least one of these is known: `max_incline_pct` > **8**; a segment with a tagged `surface` outside the admitted list; `smoothness` worse than 2; `width_m` < 0.9; `highway` = `steps` or `via_ferrata`, or a `via_ferrata_scale`; `sac_scale` >= 2; a segment with `wheelchair = no`.
+- `true` if nothing excludes the route, `max_incline_pct` is known, every segment has a tagged `surface` (a segment with `wheelchair = yes` passes the surface check) and no segment has `wheelchair = limited`.
+- `null` (= not verified) otherwise.
+- Admitted surfaces: `asphalt`, `paved`, `concrete`, `concrete:plates`, `paving_stones`, `compacted` (no `fine_gravel`).
+
+**Result:** 7 `true`, 1740 `false`, 10 `null`.
+
+| Slope rule considered | `true` |
+|---|---|
+| 95th percentile <= 5% | 3 |
+| **R1 (chosen): 95th percentile <= 8%** | **7** |
+| 95th percentile <= 10% | 10 |
+| R2: above 8% on at most 1/3 of the route, 95th percentile <= 12% | 10 |
+| R3: above 8% on at most 1/3 of the route, no cap | 11 |
+
+**Why R1.** A tolerance on the share of the route limits how much exceeds 8%, not by how much (with R3 a route with stretches at 35% would be `true`); for a wheelchair a false `true` is a safety risk.
+
+**Reference for the 8%.** Italian DM 236/1989, taken as a reference only: it concerns accessibility in buildings and urban paths, not trails (ordinary value for external paths 5%, up to 8% where this is not possible). Checked on secondary sources only: **verify on the official text before citing it in the report**. Its rest landings and cross slope cannot be checked with our data.
+
+**Limits.**
+- The 95th percentile tolerates short steeper stretches (about 5% of the 100 m windows); the temporary diversions reach 18% on about 3% of their length.
+- The slope comes from a 30 m DEM: it is approximate.
+- `smoothness` and `width_m` are mostly missing on the segments of the suitable routes.
+- All 7 `true` routes are cycle routes; two are temporary diversions (`data/clean/OPEN_ISSUES.md` #11).
+- The other thresholds and the surface list are project choices.
+
+### D10. Estimated walking duration (CQ #7)
+**Problem.** `duration_forward_min` is filled on 64.6% of the routes and `duration_backward_min` on 62.2%: CQ #7 ("walkable in less than X hours") cannot be asked on the others.
+
+**Rule.**
+- `t_h` = `length_km` / **4 km/h**; `t_v` = `ascent_m` / **350 m/h** + `descent_m` / **500 m/h** (hours);
+- duration = max(`t_h`, `t_v`) + min(`t_h`, `t_v`) / 2, stored in minutes;
+- backward direction: the same formula with ascent and descent swapped;
+- a value stated by OSM always wins: only `null` values are filled;
+- new fields `duration_forward_source`, `duration_backward_source`: `tag` / `estimated` (`null` where there is no duration).
+
+**Scope.** Routes with `category` = `trail` or `foot`.
+
+| Category | Treatment | Reason |
+|---|---|---|
+| `trail`, `foot` | estimated where missing | CQ #7 is about walking |
+| `via_ferrata` (26) | left `null` | no declared duration to validate the formula against; the pace is very different |
+| `mtb`, `bicycle` | left `null` | CQ #7 refers to walking time |
+
+| Walking routes (`trail`, `foot`, `via_ferrata`: 1623) | Declared | Estimated | With a value |
+|---|---|---|---|
+| forward | 1135 | 462 | **1597 (98%)** |
+| backward | 1092 | 505 | **1597 (98%)** |
+
+**Validation.** The formula was applied to the trails that **have** a declared duration (1135 forward, 1089 backward comparisons), using the **DEM** ascent and descent and not the tagged ones, because 445 of the 462 forward estimates have both values from the DEM (11 both from the tag, 6 ascent from the tag and descent from the DEM). Error = (estimate - declared) / declared.
+
+| Option (km/h; ascent, descent m/h) | Median absolute error, forward / backward | Within ±20%, forward / backward | Under-estimated by more than 20%, forward / backward |
+|---|---|---|---|
+| A: 4; 400, 600 | 14% / 15% | 64% / 62% | 30% / 12% |
+| **B (chosen): 4; 350, 500** | 15% / 21% | **68%** / 48% | **17% / 8%** |
+| C: 4; 300, 500 | 19% / 24% | 51% / 42% | 15% / 7% |
+| D: no estimate | - | CQ #7 stays at 65% | - |
+
+**Why B.** For "walkable in less than X hours" the worst error is to promise a duration that is too short: B under-estimates much less often than A (17% against 30% forward) and keeps a similar median error forward. C under-estimates slightly less but is clearly less accurate. The price is a less precise backward estimate than A (median bias +16%, i.e. too long).
+
+**First test, not used for the choice.** With the elevation values as stored in `routes.json` (mostly tags on the routes with a declared duration) A had the lowest forward error (10% median). It does not represent the routes to be estimated, whose elevations come from the DEM.
+
+**Limits.**
+- The parameters are chosen by comparing three combinations on the same data used to measure the error: they are calibrated project values, not the application of a standard.
+- Terrain, difficulty and breaks are ignored; about one forward estimate in three is off by more than 20%.
+- The DEM measures ascent and descent along the geometry (`start` to `end`), which is not always the OSM `from` to `to` direction (`data/entities/dem.md`): on some routes forward and backward may be swapped.
+- Declared durations are themselves crowdsourced values.
+- The validation is reproducible: `derive_routes.py` repeats it at every run, for the three options, and writes it to `data/entities/derived_validation.json` (the table above rounds those values).
+
+### D11. `routes.municipalities_istat` (CQ #17, #18)
+**Problem.** Weather is stored per municipality (one point each), but a route has no municipality: it cannot be linked to its weather.
+
+**Rule.** `municipalities_istat` = list of **all** the municipalities whose area the route line crosses (any length > 0), ordered by the length of route inside each one, longest first (the first is the main municipality). Computed in UTM 32N from `routes_geometry.geojson` and `municipalities_boundaries.geojson`.
+
+| Option | Municipalities assigned | Routes with at least one (of 1757) | Per route, mean / maximum |
+|---|---|---|---|
+| **A (chosen)** | all those crossed | **1757** | 1.78 / 36 |
+| B | only with at least 100 m of route | 1716 (41 without) | 1.67 / 35 |
+| C | only the municipality of the start point | not computed | 1 / 1 |
+
+**Why A.** It covers every route, needs no threshold and misses no area: snow in a crossed municipality is not lost (relevant for safety). It also uses the same field name as the landmarks.
+
+**Query rules** (agreed; applied at query time, nothing is stored in the data). For a given date:
+| CQ | A route is ... | when |
+|---|---|---|
+| #17 | not wet | `dry` is true in **all** its municipalities (false in at least one: wet) |
+| #18 | snowy | `snow` is true in **at least one** of its municipalities (false in all: not snowy) |
+
+If an observation or a flag is missing and the other municipalities do not settle the answer, the result is "not verified".
+
+**Phase.** The field materialises the `crosses` relationship of the ER model as a reference field, in the same way as `municipality_istat` on the other spatial entities: it is treated as enrichment of the dataset. `hasWeather` is left to the later phases.
+
+**Limits.**
+- A route touching a border for a few metres also gets that municipality.
+- One weather point per municipality, at the median elevation: snow on high routes can be under-estimated.
+- 245 routes have more than 10% of their length outside the province: there is no weather for that part.
+
+### Effect of D7-D11
+`routes.json` goes from 41 to 48 fields: `paved_pct`, `paved_tagged_pct`, `stroller_suitable`, `wheelchair_suitable`, `duration_forward_source`, `duration_backward_source`, `municipalities_istat`. Values already filled are unchanged (checked against the previous file); `duration_*_min` was filled only where it was `null`. The files in `data/clean/` are unchanged.
+
+## D12. Relationship `hasStation` removed (2026-11-30)
+User decision. `hasStation` (Transport lift line -> Transport station) is removed from the ER model and from the report.
+
+| Option | For | Against |
+|---|---|---|
+| **A (chosen): remove it** | simpler model; no relationship to build without a question that uses it | lift lines are not linked to their stations |
+| B: keep it | it would tell which lift reaches a station near a route | to be built in a later phase; 16 lines would have no station |
+
+**Why A.** No CQ asks for it: CQ #10 is answered by `startsNear`, which reaches the stations directly.
+
+The lines and the stations stay in `transport.json`. If the link is needed later: in the raw export `data/public_transportation.json`, 188 of the 204 lines share at least one way node with a station (181 at least two), so no distance threshold is required.
+

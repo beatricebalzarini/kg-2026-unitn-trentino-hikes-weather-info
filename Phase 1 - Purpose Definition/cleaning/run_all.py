@@ -38,6 +38,7 @@ STEPS = [  # (script, what it needs)
     ("build_entities.py", "all data/clean files -> data/entities (one file per ER entity type)"),
     ("fetch_dem.py", "Copernicus DEM tiles in data/dem (downloaded once)"),
     ("enrich_dem.py", "data/entities + data/dem (fills missing elevations, ascent, slope)"),
+    ("derive_routes.py", "data/entities after enrich_dem (derived route attributes, field-review.md D7-D11)"),
     ("fetch_weather.py", "municipalities + DEM; Open-Meteo daily weather 2024-11-01 -> today (cached in data/weather, incremental)"),
     ("build_weather.py", "data/weather cache -> data/entities/weather_points, weather_observations, weather_manifest"),
     ("schema_report.py", "data/entities -> data/entities/SCHEMA.md"),

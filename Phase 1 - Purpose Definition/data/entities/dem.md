@@ -1,6 +1,6 @@
 # Elevation enrichment with the Copernicus DEM
 
-- **Scripts**: `cleaning/fetch_dem.py` (download, once) and `cleaning/enrich_dem.py` (steps of `run_all.py` after `build_entities.py`)
+- **Scripts**: `cleaning/fetch_dem.py` (download, once) and `cleaning/enrich_dem.py` (steps of `run_all.py` after `build_entities.py`; the DEM and profile functions are in `cleaning/dem_common.py`, also used by `derive_routes.py`)
 - **DEM**: Copernicus DEM GLO-30, 30 m grid (1 arc-second), EPSG:4326, 6 tiles of 1°×1° (N45–N46, E010–E012) chosen automatically from the extent of the entities (some border routes reach 12.5° E); 251 MB, stored in `data/dem/` (in `.gitignore`: download it again with `fetch_dem.py`). Public AWS bucket `copernicus-dem-30m`, no registration.
 - **Attribution (required)**: "Copernicus DEM © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved."
 - **Validation**: `data/entities/dem_validation.json`

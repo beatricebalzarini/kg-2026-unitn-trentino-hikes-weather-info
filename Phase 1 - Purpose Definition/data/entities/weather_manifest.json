@@ -4,30 +4,30 @@
  "api_note": "archived model runs (historical forecast), taken as true; Open-Meteo chooses the model by date (best_match); not a measurement, not a reanalysis",
  "timezone": "Europe/Rome",
  "period_start": "2024-11-01",
- "period_end": "2026-11-19",
+ "period_end": "2026-11-30",
  "preload_days_for_prev3": 3,
- "fetched_on": "2026-11-19",
+ "fetched_on": "2026-11-30",
  "weather_points": 166,
- "observations": 124334,
+ "observations": 126160,
  "flags": {
   "dry": {
-   "true": 37108,
-   "false": 87226,
+   "true": 37180,
+   "false": 88980,
    "null": 0
   },
   "good_weather": {
-   "true": 71822,
-   "false": 52512,
+   "true": 72665,
+   "false": 53495,
    "null": 0
   },
   "snow": {
-   "true": 27182,
-   "false": 97152,
+   "true": 28063,
+   "false": 98097,
    "null": 0
   },
   "frost": {
-   "true": 29494,
-   "false": 94840,
+   "true": 30620,
+   "false": 95540,
    "null": 0
   }
  },
