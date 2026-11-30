@@ -15,6 +15,7 @@
  "clean/landmarks.json": "35b087531a87",
  "clean/mtb.json": "89d4d4c59638",
  "clean/municipalities.json": "dbc5be187205",
+ "clean/parking.json": "8aaa4c4ca954",
  "clean/province.json": "de71efbc8451",
  "clean/rest_areas.json": "80e0597e47d0",
  "clean/tourist_info.json": "ebebb7b3ea35",
@@ -33,13 +34,14 @@
  "clean/via_ferrata_geometry.geojson": "d3ca587b98af",
  "entities/dem_validation.json": "80728a411e93",
  "entities/derived_validation.json": "d70433feb5b2",
- "entities/facilities.json": "3a55eed2678b",
+ "entities/facilities.json": "c8a498d28474",
  "entities/hospitality.json": "85ee8f67c866",
  "entities/landmarks.json": "5e210da63faf",
  "entities/municipalities.json": "24c503bf500c",
  "entities/province.json": "9b30d74789ed",
  "entities/routes.json": "61bf84be088e",
  "entities/segments.json": "eb9705c56c1e",
+ "entities/trailheads.json": "c09bcba343c6",
  "entities/transport.json": "cc96e03f3663",
  "entities/weather_manifest.json": "e5339a5feb89",
  "entities/weather_observations.json": "9bc97a139951",
@@ -48,5 +50,5 @@
  "entities/municipalities_boundaries.geojson": "dc46190c598c",
  "entities/province_boundary.geojson": "899006ee3f1d",
  "entities/routes_geometry.geojson": "bf059c576b37",
- "entities/SCHEMA.md": "fe900f034905"
+ "entities/SCHEMA.md": "d081af8cebfb"
 }

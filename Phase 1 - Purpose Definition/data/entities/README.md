@@ -1,6 +1,6 @@
 # data/entities — one file per entity type (ER model)
 
-The final data of Phase 1: **one JSON file per entity type** of the ER model (10 files: the OSM ones and the weather ones) (`../../ER-model.md`), built from the cleaned files in `../clean/` by `cleaning/build_entities.py` (last steps of `cleaning/run_all.py`). OSM data © OpenStreetMap contributors, ODbL.
+The final data of Phase 1: **one JSON file per entity type** of the ER model (11 files: the OSM ones, the trailheads and the weather ones) (`../../ER-model.md`), built from the cleaned files in `../clean/` by `cleaning/build_entities.py` (last steps of `cleaning/run_all.py`). OSM data © OpenStreetMap contributors, ODbL.
 
 **`dem.md`** documents the elevation enrichment with the Copernicus DEM (missing elevations, ascent/descent, `max_incline_pct`), with its validation in `dem_validation.json`.
 
@@ -14,13 +14,14 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (10
 | `segments.json` | Segment | 26,047 |
 | `landmarks.json` (+ `landmarks_geometry.geojson`, lake and glacier polygons) | Landmark | 9523 |
 | `hospitality.json` | Hospitality | 5698 |
-| `facilities.json` | Facility | 6026 |
+| `facilities.json` | Facility (including 5556 public car parks) | 11,582 |
+| `trailheads.json` | Trailhead (derived from the route endpoints) | 1043 |
 | `transport.json` | Transport | 3985 |
 | `municipalities.json` (+ `municipalities_boundaries.geojson`) | Municipality | 166 |
 | `province.json` (+ `province_boundary.geojson`) | Province | 1 |
 | `weather_points.json` | WeatherPoint | 166 |
 | `weather_observations.json` | WeatherObservation | 126,160 |
-| **total** | | **179,529** (OSM: 53,203; weather: 126,326) |
+| **total** | | **186,128** (OSM: 58,759; trailheads: 1043; weather: 126,326) |
 
 ## Uniform schema
 - Every row of a file has the **same fields in the same order**; `null` = not applicable or not known.
@@ -48,5 +49,7 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (10
 Elevations: every missing elevation, ascent/descent and `max_incline_pct` are filled from the Copernicus DEM (`dem.md`); OSM tags always win.
 
 Derived Route attributes (`derive_routes.py`): `paved_pct`, `paved_tagged_pct`, `stroller_suitable`, `wheelchair_suitable`, estimated walking durations (`duration_*_source = estimated`) and `municipalities_istat`. Rules, reasons and limits: `../../decisions.md` (D7-D11); check of the duration formula and counts: `derived_validation.json`.
+
+Trailheads (`build_trailheads.py`): route endpoints kept only near a car park, a stop, a hut or a municipality centre, with their routes and what is near them (`../../decisions.md`, D13).
 
 Not computed yet (integration step): the relationships (`passesBy`, `nearTo`, `startsNear`, `hasWeather`).

@@ -1,6 +1,6 @@
 # Raw exports not used as a source
 
-Three raw OSM exports in `../raw/` are not used to build the cleaned files: `singular_paths.json`, `trailheads.json` and the first `lakes.json`. They are kept unchanged in `../raw/`, because the raw data is never modified and the report refers to them. `parking.json` is not cleaned yet: see `../../OPEN_ISSUES.md` (#8).
+Two raw OSM exports in `../raw/` are not used: `singular_paths.json` and the first `lakes.json`. `trailheads.json` is not used as a source of its own: 2 of its 3 nodes are merged into the trailheads built from the route endpoints. The files are kept unchanged in `../raw/`, because the raw data is never modified and the report refers to them.
 
 ## singular_paths.json: discarded
 - **Source**: `../raw/singular_paths.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL). 11,954 `way` elements (`highway` = path 5357, track 3691, cycleway 2612, footway 276, pedestrian 18), each with `bounds` and full `geometry`.
@@ -22,7 +22,7 @@ Overlap of its way ids with the other datasets:
 ## lakes.json: replaced
 The first lake export has only the centre of each lake and glacier, so the large lakes and the border glaciers could not be filtered by province. It was replaced by `lakes_geom.json`, with the polygons (see `lakes.md`).
 
-## trailheads.json: not used as a source
+## trailheads.json: only merged into the derived trailheads
 - **Source**: `../raw/trailheads.json`. 3 `node` elements with `highway=trailhead`:
 
 | Name | Nearest endpoint of a kept route |
@@ -33,7 +33,7 @@ The first lake export has only the centre of each lake and glacier, so the large
 
 None of them coincides with the endpoint of a kept route, and 3 points are not enough to be useful.
 
-**This is not the end of the trailheads.** The first decision (option C below: no trailhead entity) was later changed: a `Trailhead` entity derived from the start and end points of the routes is planned, and the 3 nodes above are merged into it. The plan and its open choices are issue #6 of `../../OPEN_ISSUES.md`.
+**The trailheads were built anyway, from the routes.** The first decision (option C below: no trailhead entity) was later changed to option B: a `Trailhead` entity derived from the start and end points of the routes, kept only near a car park, a stop, a hut or a village centre (`../../decisions.md`, D13; `cleaning/build_trailheads.py`). The first two nodes above are merged into it (within 200 m); the third, 1.1 km from any route, is not used.
 
 ### Analysis made for the first decision
 A trailhead entity (`Trail startsAt Trailhead nearStop TransportStop`) would help CQ10 (reachable by public transport), CQ12 (trails near me) and the elderly and student personas.
@@ -52,4 +52,4 @@ The SAT network in OSM is split into numbered stretches, and many trails end **w
 Options:
 - **A**: one trailhead per cluster of endpoints (~2500 entities, mostly junctions).
 - **B**: trailheads only where an endpoint is near a transport stop, a hut, a village centre or a car park (car parks needed a new export, now `../raw/parking.json`).
-- **C**: no trailhead entity; use the route `start`/`end` directly. **First decision, later replaced by B (issue #6).**
+- **C**: no trailhead entity; use the route `start`/`end` directly. **First decision, later replaced by B (D13).**

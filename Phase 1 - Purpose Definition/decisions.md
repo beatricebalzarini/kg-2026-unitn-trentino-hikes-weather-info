@@ -1,6 +1,6 @@
 # Decision log (Phase 1)
 
-Record of the decisions taken in Phase 1 (Purpose Definition, information gathering) on the data: the problems solved while gathering the data, which attributes the entity files keep (field review, D1-D6), how the derived attributes are computed (D7-D11) and the changes to the model (D12). Each decision was taken by the team, with the options considered and the reason. Questions still open are in `OPEN_ISSUES.md`.
+Record of the decisions taken in Phase 1 (Purpose Definition, information gathering) on the data: the problems solved while gathering the data, which attributes the entity files keep (field review, D1-D6), how the derived attributes are computed (D7-D11) and the changes to the model (D12, D13). Each decision was taken by the team, with the options considered and the reason. Questions still open are in `OPEN_ISSUES.md`.
 
 The criterion is the list of the 19 competency questions of the project report and the ER model (`ER-model.md`). The field review (D1-D6, 2026-11-19) was made on an earlier draft of the questions; its CQ numbers were converted to the final numbering.
 
@@ -17,6 +17,8 @@ Issue numbers as in the first version of `OPEN_ISSUES.md`.
 | 7 | ~~Weather data~~ (it was handled by another team member; now done here) | `data/entities/weather.md` | **solved**: Open-Meteo Historical Forecast API, one point per municipality (166), 2024-11-01 → 2026-11-30 (126,160 daily rows, no missing values; extended on 2026-11-30), derived flags `dry`, `good_weather`, `snow`, `frost` (rules R2, thresholds in `cleaning/weather_rules.py`, the arbitrary ones documented). Weather entities `WeatherPoint` / `WeatherObservation` added to the ER model. `new_script.py` (removed, in the git history) is replaced by `fetch_weather.py` + `build_weather.py` (steps of `run_all.py`). Known limits (model data, elevation corrects only the temperature) in `weather.md`. The routes have `municipalities_istat` (D11); the relation Route → weather is built in Phase 4 | – |
 | 9 | **Hut building as a trail segment**: "Rifugio Boé" (way/42224521, a building) is a member of a trail relation, so it is in `ways.json` (no `highway`) and its perimeter counts in the trail length. Possibly other buildings among the 9 segments without `highway` | `data/clean/cross_file_duplicates.md`, `data/clean/trails.md`, `data/clean/foot_routes.md`, `data/clean/ways.md` | **solved**: ways tagged `building` are excluded from the route segments (3: Rifugio Boé, Rifugio Pisciadù, Santuario di Làghel). The other 10 segments without `highway` are kept: 2 via ferrata sections, 7 untagged/name-only ways (probably paths missing the tag), 1 `barrier=yes` followed by a trail | – |
 | 11 | **Temporary diversions among the routes**: "deviazione temporanea direzione Trento" (`relation/18543556`) and "deviazione temporanea direzione Bassano del Grappa" (`relation/18543644`), cycle routes that may no longer exist | `data/clean/mtb.md`, `data/entities/routes.json` | **decided** (2026-11-30, user decision): kept in the dataset and reported as a known limit; the rules of the derived attributes are not changed for them | to be re-checked in a new OSM export |
+| 6 | **Trailheads** (first decision: no trailhead entity, option C; then changed to option B) | `data/clean/unused_sources.md` | **solved** (2026-11-30): `Trailhead` entity built from the route endpoints (D13, `cleaning/build_trailheads.py`) | – |
+| 8 | **Car parks**: `data/raw/parking.json` (10,857) exported, not cleaned | `data/clean/parking.md` | **solved** (2026-11-30): public car parks off the street cleaned (5556) and added to the Facilities, `category = parking` (D13, `cleaning/clean_parking.py`) | – |
 
 # Field review: which attributes the entity files keep (issue #10, "too many `null` values")
 
@@ -238,4 +240,36 @@ User decision. `hasStation` (Transport lift line -> Transport station) is remove
 **Why A.** No CQ asks for it: CQ10 is answered by `startsNear`, which reaches the stations directly.
 
 The lines and the stations stay in `transport.json`. If the link is needed later: in the raw export `data/raw/public_transportation.json`, 188 of the 204 lines share at least one way node with a station (181 at least two), so no distance threshold is required.
+
+## D13. Trailheads and car parks (2026-11-30)
+User decision; it closes issues #6 and #8. It implements option B of the trailhead analysis (`data/clean/unused_sources.md`), chosen earlier instead of the first decision C (no trailhead entity).
+
+**Why.** Many routes start or end at a junction in the woods, not at a place one can reach. A trailhead tells where a route can actually be started, and what is there: a car park, a stop, a hut. It supports CQ10 (reachable by public transport) and CQ12 (routes starting near me), and the personas without a car (student, wheelchair user).
+
+**Rule** (`cleaning/build_trailheads.py`, distances in metres in UTM 32N):
+1. the `start` and `end` points of the routes inside the province (3240) are merged when linked by distances up to **100 m**; the trailhead is at the mean position;
+2. a merged point becomes a trailhead **only if** something useful is near it: a public car park within **300 m**, a stop or station within **300 m**, an alpine or wilderness hut within **300 m**, the centre of a municipality within **500 m**, or one of the OSM `highway=trailhead` nodes within **200 m**;
+3. the trailhead stores the routes that start or end there (`route_ids`) and the car parks, stops and huts within the radii (`parking_ids`, `stop_ids`, `hut_ids`): they are the reason why it exists;
+4. name: the OSM trailhead name if there is one, else "Partenza – " + the nearest named stop, hut or car park, else "Partenza sentieri – {municipality}" (`name_source` says which). Labels are not unique (two trailheads can be near the same hut): the key is `id`;
+5. elevation from the DEM.
+
+**Car parks** (`cleaning/clean_parking.py`): inside the province; public (`access` = yes, permissive or not stated); not along a street (`parking` = street_side, lane dropped); kept: name (generated if missing), type (as `subtype`), position, municipality, wikidata. They become Facilities with `category = parking`.
+
+| # | Choice | Options (simulated) | Chosen |
+|---|---|---|---|
+| 1 | Merge distance of the endpoints | 50 m: 2577 candidates; 100 m: 2498 | **100 m**: almost the same result, and the two sides of a road are joined |
+| 2 | Distance of stops and huts (car parks fixed at 300 m) | 200 m: 978 trailheads; 300 m: 1042; 500 m: 1208 | **300 m**, as the car parks: about 5 minutes on foot |
+| 3 | Village centre | centre of the municipality within 500 m (162 trailheads) | **kept**: it was part of option B; only the municipality centre is available, not every village |
+| 4 | Street-side and lane parking | included: 7024 car parks; excluded: 5558 | **excluded**: urban street parking; trailheads near a car park go only from 779 to 729 |
+| 5 | Fields of the car parks | `fee`, `capacity` | **not kept**: no CQ needs them (same criterion as the field review) |
+| 6 | The 3 OSM trailheads | 96 m and 152 m from a candidate; the third 1.1 km from any route | merged within **200 m**; the third is not used |
+| 7 | Links stored in the data | routes, car parks, stops, huts | **all stored** on the trailhead, like `segment_ids`: they define it, and CQ10 can be answered directly |
+
+**Result** (run of 2026-11-30): 1043 trailheads (1042 by the rule, 1 more kept because of an OSM trailhead); 1133 of 1757 routes have at least one. Near a car park 729, a stop 582, a hut 227, a municipality centre 162. 774 trailheads serve one route, 159 two, the others more. Car parks: 5556 (2 of the 5558 simulated fall outside the province polygon).
+
+**Limits.**
+- The radii are project choices (arbitrary, not from a convention); 300 m is a short walk, not a measured access path (a stop across a river or a motorway still counts).
+- 624 routes have no trailhead: they start and end at junctions far from any service. They keep `start` and `end`, so CQ12 still works on them.
+- Car parks with `access` not stated are taken as public; seasonal or paid access is not checked (`fee` is not kept).
+- The centre of a municipality is the administrative centre: smaller villages are not considered.
 

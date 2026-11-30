@@ -32,7 +32,7 @@ RAW = {  # cleaned file -> raw OSM export
     "via_ferrata": "via_ferrata_routes.json", "huts": "huts_landmarks.json", "landmarks": "huts_landmarks.json",
     "food_drink": "amenities.json", "lakes": "lakes_geom.json", "glaciers": "lakes_geom.json",
     "water_points": "mixed_pois.json", "cultural_landmarks": "mixed_pois.json", "guideposts": "mixed_pois.json",
-    "tourist_info": "mixed_pois.json", "rest_areas": "huts_landmarks.json",
+    "tourist_info": "mixed_pois.json", "rest_areas": "huts_landmarks.json", "parking": "parking.json",
     "transport_stops": "public_transportation.json", "aerialways": "public_transportation.json",
     "municipalities": "municipalities.json", "province": "province_boundaries.json",
 }
@@ -159,9 +159,9 @@ for file, r in facilities:                                           # emergency
     fac_rows.append({"id": r["osm_id"], **name_fields(r), "category": "emergency_shelter", **ele(r), **point(r), "municipality_istat": r["municipality_istat"],
                      **common_tail(r, file)})
 for file, cat in [("water_points", "water_point"), ("rest_areas", "rest_area"), ("guideposts", "guidepost"),
-                  ("tourist_info", "tourist_info")]:
+                  ("tourist_info", "tourist_info"), ("parking", "parking")]:
     for r in load(file):
-        sub = r.get("type") if file == "rest_areas" else (r["category"] if file in ("water_points", "tourist_info") else None)
+        sub = r.get("type") if file in ("rest_areas", "parking") else (r["category"] if file in ("water_points", "tourist_info") else None)
         fac_rows.append({"id": r["osm_id"], **name_fields(r), "category": cat, "subtype": sub,
                          "drinking": r.get("drinking"), "on_kept_route": r.get("on_kept_route"),
                          **ele(r), **point(r), "municipality_istat": r["municipality_istat"],

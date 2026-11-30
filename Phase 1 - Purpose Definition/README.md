@@ -45,7 +45,7 @@ Each object has a free-form `tags` dictionary (`name`, `surface`, `ele`, ...). A
 | Administrative | `province_boundaries`, `municipalities` | the province (1) and its 166 municipalities |
 | Other | `trailheads`, `parking` | 3 trailheads; 10,857 car parks |
 
-Each raw file has an explanatory `.md` next to it (overview, structure, fields, a list of suggested todos). `hotels`, `lakes_geom` and `parking` were exported later, to fill gaps found during the cleaning (see section 5).
+Each raw file has an explanatory `.md` next to it (overview, structure, fields). `hotels`, `lakes_geom` and `parking` were exported later, to fill gaps found during the cleaning (see section 5).
 
 ---
 
@@ -109,9 +109,10 @@ Shared helpers are in `poi_common.py`. For points, ways and relations are turned
 | `amenities` | `food_drink.json` | restaurants, bars, cafes, fast food, pubs; kept `cuisine`, `outdoor_seating`, `takeaway`, `diet_*`, `wheelchair` |
 | `accomodations` + `hotels` | `accommodations.json` | one file for all accommodation types; `stars` as an integer ("3S" → 3); same name + same category + within 200 m → merged (a structure mapped twice, or the units of a holiday village); the structures on Lake Garda are kept |
 | `lakes_geom` | `lakes.json` (160), `glaciers.json` (67) + polygon files | rule: **any part of the polygon inside Trentino**; `area_km2`, `area_inside_pct`, list of the Trentino municipalities touched; a point guaranteed inside the polygon. Lakes with the same name are different objects and are renamed ("Lago Nero (Pinzolo)", "Tre Laghi – basin 1"), the original name stays in `name_osm` |
+| `parking` | `parking` (5556) | only public car parks (`access` yes, permissive or not stated) off the street (no street-side or lane parking), inside the province; `fee` and `capacity` not kept (`data/clean/parking.md`, D13) |
 | `public_transportation` | `transport_stops` (3781), `aerialways` (204) | stops with the same name, mode and within 100 m merged; the 203 bus shelters parked earlier are matched to the nearest stop within 30 m (`has_shelter`); operators normalized; lift seats and capacity dropped |
 
-Not used as a source (`data/clean/unused_sources.md`): `singular_paths` (its useful ways are already in `ways.json`, the other 6930 belong to no route), `trailheads` (3 points, none at a route end; a `Trailhead` entity derived from the route endpoints is planned, `OPEN_ISSUES.md` #6), the first `lakes.json` export (replaced by `lakes_geom`). `parking` is exported but not cleaned yet (`OPEN_ISSUES.md` #8).
+Not used as a source (`data/clean/unused_sources.md`): `singular_paths` (its useful ways are already in `ways.json`, the other 6930 belong to no route), the first `lakes.json` export (replaced by `lakes_geom`). `trailheads` (3 points, none at a route end) is only merged into the trailheads built from the route endpoints (section 7e).
 
 ---
 
@@ -141,9 +142,9 @@ After each file was cleaned on its own, three problems appeared that no single f
 Three things were not possible with the first exports and needed new Overpass queries (documented in `data/raw/hotels.md`, `data/raw/lakes_geom.md`, `data/raw/parking.md`):
 - **Hotels were missing**: the first accommodation query had no `tourism=hotel|apartment|motel` → `hotels.json`, merged into `accommodations.json`.
 - **Lakes had no polygons**, so large lakes (Garda) and border glaciers could not be filtered by province → `lakes_geom.json`.
-- **Car parks** (optional): exported, not cleaned.
+- **Car parks**: exported for the trailheads; the public ones off the street are cleaned (section 3.4) and used in section 7e.
 
-Solved issues and decisions are in `decisions.md`; the questions still open (trailheads, car parks, two field choices) in `OPEN_ISSUES.md`.
+Solved issues and decisions are in `decisions.md`; the questions still open (two field choices) in `OPEN_ISSUES.md`.
 
 ---
 
@@ -161,7 +162,7 @@ The ER model did not change: only existing empty fields were filled, plus `Route
 ---
 
 ## 7. From the sources to the ER model
-With the ER model of `ER-model.md` (10 entity types: 8 OSM + 2 weather) fixed, the cleaned files were regrouped into **one file per entity type** by `build_entities.py`:
+With the ER model of `ER-model.md` (11 entity types: 8 from OSM, Trailhead derived from them, 2 weather) fixed, the cleaned files were regrouped into **one file per entity type** by `build_entities.py`:
 
 | Entity file | Entities | Built from (`data/clean/`) |
 |---|---|---|
@@ -169,13 +170,14 @@ With the ER model of `ER-model.md` (10 entity types: 8 OSM + 2 weather) fixed, t
 | `segments.json` | 26,047 | ways |
 | `landmarks.json` (+ `landmarks_geometry.geojson`) | 9523 | landmarks, lakes, glaciers, cultural_landmarks |
 | `hospitality.json` | 5698 | huts (alpine, wilderness), accommodations, food_drink |
-| `facilities.json` | 6026 | water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters) |
+| `facilities.json` | 11,582 | water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters), parking |
 | `transport.json` | 3985 | transport_stops, aerialways |
 | `municipalities.json` (+ boundaries) | 166 | municipalities |
 | `province.json` (+ boundary) | 1 | province |
+| `trailheads.json` | 1043 | derived from the route endpoints (`build_trailheads.py`, section 7e) |
 | `weather_points.json` | 166 | municipalities + DEM (see section 7b) |
 | `weather_observations.json` | 126,160 | Open-Meteo Historical Forecast API (see section 7b) |
-| **total** | **179,529** (OSM 53,203) | |
+| **total** | **186,128** (OSM 58,759) | |
 
 Modelling choices behind the grouping: lakes and glaciers are Landmarks (reached or seen along a route); fountains, rest areas, signposts and tourist offices are Facilities (otherwise "at least 3 landmarks" would be flooded by 4000 fountains); huts, accommodation and food & drink places are one Hospitality entity with two attributes, `overnight` and `food_service` (CQ5, CQ4); stops and lift lines are one Transport entity; Municipality and Province stay separate to keep the `partOf` relationship.
 
@@ -212,10 +214,14 @@ Checked: the counts coincide with the simulations used for the decisions, and no
 
 ---
 
+## 7e. Trailheads
+`build_trailheads.py` builds the `Trailhead` entity (`decisions.md`, D13): the start and end points of the routes inside the province are merged within 100 m, and a merged point is kept **only if** a public car park, a stop or station, or an alpine or wilderness hut is within 300 m, the centre of a municipality within 500 m, or an OSM trailhead within 200 m. Otherwise it is a junction in the woods. Each trailhead stores its routes (`route_ids`) and the car parks, stops and huts near it. Result: 1043 trailheads; 1133 of 1757 routes have at least one.
+
+---
+
 ## 8. What is not done yet (next steps)
 - **Relationships** that need spatial joins: `passesBy`, `nearTo`, `startsNear`, with the distances to be fixed (`crosses` is materialised as `routes.municipalities_istat`; the lift line – station link was dropped, `decisions.md` D12).
 - **Weather link**: the weather is downloaded (section 7b) and the routes have their municipalities (section 7d); the relation `hasWeather` is built in Phase 4.
-- **Trailheads and car parks**: decided (a `Trailhead` entity derived from the route endpoints; public car parks as Facility, those within 300 m of a start/end linked to the trailhead); plan to be approved, then implemented (`OPEN_ISSUES.md` #6, #8).
 - **Metadata** for the catalogue in `Metadata/` (from the `.md` files described here).
 - **Review of the `null` values**: done for the entity files (section 7c); still open: the `mtb_scale` derivation rule and `facilities.on_kept_route`. Also tracked as issue #10 in `OPEN_ISSUES.md`.
 
@@ -230,20 +236,21 @@ python -m venv .venv
 .venv/bin/python "Phase 1 - Purpose Definition/cleaning/run_all.py"
 ```
 
-It runs 21 steps in order (several scripts read the outputs of the previous ones), then runs integrity checks: ids unique and in the uniform format, every `segment_id` of a route exists, every municipality code exists, the province lists exactly the 166 municipalities. It writes a short fingerprint (SHA-256 hash) of every output in `cleaning/last_run_hashes.json`, so two runs can be compared file by file: **two consecutive runs on the same day give identical files** (the weather files grow with the date of the run).
+It runs 23 steps in order (several scripts read the outputs of the previous ones), then runs integrity checks: ids unique and in the uniform format, every `segment_id` of a route exists, every municipality code exists, the province lists exactly the 166 municipalities. It writes a short fingerprint (SHA-256 hash) of every output in `cleaning/last_run_hashes.json`, so two runs can be compared file by file: **two consecutive runs on the same day give identical files** (the weather files grow with the date of the run).
 
 | # | Step | Produces |
 |---|---|---|
 | 1–2 | `clean_province_boundaries`, `clean_municipalities` | province, municipalities |
 | 3–6 | `clean_trails`, `clean_mtb`, `clean_stroller`, `clean_via_ferrata` | routes |
 | 7 | `clean_ways` | segments |
-| 8–13 | `clean_huts_landmarks`, `clean_accommodations`, `clean_amenities`, `clean_lakes`, `clean_mixed_pois`, `clean_public_transport` | points of interest and transport |
-| 14 | `dedup_cross_files` | removes the duplicates between files |
-| 15 | `build_entities` | `data/entities/` (one file per ER entity) |
-| 16–17 | `fetch_dem`, `enrich_dem` | missing elevations, ascent, slope |
-| 18 | `derive_routes` | derived Route attributes and their check (section 7d) |
-| 19–20 | `fetch_weather`, `build_weather` | weather points, daily observations, manifest (section 7b) |
-| 21 | `schema_report` | `data/entities/SCHEMA.md` |
+| 8–14 | `clean_huts_landmarks`, `clean_accommodations`, `clean_amenities`, `clean_lakes`, `clean_mixed_pois`, `clean_public_transport`, `clean_parking` | points of interest, transport, car parks |
+| 15 | `dedup_cross_files` | removes the duplicates between files |
+| 16 | `build_entities` | `data/entities/` (one file per ER entity) |
+| 17–18 | `fetch_dem`, `enrich_dem` | missing elevations, ascent, slope |
+| 19 | `derive_routes` | derived Route attributes and their check (section 7d) |
+| 20 | `build_trailheads` | trailheads (section 7e) |
+| 21–22 | `fetch_weather`, `build_weather` | weather points, daily observations, manifest (section 7b) |
+| 23 | `schema_report` | `data/entities/SCHEMA.md` |
 
 **Important**: always rebuild with `run_all.py`. Running a single script alone can leave the files inconsistent (for example `clean_mixed_pois.py` rewrites files that `dedup_cross_files.py` then corrects).
 

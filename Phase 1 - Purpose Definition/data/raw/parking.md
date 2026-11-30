@@ -12,7 +12,7 @@
   );
   out center;
   ```
-  Optional dataset: it is needed only if trailheads are built later as "route endpoints near a car park / stop / hut / village" (option B in `../clean/unused_sources.md`; the first decision was option C, no trailhead entity).
+  Used to place the trailheads (option B in `../clean/unused_sources.md`, decision D13 in `../../decisions.md`): only the public car parks off the street are kept, see `../clean/parking.md`.
 
 
 * **Geographical Scope**: Car parks of the Autonomous Province of Trento (area of relation 45756). 10,855 of 10,857 fall inside the province polygon.

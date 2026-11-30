@@ -34,11 +34,13 @@ STEPS = [  # (script, what it needs)
     ("clean_lakes.py", "municipalities"),
     ("clean_mixed_pois.py", "huts, landmarks, lakes, glaciers, food_drink, accommodations, pending files, routes"),
     ("clean_public_transport.py", "_pending_bus_shelters, ways"),
+    ("clean_parking.py", "municipalities (public car parks, decisions.md D13)"),
     ("dedup_cross_files.py", "all the point files (rewrites them)"),
     ("build_entities.py", "all data/clean files -> data/entities (one file per ER entity type)"),
     ("fetch_dem.py", "Copernicus DEM tiles in data/dem (downloaded once)"),
     ("enrich_dem.py", "data/entities + data/dem (fills missing elevations, ascent, slope)"),
     ("derive_routes.py", "data/entities after enrich_dem (derived route attributes, decisions.md D7-D11)"),
+    ("build_trailheads.py", "routes, facilities (parking), transport, hospitality (trailheads, decisions.md D13)"),
     ("fetch_weather.py", "municipalities + DEM; Open-Meteo daily weather 2024-11-01 -> today (cached in data/weather, incremental)"),
     ("build_weather.py", "data/weather cache -> data/entities/weather_points, weather_observations, weather_manifest"),
     ("schema_report.py", "data/entities -> data/entities/SCHEMA.md"),
@@ -50,7 +52,7 @@ ENTITY_FILES = {
     "municipalities": "osm_id", "huts": "osm_id", "landmarks": "osm_id", "accommodations": "osm_id",
     "food_drink": "osm_id", "lakes": "osm_id", "glaciers": "osm_id", "water_points": "osm_id",
     "cultural_landmarks": "osm_id", "guideposts": "osm_id", "tourist_info": "osm_id", "rest_areas": "osm_id",
-    "transport_stops": "osm_id", "aerialways": "osm_id",
+    "transport_stops": "osm_id", "aerialways": "osm_id", "parking": "osm_id",
 }
 ROUTES = ("trails", "mtb", "foot_routes", "via_ferrata")
 

@@ -12,13 +12,14 @@ Every row of a file has the same fields in the same order; `null` = not applicab
 | `segments.json` | Segment | 26047 | 14 | ways |
 | `landmarks.json` | Landmark | 9523 | 16 | landmarks, lakes, glaciers, cultural_landmarks |
 | `hospitality.json` | Hospitality | 5698 | 19 | huts (alpine and wilderness huts), accommodations, food_drink |
-| `facilities.json` | Facility | 6026 | 15 | water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters) |
+| `facilities.json` | Facility | 11582 | 15 | water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters), parking (public car parks) |
 | `transport.json` | Transport | 3985 | 17 | transport_stops, aerialways |
+| `trailheads.json` | Trailhead | 1043 | 16 | derived from routes, facilities, transport, hospitality (build_trailheads.py) |
 | `municipalities.json` | Municipality | 166 | 13 | municipalities |
 | `province.json` | Province | 1 | 13 | province |
 | `weather_points.json` | WeatherPoint | 166 | 7 | municipalities + DEM (fetch_weather.py) |
 | `weather_observations.json` | WeatherObservation | 126160 | 19 | Open-Meteo Historical Forecast API (fetch_weather.py, build_weather.py) |
-| **total** | | **179529** | | |
+| **total** | | **186128** | | |
 
 ## References between files
 
@@ -32,6 +33,9 @@ Every row of a file has the same fields in the same order; `null` = not applicab
 | `weather_observations.weather_point_id` | `weather_points.id` | observed at |
 | `routes.municipalities_istat` | `municipalities.id` | municipalities crossed (in the data) |
 | `routes ↔ weather` | `–` | via `routes.municipalities_istat` and the date; relation to be built (Phase 4) |
+| `trailheads.route_ids` | `routes.id` | startsAt (in the data) |
+| `trailheads.parking_ids / stop_ids / hut_ids` | `facilities.id / transport.id / hospitality.id` | near (in the data, within 300 m) |
+| `trailheads.municipality_istat` | `municipalities.id` | locatedIn |
 | `routes ↔ landmarks / facilities / hospitality / transport` | `–` | passesBy, nearTo, startsNear: spatial joins, to be computed (Phase 4) |
 
 Geometry files:
@@ -166,27 +170,27 @@ A place where one can eat and/or sleep. Built from: huts (alpine and wilderness 
 | `wikidata` | string | 3% | e.g. `Q2142849` | Wikidata QID, for external linking |
 | `source_dataset` | string | 100% | `amenities.json` 2957, `hotels.json` 1747, `accomodations.json` 600, `huts_landmarks.json` 394 | the raw OSM export the entity comes from (in `data/`) |
 
-## Facility — `facilities.json` (6026)
+## Facility — `facilities.json` (11582)
 
-A service along the way. Built from: water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters).
+A service along the way. Built from: water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters), parking (public car parks).
 
 | Field | Type | Filled | Values | Meaning |
 |---|---|---|---|---|
 | `id` | string | 100% | e.g. `node/10121476469` | identifying attribute: `{osm type}/{osm id}` (e.g. `way/123`); ISTAT code for municipalities and the province; `via_ferrata/<slug>` for via ferrata rebuilt from several ways. It becomes the entity URI |
 | `name` | string | 100% | e.g. `Riparo – Segonzano` | label; unnamed objects get a generated label `{type} – {municipality}` |
-| `name_source` | string | 100% | `generated` 4517, `name` 1509 | where `name` comes from: `name` (OSM name), `name_stage` (OSM name + stage), `name_disambiguated` (OSM name + basin/part/municipality to make it unique), `ref_from_to` / `ref` / `from_to` (built from the trail number and places), `generated` |
-| `name_osm` | string | 25% | e.g. `Malga Senaso di Sopra` | the OSM `name` tag, when there is one |
-| `category` | string | 100% | `water_point` 3950, `guidepost` 1352, `emergency_shelter` 351, `rest_area` 268, `tourist_info` 105 | the subtype of the entity (see the values) |
-| `subtype` | string | 72% | `drinking_water` 3926, `gazebo` 213, `office` 103, `picnic_shelter` 49, `fountain` 24, `sun_shelter` 2, `pavilion` 2, `visitor_centre` 2, `picnic_table` 1, `cabana` 1 | finer type inside the category |
-| `drinking` | boolean | 65% | `True` 3931, `False` 10 | drinkable water (water points) |
-| `on_kept_route` | boolean | 22% | `False` 935, `True` 417 | the guidepost belongs to a route of routes.json |
+| `name_source` | string | 100% | `generated` 9776, `name` 1806 | where `name` comes from: `name` (OSM name), `name_stage` (OSM name + stage), `name_disambiguated` (OSM name + basin/part/municipality to make it unique), `ref_from_to` / `ref` / `from_to` (built from the trail number and places), `generated` |
+| `name_osm` | string | 16% | e.g. `Malga Senaso di Sopra` | the OSM `name` tag, when there is one |
+| `category` | string | 100% | `parking` 5556, `water_point` 3950, `guidepost` 1352, `emergency_shelter` 351, `rest_area` 268, `tourist_info` 105 | the subtype of the entity (see the values) |
+| `subtype` | string | 71% | e.g. `drinking_water` | finer type: water point kind, rest area kind, tourist info kind, car park kind (`parking` tag: surface, underground, ...) |
+| `drinking` | boolean | 34% | `True` 3931, `False` 10 | drinkable water (water points) |
+| `on_kept_route` | boolean | 12% | `False` 935, `True` 417 | the guidepost belongs to a route of routes.json |
 | `ele_m` | int | 100% | 64 – 2897 | elevation in metres |
-| `ele_source` | string | 100% | `dem` 5122, `tag` 904 | `tag` (OSM), `dem` (Copernicus DEM GLO-30, see `dem.md`); routes: `tag+dem` when some of the ele_* fields are tags and the others DEM |
+| `ele_source` | string | 100% | `dem` 10678, `tag` 904 | `tag` (OSM), `dem` (Copernicus DEM GLO-30, see `dem.md`); routes: `tag+dem` when some of the ele_* fields are tags and the others DEM |
 | `lat` | float | 100% | 45.6926359 – 46.5227642 | latitude (WGS84) of the representative point |
 | `lon` | float | 100% | 10.4834715 – 11.9597708 | longitude (WGS84) of the representative point |
 | `municipality_istat` | string | 100% | e.g. `022172` | ISTAT code of the municipality containing the point (→ municipalities.id) |
 | `wikidata` | string | 0% | e.g. `Q21235056` | Wikidata QID, for external linking |
-| `source_dataset` | string | 100% | `mixed_pois.json` 5407, `huts_landmarks.json` 619 | the raw OSM export the entity comes from (in `data/`) |
+| `source_dataset` | string | 100% | `parking.json` 5556, `mixed_pois.json` 5407, `huts_landmarks.json` 619 | the raw OSM export the entity comes from (in `data/`) |
 
 ## Transport — `transport.json` (3985)
 
@@ -211,6 +215,29 @@ Where one boards a means of transport, or a lift line. Built from: transport_sto
 | `municipality_istat` | string | 100% | e.g. `022025` | ISTAT code of the municipality containing the point (→ municipalities.id) |
 | `wikidata` | string | 2% | e.g. `Q3969434` | Wikidata QID, for external linking |
 | `source_dataset` | string | 100% | `public_transportation.json` 3985 | the raw OSM export the entity comes from (in `data/`) |
+
+## Trailhead — `trailheads.json` (1043)
+
+A starting point of routes that can be reached: route endpoints merged within 100 m and kept only near a car park, a stop, a hut, a municipality centre or an OSM trailhead (decisions.md, D13). Built from: derived from routes, facilities, transport, hospitality (build_trailheads.py).
+
+| Field | Type | Filled | Values | Meaning |
+|---|---|---|---|---|
+| `id` | string | 100% | e.g. `trailhead/45.69602_10.97546` | identifying attribute: `trailhead/{lat}_{lon}` of its position (5 decimals) |
+| `name` | string | 100% | e.g. `Partenza sentieri – Ala` | label: the name of an OSM trailhead, else `Partenza – ` + the name of the nearest named stop, hut or car park, else `Partenza sentieri – {municipality}` |
+| `name_source` | string | 100% | `near_stop` 551, `generated` 258, `near_hut` 201, `near_parking` 32, `osm_trailhead` 1 | `osm_trailhead`, `near_stop`, `near_hut`, `near_parking`, `generated` |
+| `category` | string | 100% | `trailhead` 1043 | always `trailhead` |
+| `route_ids` | list | 100% | e.g. `["relation/11304214"]` | routes that start or end here (→ routes.id): relation startsAt |
+| `parking_ids` | list | 100% | e.g. `["way/825488257"]` | public car parks within 300 m, nearest first (→ facilities.id) |
+| `stop_ids` | list | 100% | e.g. `[]` | stops and stations within 300 m, nearest first (→ transport.id) |
+| `hut_ids` | list | 100% | e.g. `[]` | alpine and wilderness huts within 300 m, nearest first (→ hospitality.id) |
+| `near_municipality_centre` | boolean | 100% | `False` 881, `True` 162 | within 500 m of the centre of a municipality |
+| `osm_trailhead_ids` | list | 100% | e.g. `[]` | OSM `highway=trailhead` nodes merged here (within 200 m) |
+| `ele_m` | int | 100% | 67 – 3527 | elevation in metres |
+| `ele_source` | string | 100% | `dem` 1043 | `dem` |
+| `lat` | float | 100% | 45.6960183 – 46.5169967 | latitude (WGS84) of the representative point |
+| `lon` | float | 100% | 10.5113403 – 11.9443642 | longitude (WGS84) of the representative point |
+| `municipality_istat` | string | 100% | e.g. `022001` | ISTAT code of the municipality containing the point (→ municipalities.id) |
+| `source_dataset` | string | 100% | `derived: route endpoints` 1043 | derived from the route endpoints |
 
 ## Municipality — `municipalities.json` (166)
 

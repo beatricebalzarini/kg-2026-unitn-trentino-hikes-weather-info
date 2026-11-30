@@ -29,8 +29,9 @@ How to rebuild, conventions (ids, provenance, generated labels, geometry, duplic
 | `rest_areas.json` | 268 | huts_landmarks.json | `mixed_pois.md` |
 | `transport_stops.json` | 3781 | public_transportation.json (+ bus shelters) | `public_transportation.md` |
 | `aerialways.json` | 204 | public_transportation.json | `public_transportation.md` |
-| **Total** | **53,202** | | |
+| `parking.json` | 5556 | parking.json | `parking.md` |
+| **Total** | **58,758** | | |
 
-Not used: `singular_paths.json`, `trailheads.json`, `lakes.json` (replaced by `lakes_geom.json`): see `unused_sources.md`. `parking.json` is not cleaned yet (`../../OPEN_ISSUES.md`, #8).
+Not used: `singular_paths.json`, `lakes.json` (replaced by `lakes_geom.json`); `trailheads.json` is only merged into the trailheads built in `../entities/`: see `unused_sources.md`.
 
 Technical files: `_pending_bus_shelters.json`, `_pending_rest_areas.json` are intermediate files between steps (`_pending_accommodations.json` is no longer written: nothing is pending since the hotels were added); `_unmatched_bus_shelters.json` (42 shelters with no stop); `_shared_objects.json` (13 objects with two roles).

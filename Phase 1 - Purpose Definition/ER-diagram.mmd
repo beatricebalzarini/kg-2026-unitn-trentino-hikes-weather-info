@@ -1,4 +1,5 @@
 %% ER model of the Trentino hikes KG. Companion of ER-model.md (attributes, relationships, CQ coverage).
+%% Provenance fields (*_source, paved_tagged_pct) are left out of the diagram to keep it compact: see ER-model.md.
 %% Colours = focus (see the legend boxes): blue = Common; green = Core; red = Contextual.
 erDiagram
     ROUTE }o--|{ SEGMENT : hasSegment
@@ -6,6 +7,11 @@ erDiagram
     ROUTE }o--o{ FACILITY : passesBy
     ROUTE }o--o{ HOSPITALITY : nearTo
     ROUTE }o--o{ TRANSPORT : startsNear
+    ROUTE }o--o{ TRAILHEAD : startsAt
+    TRAILHEAD }o--o{ FACILITY : near
+    TRAILHEAD }o--o{ TRANSPORT : near
+    TRAILHEAD }o--o{ HOSPITALITY : near
+    TRAILHEAD }o--|| MUNICIPALITY : locatedIn
     ROUTE }o--|{ MUNICIPALITY : crosses
     LANDMARK }o--|{ MUNICIPALITY : locatedIn
     HOSPITALITY }o--|| MUNICIPALITY : locatedIn
@@ -27,8 +33,6 @@ erDiagram
         float distance_km
         int duration_forward_min
         int duration_backward_min
-        string duration_forward_source
-        string duration_backward_source
         int ascent_m
         int descent_m
         int ele_max_m
@@ -38,7 +42,6 @@ erDiagram
         boolean roundtrip
         float max_incline_pct
         float paved_pct
-        float paved_tagged_pct
         boolean stroller_suitable
         boolean wheelchair_suitable
     }
@@ -92,6 +95,14 @@ erDiagram
         float lat
         float lon
     }
+    TRAILHEAD {
+        string id
+        string name
+        boolean near_municipality_centre
+        int ele_m
+        float lat
+        float lon
+    }
     MUNICIPALITY {
         string id
         string name
@@ -135,4 +146,4 @@ erDiagram
 
     class LANDMARK,MUNICIPALITY,PROVINCE,COMMON_LEGEND common
     class ROUTE,HOSPITALITY,TRANSPORT,WEATHEROBSERVATION,CORE_LEGEND core
-    class SEGMENT,FACILITY,WEATHERPOINT,CONTEXTUAL_LEGEND contextual
+    class SEGMENT,FACILITY,TRAILHEAD,WEATHERPOINT,CONTEXTUAL_LEGEND contextual
