@@ -220,7 +220,7 @@ Checked: the counts coincide with the simulations used for the decisions, and no
 ---
 
 ## 8. What is not done yet (next steps)
-- **Relationships** that need spatial joins: `passesBy`, `nearTo`, `startsNear`, with the distances to be fixed (`crosses` is materialised as `routes.municipalities_istat`; the lift line – station link was dropped, `decisions.md` D12).
+- **Relationships** that need spatial joins: `passesBy`, `nearTo`, with the distances to be fixed (`crosses` is materialised as `routes.municipalities_istat`; the lift line – station link was dropped, D12; `startsNear` is replaced by the trailheads, D14).
 - **Weather link**: the weather is downloaded (section 7b) and the routes have their municipalities (section 7d); the relation `hasWeather` is built in Phase 4.
 - **Metadata** for the catalogue in `Metadata/` (from the `.md` files described here).
 - **Review of the `null` values**: done for the entity files (section 7c); still open: the `mtb_scale` derivation rule and `facilities.on_kept_route`. Also tracked as issue #10 in `OPEN_ISSUES.md`.

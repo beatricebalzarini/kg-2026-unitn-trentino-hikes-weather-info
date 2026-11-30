@@ -36,7 +36,7 @@ Every row of a file has the same fields in the same order; `null` = not applicab
 | `trailheads.route_ids` | `routes.id` | startsAt (in the data) |
 | `trailheads.parking_ids / stop_ids / hut_ids` | `facilities.id / transport.id / hospitality.id` | near (in the data, within 300 m) |
 | `trailheads.municipality_istat` | `municipalities.id` | locatedIn |
-| `routes ↔ landmarks / facilities / hospitality / transport` | `–` | passesBy, nearTo, startsNear: spatial joins, to be computed (Phase 4) |
+| `routes ↔ landmarks / facilities / hospitality / transport` | `–` | passesBy, nearTo: spatial joins, to be computed (Phase 4); route → stop goes through the trailheads |
 
 Geometry files:
 

@@ -237,7 +237,7 @@ User decision. `hasStation` (Transport lift line -> Transport station) is remove
 | **A (chosen): remove it** | simpler model; no relationship to build without a question that uses it | lift lines are not linked to their stations |
 | B: keep it | it would tell which lift reaches a station near a route | to be built in a later phase; 16 lines would have no station |
 
-**Why A.** No CQ asks for it: CQ10 is answered by `startsNear`, which reaches the stations directly.
+**Why A.** No CQ asks for it: CQ10 is answered through the trailheads, which reach the stations directly (D13, D14).
 
 The lines and the stations stay in `transport.json`. If the link is needed later: in the raw export `data/raw/public_transportation.json`, 188 of the 204 lines share at least one way node with a station (181 at least two), so no distance threshold is required.
 
@@ -272,4 +272,18 @@ User decision; it closes issues #6 and #8. It implements option B of the trailhe
 - 624 routes have no trailhead: they start and end at junctions far from any service. They keep `start` and `end`, so CQ12 still works on them.
 - Car parks with `access` not stated are taken as public; seasonal or paid access is not checked (`fee` is not kept).
 - The centre of a municipality is the administrative centre: smaller villages are not considered.
+
+## D14. Relationship `startsNear` removed (2026-11-30)
+User decision. `startsNear` (Route -> Transport, the stops near the start or end of a route) was planned for CQ10 and never computed. It is removed from the ER model and from the report.
+
+**Why.** After D13 the same information is in the data, through the trailheads: Route -startsAt-> Trailhead -near-> Transport. A route endpoint with a stop within 300 m always becomes a trailhead, linked to that stop. Number of routes reachable by public transport:
+
+| How | Routes |
+|---|---|
+| through the trailheads (in the data) | **662** |
+| `startsNear` with the same distance (300 m) | 663 |
+| `startsNear` with 500 m | 827 |
+| `startsNear` with 1 km | 1078 |
+
+At the same distance `startsNear` adds one route. A larger distance would call "reachable by public transport" a route with a stop 1 km away, against the 300 m chosen in D13. Removing it keeps one rule and a simpler model.
 

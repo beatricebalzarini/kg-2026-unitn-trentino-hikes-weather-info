@@ -52,4 +52,4 @@ Derived Route attributes (`derive_routes.py`): `paved_pct`, `paved_tagged_pct`, 
 
 Trailheads (`build_trailheads.py`): route endpoints kept only near a car park, a stop, a hut or a municipality centre, with their routes and what is near them (`../../decisions.md`, D13).
 
-Not computed yet (integration step): the relationships (`passesBy`, `nearTo`, `startsNear`, `hasWeather`).
+Not computed yet (integration step): the relationships (`passesBy`, `nearTo`, `hasWeather`).

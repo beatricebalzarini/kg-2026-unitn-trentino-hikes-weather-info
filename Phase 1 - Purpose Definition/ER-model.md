@@ -208,7 +208,6 @@ Rules and thresholds of the derived flags: `cleaning/weather_rules.py`, describe
 | passesBy | Route → Landmark | N : M | spatial join (to compute) | #8, #16, student persona (≥ 3 landmarks), couple persona |
 | passesBy | Route → Facility | N : M | spatial join (to compute) | water points / rest areas along the way |
 | nearTo | Route → Hospitality | N : M | spatial join (to compute) | #4, #5, alpinist persona (bivouacs) |
-| startsNear | Route → Transport | N : M | spatial join on `start`/`end` (to compute) | #10, student persona |
 | startsAt | Route → Trailhead | N : M (a route has 0, 1 or 2 trailheads) | in the data (`trailheads.route_ids`, D13) | #10, #12 |
 | near | Trailhead → Facility (car park), Transport (stop), Hospitality (hut) | N : M | in the data (`parking_ids`, `stop_ids`, `hut_ids`, within 300 m, D13) | #10, student and elderly personas |
 | locatedIn | Trailhead → Municipality | N : 1 | in the data (`municipality_istat`) | zone queries |
@@ -234,7 +233,7 @@ Numbering of the final list of 19 CQs (project report).
 | 7 | less than X hours | Route.duration_forward_min, duration_backward_min |
 | 8 | reach X m a.s.l. | Route.ele_max_m (OSM tag, else DEM); Landmark.ele_m of the landmarks it passes by |
 | 9 | by bike | Route.category ∈ {mtb, bicycle}; Segment.bicycle_allowed |
-| 10 | reachable by public transport | Route –startsAt→ Trailhead –near→ Transport (in the data); Route –startsNear→ Transport (to compute, also for the routes without a trailhead) |
+| 10 | reachable by public transport | Route –startsAt→ Trailhead –near→ Transport (in the data; `startsNear` was removed, D14) |
 | 11 | wheelchair | Route.wheelchair_suitable *(derived, D9)* |
 | 12 | near me | Trailhead location, else Route.start / end (distance at query time) |
 | 13 | length X | Route.length_km / distance_km |
