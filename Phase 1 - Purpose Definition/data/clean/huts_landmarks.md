@@ -1,6 +1,6 @@
 # Cleaning: huts_landmarks.json → huts.json + landmarks.json
 
-- **Source**: `data/huts_landmarks.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/huts_landmarks.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_huts_landmarks.py` (shared POI helpers in `cleaning/poi_common.py`)
 - **Other input**: `data/clean/municipalities_boundaries.geojson` (municipality of each point)
 - **Outputs**:
@@ -53,20 +53,20 @@ Notes:
 | `osm_id` | `"{type}/{id}"` (e.g. `node/123`): OSM ids are unique only together with the type | key |
 | `name` | `name`; if missing, generated label (see below) | label |
 | `name_source` | `name` or `generated` | provenance |
-| `category` | `alpine_hut` 234, `wilderness_hut` 160, `emergency_shelter` 351 | #5, alpinist persona (bivouacs) |
-| `ele_m` | `ele` → integer metres (344 filled) | #9 |
+| `category` | `alpine_hut` 234, `wilderness_hut` 160, `emergency_shelter` 351 | CQ5, alpinist persona (bivouacs) |
+| `ele_m` | `ele` → integer metres (344 filled) | CQ8 |
 | `lat`, `lon` | node position or `center` | spatial joins |
-| `municipality_istat` | point-in-polygon with the municipalities | #22 |
+| `municipality_istat` | point-in-polygon with the municipalities | CQ19 |
 | `wikidata` | as is (94); kept wherever present (user decision) | linking |
 | `operator` | list, normalized: every SAT spelling and section ("Società degli Alpinisti Tridentini", "SAT Ala", "S.A.T. Aldeno", "sezione SAT di Storo", ...) → `SAT`; CAI sections → `CAI`; AVS → `AVS`; "privato" → `private`; a pair of coordinates written as operator is dropped. Operators that are names of private persons (managers/owners) are kept as they are: they are public OSM data (user decision) | – |
-| `capacity` | `capacity` → integer; if missing, `beds` (110 filled) | #5 |
+| `capacity` | `capacity` → integer; if missing, `beds` (110 filled) | CQ5 |
 | `capacity_source` | `capacity` 94, `beds` 17, `null` | provenance |
-| `winter_room` | `yes`/`no` → boolean (34 filled) | #5, winter |
+| `winter_room` | `yes`/`no` → boolean (34 filled) | CQ5, winter |
 | `opening_hours` | as is (free OSM syntax, also Italian text) | – |
 | `fee` | `yes`/`no` → boolean (`donation` → null) | – |
-| `food_service` | **`true` only if a tag says so**: `cuisine` set, or `amenity` = restaurant / bar / cafe / fast_food / pub (also multi-valued, e.g. `restaurant;cafe`). **Otherwise `null` = not verified**: it is not inferred from `alpine_hut` (user decision) | #4 |
+| `food_service` | **`true` only if a tag says so**: `cuisine` set, or `amenity` = restaurant / bar / cafe / fast_food / pub (also multi-valued, e.g. `restaurant;cafe`). **Otherwise `null` = not verified**: it is not inferred from `alpine_hut` (user decision) | CQ4 |
 | `food_service_source` | `tag` or `null` | provenance |
-| `cuisine` | `cuisine` → list (lowercase, split on `;`/`,`, `italian_pizza` → `pizza`), 23 huts. Added in the amenities step: 48 huts are also in `amenities.json` with identical tags, so they are kept only here (see `food_drink.md`) | #4 |
+| `cuisine` | `cuisine` → list (lowercase, split on `;`/`,`, `italian_pizza` → `pizza`), 23 huts. Added in the amenities step: 48 huts are also in `amenities.json` with identical tags, so they are kept only here (see `food_drink.md`) | CQ4 |
 | `phone` | list from `phone` + `contact:phone` + `contact:mobile` + `mobile`: multiple numbers split on `;`, spaces/dashes removed, `00` → `+`, `+39` added when missing, deduplicated | contacts (kept for now, user decision) |
 | `email` | `email`, else `contact:email` | contacts |
 | `website` | `website`, else `contact:website` | contacts |
@@ -74,7 +74,7 @@ Notes:
 ### `landmarks.json`
 | Field | Source / transformation | CQ |
 |---|---|---|
-| `osm_id`, `name`, `name_source`, `category`, `ele_m`, `lat`, `lon`, `municipality_istat`, `wikidata` | as for the huts | #21, student persona (≥ 3 landmarks), #9 |
+| `osm_id`, `name`, `name_source`, `category`, `ele_m`, `lat`, `lon`, `municipality_istat`, `wikidata` | as for the huts | CQ16, student persona (≥ 3 landmarks), CQ8 |
 | `category` | `peak` 1973, `viewpoint` 932, `saddle` 712, `cave_entrance` 526, `waterfall` 233, `cliff` 10 | |
 | `mountain_pass` | `true` when `mountain_pass=yes` (354 saddles), else `null` | – |
 

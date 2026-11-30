@@ -41,18 +41,3 @@
 
 
 * **Aerialway tags**: `aerialway:capacity`, `aerialway:duration`, `aerialway:occupancy` on the lifts.
-
-
-# todo:
-- remove timestamp
-- divide per highway e aerialway
-- remove lit, tracktype, bounds and geometry
-
-## suggested todo:
-- this file has no geometry, so the ways cannot be drawn or intersected with municipalities: re-export with `out geom` (or `out center`), or join it with ways.json/singular_paths.json by `id` to get the geometry
-- split it into `road/way` (`highway`) and `aerialway` as already planned, and put the 19 lifts together with the cable cars of public_transportation.json
-- remove the urban/car tags that do not matter to a stroller or a bike: `maxspeed`, `maxspeed:type`, `lanes`, `lane_markings`, `junction`, `sidewalk`, `layer`, `crossing`
-- keep a short quality profile: `surface`, `smoothness`, `width`, `incline`, `bicycle`, `foot`, `wheelchair` and `mtb:scale`
-- convert `surface`/`smoothness` into an ordered quality level (for example 1 = best) usable to rank "stroller-friendly" ways
-- remove the many `*:etymology*` tags, `source*` and `old_ref`
-- check the overlap with ways.json and singular_paths.json (the same `id` can appear in several files): decide which file is the source of truth for geometry and which for attributes

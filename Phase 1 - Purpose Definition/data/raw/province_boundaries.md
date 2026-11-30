@@ -45,14 +45,3 @@
 ### Optional Fields & Explanation
 
 * **Multilingual names**: `name:ca`, `name:cim`, `name:de`, `name:es`, `name:fr`, `name:fur`, `name:hu`, `name:it`, `name:ko`, `name:mhn`, `name:ru`, `name:sk` and the `official_name:cim`, `official_name:de`, `official_name:lld`, `official_name:mhn` variants.
-
-
-# todo:
-- remove timestamp
-
-## suggested todo:
-- keep a single entity for the province (`ref:ISTAT` 022, `name`, `ISO3166-2`, `wikidata`, the `admin_centre` point) and drop the other tags (`ref:nuts*`, `official_name:*`, the many `name:*` translations)
-- move the 170 `outer` ways (about 21,000 points) into a separate geometry file, or simplify them
-- turn the 166 `subarea` members into an explicit list of municipality ISTAT codes (`ref` is the OSM id of the municipality relation), so `municipality -> partOf -> province` is easy to build
-- use the province boundary as the spatial filter for the other datasets, to remove the elements outside Trentino (for example the Lake Garda shore in accomodations.json, or Alto Adige/Veneto/Lombardia ways in the trails)
-- if only Trentino is needed, this file can be merged with municipalities.json as a `Province` class with a `hasMunicipality` property

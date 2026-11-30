@@ -1,6 +1,6 @@
 """Clean trails.json (hiking route relations).
 
-Input:  data/trails.json                        (Overpass export, 1657 route relations with full geometry)
+Input:  data/raw/trails.json                        (Overpass export, 1657 route relations with full geometry)
         data/clean/province_boundary.geojson    (from clean_province_boundaries.py)
 Output: data/clean/trails.json                  -> one entity per trail (flat attributes)
         data/clean/trails_geometry.geojson      -> main line of every trail (for spatial joins)
@@ -17,7 +17,7 @@ from shapely.ops import linemerge
 from normalize import haversine_m, line_length_m, norm_operator
 
 BASE = Path(__file__).resolve().parent.parent
-SRC = BASE / "data" / "trails.json"
+SRC = BASE / "data" / "raw" / "trails.json"
 PROV = BASE / "data" / "clean" / "province_boundary.geojson"
 OUT = BASE / "data" / "clean"
 

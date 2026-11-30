@@ -1,6 +1,6 @@
 # Cleaning: via_ferrata_routes.json → via_ferrata.json
 
-- **Source**: `data/via_ferrata_routes.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/via_ferrata_routes.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_via_ferrata.py` (province rule and length from `cleaning/route_common.py`)
 - **Other inputs**: `data/clean/trails.json`, `mtb.json`, `foot_routes.json` (their `main_way_ids` tell which ways are already covered; `ways.json` is not used for this, because it also contains the via ferrata ways themselves)
 - **Outputs**:
@@ -31,7 +31,7 @@ The rest (7 relations, 86 ways) describes via ferrata that are **not part of any
    - `safety_rope=yes` on one of its ways,
    - a relation with the same name and `route=via_ferrata`.
 
-   All 28 named groups passed. Short **equipped sections** that are not named "ferrata" ("Canalino del Mulaz": `highway=via_ferrata`, scale 1; "Sentiero delle Stel": `highway=via_ferrata`, `safety_rope=yes`) are kept in the same category (user decision): CQ #19 asks for *equipped* trails.
+   All 28 named groups passed. Short **equipped sections** that are not named "ferrata" ("Canalino del Mulaz": `highway=via_ferrata`, scale 1; "Sentiero delle Stel": `highway=via_ferrata`, `safety_rope=yes`) are kept in the same category (user decision): CQ14 asks for *equipped* trails.
 3. **Match with the relations**: a relation with the same normalized name gives its tags (`via_ferrata_scale`, `duration:forward`) and its id. Matched: Ferrata delle Aquile (6323454), Via Ferrata Magico Alverman al Col Rodella (13281842), Via Ferrata Rino Pisetta (18248702).
 4. **Geometry**: the ways of a group are merged (`linemerge`). Length is geodesic. Roundtrip only from geometry when the ways merge into one line (50 m tolerance), else `null`.
 5. **Province filter** (same as all the routes, computed on the coordinates): kept if (1) it starts or ends in Trentino, OR (2) at least 50% of its length is in Trentino.
@@ -55,18 +55,18 @@ The rest (7 relations, 86 ways) describes via ferrata that are **not part of any
 |---|---|---|
 | `id` | `via_ferrata/<slug of the normalized name>` (groups have no single OSM id) | key |
 | `osm_relation_id` | `"relation/{id}"` of the matched relation, else `null` | link to OSM |
-| `kind` | constant `"via_ferrata"` | #19 |
+| `kind` | constant `"via_ferrata"` | CQ14 |
 | `name` | relation `name`; else the most frequent spelling among the ways, ties broken by the longest | label |
 | `name_variants` | the different spellings grouped, when more than one | provenance |
 | `wikidata` | relation `wikidata`; else the value on the ways when they all agree (4: Ferrata delle Aquile, Croce di Fai, dei Finanzieri, Rino Pisetta) | external linking (kept wherever present, user decision) |
-| `via_ferrata_scale` | relation value; else the highest value among the ways (`3-` < `3` < `3+`) | #19, difficulty |
+| `via_ferrata_scale` | relation value; else the highest value among the ways (`3-` < `3` < `3+`) | CQ14, difficulty |
 | `via_ferrata_scale_source` | `relation` 3, `ways_max` 19, `null` 4 | provenance |
 | `sac_scale_max` | highest `sac_scale` of the ways, as ordinal 0–6 (same scale as `ways.json`) | difficulty |
-| `duration_forward_min` | relation `duration:forward` → minutes (no match had it) | #8 |
-| `length_km_computed` | geodesic length of the ways | #18 |
-| `roundtrip`, `roundtrip_source` | geometry only (see Method) | #20 |
+| `duration_forward_min` | relation `duration:forward` → minutes (no match had it) | CQ7 |
+| `length_km_computed` | geodesic length of the ways | CQ13 |
+| `roundtrip`, `roundtrip_source` | geometry only (see Method) | CQ15 |
 | `province_rule` | `endpoint` (all 26) | provenance |
-| `start`, `end` | endpoints of the line | #11, #17 |
+| `start`, `end` | endpoints of the line | CQ10, CQ12 |
 | `main_way_ids` | `"way/{id}"` of the ways of the group → join with `ways.json` | segments |
 
 ### Removed
@@ -113,4 +113,4 @@ Roundtrip: 3 true, 18 false, 5 unknown.
 ## Notes and open points
 - **Border cases**: "Ferrata Eterna Brigata Cadore" (34% of the length inside), "Ferrata Monte Roen" (32%) and "Ferrata degli Alpini" (46%) are kept because one endpoint is inside Trentino (rule 1), even though most of the line is outside.
 - Many via ferrata are short (the way covers only the equipped section, not the approach), so `length_km_computed` is the length of the equipped part, not of the whole excursion.
-- CQ #19 ("equipped trails") will combine: `kind = "via_ferrata"` OR `via_ferrata_scale` set OR `cai_scale = EEA` (the CAI scale has no "EA" level: T, E, EE, EEA). The via ferrata of this file have no `cai_scale`.
+- CQ14 ("equipped trails") will combine: `kind = "via_ferrata"` OR `via_ferrata_scale` set OR `cai_scale = EEA` (the CAI scale has no "EA" level: T, E, EE, EEA). The via ferrata of this file have no `cai_scale`.

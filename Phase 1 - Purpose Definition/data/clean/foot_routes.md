@@ -1,6 +1,6 @@
 # Cleaning: stroller.json → foot_routes.json
 
-- **Source**: `data/stroller.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/stroller.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_stroller.py` (shared helpers in `cleaning/route_common.py`, same rules as `clean_trails.py`)
 - **Outputs**:
   - `data/clean/foot_routes.json`: 12 walking routes, `kind = "foot"`
@@ -19,7 +19,7 @@ The source file is called `stroller.json`, but **nothing in the data says these 
   - only dirt paths in "Sentiero geologico Antonio Stoppani" (`highway=path`, `surface=dirt`);
   - mostly a main road in "Vecchia Gardesana" (142 of 259 ways are `highway=primary`).
 
-So a `stroller_friendly = true` flag would be false. The routes are kept as **generic walking routes** (`kind = "foot"`), and the output file is named `foot_routes.json` so that the name does not suggest a verified stroller suitability. Stroller and wheelchair suitability (CQ #3, #15) will be computed later **from the segments** (surface, smoothness, steps, width, sac_scale), in the same way for all route kinds (trails, mtb, foot).
+So a `stroller_friendly = true` flag would be false. The routes are kept as **generic walking routes** (`kind = "foot"`), and the output file is named `foot_routes.json` so that the name does not suggest a verified stroller suitability. Stroller and wheelchair suitability (CQ3, CQ11) will be computed later **from the segments** (surface, smoothness, steps, width, sac_scale), in the same way for all route kinds (trails, mtb, foot).
 
 ## Filtering
 | Rule | Dropped | Why |
@@ -39,10 +39,10 @@ Same schema as `trails.json` and `mtb.json`, without the fields that no foot rou
 | `name` | `name` (12 of 13); fallback `"Percorso {ref}"`, `"{from} – {to}"`, `"Percorso a piedi {osm_id}"` | label |
 | `name_source` | `name` 11, `osm_id` 1 | provenance |
 | `operator` | list (2 routes: "APT Trento, Monte Bondone, Valle dei Laghi" kept as one operator, "Comune di Imèr"). `;` always separates operators, `,` only when every part starts with "Comune di" | – |
-| `length_km_computed` | geodesic length of the main ways | #18 |
-| `roundtrip`, `roundtrip_source` | tag first, else geometry only if the ways merge into one line (50 m tolerance), else `null` | #20 |
+| `length_km_computed` | geodesic length of the main ways | CQ13 |
+| `roundtrip`, `roundtrip_source` | tag first, else geometry only if the ways merge into one line (50 m tolerance), else `null` | CQ15 |
 | `province_rule` | `endpoint` | provenance |
-| `start`, `end` | endpoints of the main line | #11, #17 |
+| `start`, `end` | endpoints of the main line | CQ10, CQ12 |
 | `main_way_ids` | `"way/{id}"` of the ways with role `""`, `forward`, `backward` → join with `ways.json` | segments |
 | `guidepost_node_ids` | `"node/{id}"` of the `guidepost`/`board` node members | join with `guideposts.json` |
 

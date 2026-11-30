@@ -1,8 +1,8 @@
 # Cleaning: amenities.json → food_drink.json
 
-- **Source**: `data/amenities.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/amenities.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_amenities.py` (shared POI helpers in `cleaning/poi_common.py`)
-- **Other inputs**: raw `data/huts_landmarks.json`, `data/accomodations.json` and `data/hotels.json` (to find the overlaps), `data/clean/huts.json` and `data/clean/accommodations.json` (they must be produced first), `data/clean/municipalities_boundaries.geojson`
+- **Other inputs**: raw `data/raw/huts_landmarks.json`, `data/raw/accomodations.json` and `data/raw/hotels.json` (to find the overlaps), `data/clean/huts.json` and `data/clean/accommodations.json` (they must be produced first), `data/clean/municipalities_boundaries.geojson`
 - **Output**: `data/clean/food_drink.json`: **3004** places to eat and drink
 
 The output is named `food_drink` instead of `amenities`: `amenity` is a generic OSM key, and the name would clash with other uses in the KG.
@@ -26,7 +26,7 @@ The same building must not be two entities. In both cases the tags are **identic
 | Already in `accommodations.json` | 93 | see above |
 | Outside the province polygon | 0 | all inside |
 
-No filter on the distance from the trails: the link "food near a trail" (CQ #4) will be computed in the spatial-join phase (distance to be decided, e.g. 500 m).
+No filter on the distance from the trails: the link "food near a trail" (CQ4) will be computed in the spatial-join phase (distance to be decided, e.g. 500 m).
 
 ## Output fields
 | Field | Source / transformation | CQ |
@@ -34,15 +34,15 @@ No filter on the distance from the trails: the link "food near a trail" (CQ #4) 
 | `osm_id` | `"{type}/{id}"` | key |
 | `name` | `name`; if missing, generated `"{type} – {municipality}"` (e.g. "Bar – Trento"), 223 | label |
 | `name_source` | `name` or `generated` | provenance |
-| `category` | `amenity`: restaurant 1382, bar 714, cafe 614, fast_food 208, pub 86 | #4 |
-| `cuisine` | list: lowercase, split on `;`/`,`, `italian_pizza` → `pizza` (978 filled; top: pizza 440, regional 296, italian 292) | #4 |
+| `category` | `amenity`: restaurant 1382, bar 714, cafe 614, fast_food 208, pub 86 | CQ4 |
+| `cuisine` | list: lowercase, split on `;`/`,`, `italian_pizza` → `pizza` (978 filled; top: pizza 440, regional 296, italian 292) | CQ4 |
 | `opening_hours` | as is (768) | – |
 | `wheelchair` | `yes` / `limited` / `no`; `designated` → `yes` (363) | elderly/disabled persona |
 | `outdoor_seating` | `yes`, `terrace`, `veranda`, `garden`, `pedestrian_zone` → true; `no` → false (786) | user info (kept, user decision) |
 | `takeaway` | `yes` / `no` / `only` (184) | user info (kept, user decision) |
 | `diet_vegetarian`, `diet_vegan`, `diet_gluten_free` | `yes` / `no` / `limited` / `only` (138, 98, 30) | user info (kept, user decision) |
 | `lat`, `lon` | node position or `center` | spatial joins |
-| `municipality_istat` | point-in-polygon with the municipalities | #22 |
+| `municipality_istat` | point-in-polygon with the municipalities | CQ19 |
 | `phone` | list from `phone` + `contact:phone` + `contact:mobile`, normalized as for the huts (871) | contacts |
 | `email` | `email`, else `contact:email`, lowercased (260) | contacts |
 | `website` | `website`, else `contact:website` (479) | contacts |

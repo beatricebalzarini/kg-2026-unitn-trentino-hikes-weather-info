@@ -25,7 +25,7 @@ def building_way_ids():
     route segments. The route relations carry no way tags, so the tags come from the segment files."""
     out = set()
     for f in ("ways.json", "full_stroller_mtb.json"):
-        for w in json.load(open(BASE / "data" / f, encoding="utf-8"))["elements"]:
+        for w in json.load(open(BASE / "data" / "raw" / f, encoding="utf-8"))["elements"]:
             if w["type"] == "way" and "building" in w.get("tags", {}):
                 out.add(w["id"])
     return out

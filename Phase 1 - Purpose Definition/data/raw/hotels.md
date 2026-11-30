@@ -12,7 +12,7 @@
   );
   out center;
   ```
-  It complements `accomodations.json`, whose query selected only `guest_house`, `camp_site`, `chalet` and `hostel` (see `clean/OPEN_ISSUES.md` #1).
+  It complements `accomodations.json`, whose query selected only `guest_house`, `camp_site`, `chalet` and `hostel` (see `../../decisions.md`, issue #1).
 
 
 * **Geographical Scope**: Hotels, motels and holiday apartments of the Autonomous Province of Trento (area of relation 45756). All 1765 elements fall inside the province polygon.
@@ -66,14 +66,3 @@
 * **`amenities.json`**: 73 elements (hotels with a restaurant/bar). In `clean/food_drink.json` they are still present, because the hotels were not cleaned yet.
 * **`mixed_pois.json`**: 5 elements; the 4 hotels parked in `clean/_pending_accommodations.json` are all here.
 * **`accomodations.json`**, **`huts_landmarks.json`**: none.
-
-
-# todo (suggested):
-- remove timestamp
-- clean it with the same rules as `accomodations.json` (`cleaning/clean_accommodations.py`) and merge the result into `clean/accommodations.json` (categories `hotel`, `apartment`, `motel`), so that there is one accommodations file
-- normalize `stars`: `3S` → 3 with a `superior` flag (or 3.5), `4-5` and `3.5` to be decided
-- apply the same duplicate rule as the other accommodations (same name, same category, within 200 m): many repeated names
-- the 73 hotels with a restaurant: keep them only in accommodations (`food_service = true`) and exclude them from `food_drink.json`, as already done for huts and guest houses
-- the 4 pending hotels of `mixed_pois.json` are already in this file: drop `_pending_accommodations.json` once this file is cleaned
-- remove `building*`, `roof:*`, `ref:vatin`, `check_date`, `source`, `noaddress`, fax and social links, `addr:*` (the municipality comes from the coordinates)
-- merge `phone`/`contact:phone`/`mobile`, `email`/`contact:email`, `website`/`contact:website`, as in the other files

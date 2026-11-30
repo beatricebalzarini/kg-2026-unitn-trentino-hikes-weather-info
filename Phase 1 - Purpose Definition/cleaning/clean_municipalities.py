@@ -1,6 +1,6 @@
 """Clean municipalities.json.
 
-Input:  data/municipalities.json (Overpass export, 166 relations, admin_level=8)
+Input:  data/raw/municipalities.json (Overpass export, 166 relations, admin_level=8)
 Output: data/clean/municipalities.json                -> municipality entities (flat attributes)
         data/clean/municipalities_boundaries.geojson  -> one (multi)polygon per municipality
 """
@@ -11,7 +11,7 @@ from shapely.geometry import LineString, Point, mapping
 from shapely.ops import polygonize, unary_union
 
 BASE = Path(__file__).resolve().parent.parent
-SRC = BASE / "data" / "municipalities.json"
+SRC = BASE / "data" / "raw" / "municipalities.json"
 PROV = BASE / "data" / "clean" / "province_boundary.geojson"
 OUT = BASE / "data" / "clean"
 OUT.mkdir(parents=True, exist_ok=True)

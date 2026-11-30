@@ -89,18 +89,3 @@ The following tags are not universally present across all relations, reflecting 
 
 
 * **Other rare tags**: other language variants (`name:es`, `name:fr`, `name:fur`, `name:la`, `name:nl`, `name:pl`, `name:sk`, `name:sr`), `alt_name`, `alt_name:it`, `alt_name:cim`, `alt_name:lld`, `old_name:it`, `official_name`, `short_name`, `reg_name`, `gfoss_id`, `wikimedia_commons`, `coat_of_arms`, `flag` and `natural` appear in only 1-2 municipalities each.
-
-
-
-# todo:
-- remove timestamp
-
-## suggested todo:
-- use `ref:ISTAT` as the primary key of the municipality (it is the code shared with the other open data, e.g. weather and census), and keep `ref:catasto` and the CAP only as secondary identifiers
-- convert `population` (a string) into an integer, and keep `population:date` as a real date
-- keep only `name`, `ref:ISTAT`, `population`, `admin_centre:postal_code`, `wikidata` and the admin centre point; remove `source:population`, `wikipedia`, `gfoss_id`, `wikimedia_commons`, `coat_of_arms`, `flag`, `natural`, `reg_name`
-- keep the alternative names (`name:de`, `name:lld`, `name:cim`, `name:mhn`, `old_name:*`, `alt_name*`) as labels with a language code, and remove the other translations
-- move the boundary geometry (`members` with `outer`/`inner` ways) into a separate geometry file, because it is 9 MB of the data; keep `bounds` and the admin centre in the main file
-- extract the admin centre (`node` with role `admin_centre`, 165 of 166) as the municipality point, and compute a centroid for the municipality that does not have one
-- add the link to the province (ISTAT prefix 022 / the `subarea` list of province_boundaries.json) as an explicit field
-- add a weather-station or grid-point mapping per municipality (nearest station), since the project joins hikes with weather

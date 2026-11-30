@@ -30,14 +30,14 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (10
 - `municipality_istat` (or `municipalities_istat` for landmarks, since a lake can touch several municipalities) → `municipalities.id`.
 - Provenance last: `wikidata`, `source_dataset` (raw OSM export); every inferred value has a `*_source` field; `ele_source = "tag"`. The trace of the OSM objects merged into one entity (`merged_osm_ids`, `duplicates`) is **not** in these files: it stays in `../clean/` (see `../clean/cross_file_duplicates.md`).
 - The weather files are the exception: no `name_source`, `name_osm`, `wikidata`, `source_dataset` (source in `weather_manifest.json`).
-- Fields that no CQ needs, or that are almost always empty, are not carried here: see `../../field-review.md`.
+- Fields that no CQ needs, or that are almost always empty, are not carried here: see `../../decisions.md`.
 
 ## What changed with respect to `../clean/`
 | Change | Why |
 |---|---|
 | trails + mtb + foot_routes + via_ferrata → `routes.json`, `category` = trail / mtb / bicycle / foot / via_ferrata | one Route EType |
 | landmarks + lakes + glaciers + cultural_landmarks → `landmarks.json`, `landmark_type` = natural / cultural | one Landmark EType (lakes and glaciers are landmarks) |
-| huts (alpine/wilderness) + accommodations + food_drink → `hospitality.json`, with `overnight` and `food_service` | CQ #4 and #5 become two attributes of one EType |
+| huts (alpine/wilderness) + accommodations + food_drink → `hospitality.json`, with `overnight` and `food_service` | CQ4, CQ5 become two attributes of one EType |
 | water_points + rest_areas + guideposts + tourist_info + emergency shelters → `facilities.json` | services along the way; emergency shelters are not hospitality |
 | transport_stops + aerialways → `transport.json`, `category` = bus_stop, bus_station, train_station, funicular_station, lift_station, chair_lift, gondola, cable_car, lift_unknown | one Transport EType |
 | `osm_id` → `id`; `main_way_ids` → `segment_ids`; `length_km_computed` → `length_km`; municipality `centre` → `lat`/`lon`; `province_istat` → `province_id` | uniform names |
@@ -47,6 +47,6 @@ The final data of Phase 1: **one JSON file per entity type** of the ER model (10
 
 Elevations: every missing elevation, ascent/descent and `max_incline_pct` are filled from the Copernicus DEM (`dem.md`); OSM tags always win.
 
-Derived Route attributes (`derive_routes.py`): `paved_pct`, `paved_tagged_pct`, `stroller_suitable`, `wheelchair_suitable`, estimated walking durations (`duration_*_source = estimated`) and `municipalities_istat`. Rules, reasons and limits: `../../field-review.md` (D7-D11); check of the duration formula and counts: `derived_validation.json`.
+Derived Route attributes (`derive_routes.py`): `paved_pct`, `paved_tagged_pct`, `stroller_suitable`, `wheelchair_suitable`, estimated walking durations (`duration_*_source = estimated`) and `municipalities_istat`. Rules, reasons and limits: `../../decisions.md` (D7-D11); check of the duration formula and counts: `derived_validation.json`.
 
 Not computed yet (integration step): the relationships (`passesBy`, `nearTo`, `startsNear`, `hasWeather`).

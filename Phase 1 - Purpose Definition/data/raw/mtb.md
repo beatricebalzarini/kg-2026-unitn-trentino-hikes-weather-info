@@ -47,19 +47,3 @@
 
 
 * **Links and metadata**: `website` 25, `wikipedia` 8, `wikidata` 6, `colour` 32, `osmc:symbol` 6, `source` 24, `note` 15, `fixme` 6, `description` 5, `state` 2 ("proposed").
-
-
-# todo:
-- remove timestamp
-- divide between btm and cliclovie
-
-## suggested todo:
-- divide between MTB (`route=mtb`) and cycleways/cycle routes (`route=bicycle`, "ciclovie") as already planned: they are different kinds of activity
-- use `network` as a level: `icn`/`ncn` (international/national), `rcn` (regional), `lcn` (local), `mtb`
-- unify the 23 "SICAI Ciclo" relations into one parent route with 23 stages (`stage` is already there)
-- convert `distance`, `length`, `ascent`, `descent` to numbers in one unit (kilometres and metres); `distance` is in km as text ("4.070") in other files
-- keep only the difficulty fields useful for a user (`mtb:scale`, `cai_scale:mtb`, `mtb:type`), and convert `roundtrip`/`oneway` to booleans
-- remove `fixme`, `note`, `osmc:symbol`, `colour`, `source`, `state=proposed` (proposed routes do not exist yet)
-- compute the length from the geometry for the routes that do not have `distance`
-- simplify the member geometry (or keep only `bounds` and a centroid) to reduce the 20 MB, and avoid the very long `members` arrays
-- link routes to the municipalities they cross and to the trailheads/public transport near their start

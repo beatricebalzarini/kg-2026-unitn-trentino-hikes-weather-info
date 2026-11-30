@@ -1,12 +1,12 @@
 # Cleaning: lakes_geom.json → lakes.json + glaciers.json
 
-- **Source**: `data/lakes_geom.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL), second export **with full polygons** (see `data/lakes_geom.md`). It replaces `data/lakes.json` (first export, `center` only), which is **no longer used**.
+- **Source**: `data/raw/lakes_geom.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL), second export **with full polygons** (see `data/raw/lakes_geom.md`). It replaces `data/raw/lakes.json` (first export, `center` only), which is **no longer used**.
 - **Script**: `cleaning/clean_lakes.py` (shared POI helpers in `cleaning/poi_common.py`; `pyproj` for geodesic areas)
 - **Other inputs**: `data/clean/municipalities_boundaries.geojson`, `data/clean/municipalities.json`
 - **Outputs** (split by type, as in the original todo):
   - `data/clean/lakes.json`: **160** lakes (`natural=water`, `water=lake`), 394.0 km² in total
   - `data/clean/glaciers.json`: **67** glaciers (`natural=glacier`), 57.8 km² in total
-  - `data/clean/lakes_geometry.geojson`, `data/clean/glaciers_geometry.geojson`: the polygons (not simplified), for the spatial joins (e.g. distance from the shore for CQ #21)
+  - `data/clean/lakes_geometry.geojson`, `data/clean/glaciers_geometry.geojson`: the polygons (not simplified), for the spatial joins (e.g. distance from the shore for CQ16)
 
 ## Input
 227 elements: 163 `way` (closed ring in `geometry`) and 64 `relation` (`type=multipolygon`, 380 `outer` and 94 `inner` rings with `geometry`). Every element has a `name`. Same 226 elements as `lakes.json` plus "Laghi dei Lasteati" (way 103589637), added in OSM after the first export.
@@ -59,15 +59,15 @@ All the other elements keep their OSM name (`name_source = osm`). Names are uniq
 | Field | Source / transformation | Applies to | CQ |
 |---|---|---|---|
 | `osm_id` | `"{type}/{id}"` | both | key |
-| `name` | `name`, disambiguated when shared (see above) | both | label, #21 |
+| `name` | `name`, disambiguated when shared (see above) | both | label, CQ16 |
 | `name_osm` | the original OSM `name` | both | provenance |
 | `name_source` | `osm`, `osm_basin`, `osm_part`, `osm_municipality` | both | provenance |
-| `ele_m` | `ele`, else `elevation` (`"2069 m."` → 2069) → integer | both (lakes 50, glaciers 0) | #9 |
+| `ele_m` | `ele`, else `elevation` (`"2069 m."` → 2069) → integer | both (lakes 50, glaciers 0) | CQ8 |
 | `ele_source` | `ele`, `elevation` or `null` | both | provenance |
 | `area_km2` | geodesic area of the polygon | both | – |
 | `area_inside_pct` | % of the area inside Trentino | both | province rule |
 | `lat`, `lon` | point inside the Trentino part of the polygon | both | spatial joins |
-| `municipalities_istat` | list of the Trentino municipalities touched, largest overlap first | both | #22 |
+| `municipalities_istat` | list of the Trentino municipalities touched, largest overlap first | both | CQ19 |
 | `wikidata` | as is (lakes 99, glaciers 9) | both | linking |
 | `swimming` | `yes`/`no` → boolean (4) | lakes | – |
 | `fishing` | **kept as a value**: `yes` / `no` / `license` (allowed only with a fishing licence), not forced to a boolean (5) | lakes | – |

@@ -38,14 +38,3 @@
 
 
 * **Urban tags**: `lit` 2483, `segregated` 1864, `crossing`, `footway=sidewalk|crossing`, `layer`, `bridge` 484, `tunnel` 133, `wheelchair` 644.
-
-
-# todo (suggested):
-- remove timestamp
-- keep only the segments that are useful for hiking: `highway=path|footway|track` for hiking, and `cycleway` only for bike itineraries (split them, since `cycleway` 2612 is mostly urban cycle paths)
-- remove urban noise tags: `lit`, `segregated`, `crossing`, `footway`, `layer`, `inline_skates`, `disabled`
-- convert `width`, `incline`, `est_width` to numbers, and `sac_scale`/`mtb:scale` to ordered difficulty levels
-- keep one difficulty vocabulary for hikes (`sac_scale`) and one for bikes (`mtb:scale`), with the same names as in ways.json
-- replace the full `geometry` with a simplified line or length in metres, and compute `length` for each segment
-- group segments into the routes of trails.json/mtb.json by `id` membership instead of keeping 12k isolated lines
-- assign each segment to a municipality for weather lookup

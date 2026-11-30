@@ -1,6 +1,6 @@
 """Clean via_ferrata_routes.json -> via ferrata entities not already covered by the trails.
 
-Input:  data/via_ferrata_routes.json  (Overpass export: 235 ways with geometry, 29 relations without members)
+Input:  data/raw/via_ferrata_routes.json  (Overpass export: 235 ways with geometry, 29 relations without members)
         data/clean/trails.json, data/clean/ways.json (to know what is already covered)
 Output: data/clean/via_ferrata.json             -> one entity per via ferrata (flat attributes)
         data/clean/via_ferrata_geometry.geojson -> line of every via ferrata
@@ -17,7 +17,7 @@ from shapely.ops import linemerge
 
 from route_common import BASE, haversine_m, line_length_m, load_province, province_rule, ROUNDTRIP_TOLERANCE_M
 
-SRC = BASE / "data" / "via_ferrata_routes.json"
+SRC = BASE / "data" / "raw" / "via_ferrata_routes.json"
 OUT = BASE / "data" / "clean"
 
 # names that are not a via ferrata, or not usable

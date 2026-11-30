@@ -6,7 +6,7 @@
 - **Validation**: `data/entities/dem_validation.json`
 
 ## Why
-OSM geometries have no elevation: only some objects carry an `ele` tag. The CQs on height difference (#1, #6), slope (#2, MTB persona) and elevation (#9) need it for every route and point. The DEM gives the elevation of every 30 m cell, so it can be read under every point of a route and of every POI.
+OSM geometries have no elevation: only some objects carry an `ele` tag. The CQs on height difference (CQ1), slope (CQ2, MTB persona) and elevation (CQ8) need it for every route and point. The DEM gives the elevation of every 30 m cell, so it can be read under every point of a route and of every POI.
 
 The ER model does not change: the DEM **only fills missing values**. The only new attribute, `Route.max_incline_pct`, was already in the ER model as a derived attribute. Provenance fields are added (`ascent_source`, `descent_source`, `max_incline_source`; `ele_source` gets the value `dem`).
 

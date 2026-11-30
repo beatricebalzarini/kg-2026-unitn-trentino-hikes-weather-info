@@ -1,5 +1,5 @@
 {
- "rules": "Phase 1 - Purpose Definition/field-review.md, D7-D11",
+ "rules": "Phase 1 - Purpose Definition/decisions.md, D7-D11",
  "parameters": {
   "paved_min_known_share": 0.9,
   "stroller": {

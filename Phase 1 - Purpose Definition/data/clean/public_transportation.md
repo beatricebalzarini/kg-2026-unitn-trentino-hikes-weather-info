@@ -1,6 +1,6 @@
 # Cleaning: public_transportation.json → transport_stops.json + aerialways.json
 
-- **Source**: `data/public_transportation.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/public_transportation.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_public_transport.py` (shared POI helpers in `cleaning/poi_common.py`)
 - **Other inputs**: `data/clean/_pending_bus_shelters.json` (from `clean_huts_landmarks.py`), `data/clean/municipalities_boundaries.geojson`, `data/clean/ways.json` (only for a check)
 - **Outputs**:
@@ -22,7 +22,7 @@ Bus stops (`highway=bus_stop` and platforms) ~4056, bus stations 19, railway sta
 | `amenity=bus_station`, or `public_transport=station` (no railway tag) | stops | `bus` / `station` |
 | `highway=bus_stop*`, or `public_transport` = platform, stop_position | stops | `bus` / `stop` |
 
-Lift stations are included among the stops (user decision): in summer many lifts take hikers up, which matters for CQ #11 ("reachable by public transport").
+Lift stations are included among the stops (user decision): in summer many lifts take hikers up, which matters for CQ10 ("reachable by public transport").
 
 ## Filtering
 | Rule | Dropped | Why |
@@ -48,16 +48,16 @@ Stops with the **same name**, the **same mode**, and linked by distances **≤ 1
 | `osm_id` | `"{type}/{id}"` | key |
 | `name` | `name`; if missing, generated "Fermata bus – {municipality}", "Stazione impianto – …", ... (471) | label |
 | `name_source` | `name` or `generated` | provenance |
-| `mode` | `bus` 3149, `aerialway` 562, `train` 68, `funicular` 2 | #11 |
-| `kind` | `stop` / `station` | #11 |
+| `mode` | `bus` 3149, `aerialway` 562, `train` 68, `funicular` 2 | CQ10 |
+| `kind` | `stop` / `station` | CQ10 |
 | `operator` | list, normalized: every Trentino Trasporti spelling ("Trentino trasporti S.p.A.", "TTesercizio", "Trentino Trasporti (linea 204)", ...) → `Trentino Trasporti`; Dolomitibus → `DolomitiBus`; Rete Ferroviaria Italiana → `RFI`; values that are only a bus line ("Linea 101") dropped | – |
 | `has_shelter` | `shelter` yes/separate → true, no → false; plus the matched pending shelters (true 663, false 1095, null 2023) | – |
 | `has_shelter_source` | `tag` or `pending_bus_shelter` | provenance |
 | `wheelchair` | `yes` / `limited` / `no` (324) | elderly/disabled persona |
-| `summer_access` | only lift stations: `aerialway:summer:access` (`no` 82, `both` 35, `exit` 2, `entry` 1) | #11 (lifts usable in summer) |
+| `summer_access` | only lift stations: `aerialway:summer:access` (`no` 82, `both` 35, `exit` 2, `entry` 1) | CQ10 (lifts usable in summer) |
 | `ele_m` | `ele` → integer | – |
-| `lat`, `lon` | node position or `center`; centroid for merged stops | spatial joins (#11) |
-| `municipality_istat` | point-in-polygon with the municipalities | #22 |
+| `lat`, `lon` | node position or `center`; centroid for merged stops | spatial joins (CQ10) |
+| `municipality_istat` | point-in-polygon with the municipalities | CQ19 |
 | `wikidata` | as is | linking |
 | `merged_osm_ids` | all OSM ids of a merged stop, else `null` | provenance |
 
@@ -88,5 +88,5 @@ Stops with the **same name**, the **same mode**, and linked by distances **≤ 1
 - Every stop and line falls inside a municipality.
 
 ## Open points
-- Lift lines have no geometry. The relationship "lift line → its stations" was dropped from the model on 2026-11-30 (`field-review.md`, D12); if needed later, the raw export allows an exact link through shared way nodes.
+- Lift lines have no geometry. The relationship "lift line → its stations" was dropped from the model on 2026-11-30 (`decisions.md`, D12); if needed later, the raw export allows an exact link through shared way nodes.
 - Most stops have no `operator` (3275 of 3781).

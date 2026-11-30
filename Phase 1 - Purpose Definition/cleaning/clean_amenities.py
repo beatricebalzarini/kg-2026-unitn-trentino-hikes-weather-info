@@ -1,8 +1,8 @@
 """Clean amenities.json -> food_drink.json (restaurants, bars, cafes, fast food, pubs).
 
-Input:  data/amenities.json        (Overpass export, 3145 nodes/ways/relations)
-        data/huts_landmarks.json   (raw: to exclude the objects already cleaned as huts)
-        data/accomodations.json, data/hotels.json (raw: to exclude the objects already cleaned as accommodations)
+Input:  data/raw/amenities.json        (Overpass export, 3145 nodes/ways/relations)
+        data/raw/huts_landmarks.json   (raw: to exclude the objects already cleaned as huts)
+        data/raw/accomodations.json, data/raw/hotels.json (raw: to exclude the objects already cleaned as accommodations)
         data/clean/huts.json, data/clean/accommodations.json (must be produced first)
 Output: data/clean/food_drink.json
 """
@@ -14,7 +14,7 @@ from shapely.geometry import Point
 from route_common import BASE
 from poi_common import CLEAN, Municipalities, cuisine_list, first_of, osm_key, phones, position
 
-SRC = BASE / "data" / "amenities.json"
+SRC = BASE / "data" / "raw" / "amenities.json"
 LABELS = {"restaurant": "Ristorante", "bar": "Bar", "cafe": "Caffè", "fast_food": "Fast food", "pub": "Pub"}
 OUTDOOR_YES = {"yes", "terrace", "veranda", "garden", "pedestrian_zone"}
 ENUM = {"yes", "no", "limited", "only"}
@@ -32,10 +32,10 @@ def enum(v):
     return v if v in ENUM else None
 
 
-huts = {osm_key(x) for x in json.load(open(BASE / "data" / "huts_landmarks.json", encoding="utf-8"))["elements"]}
+huts = {osm_key(x) for x in json.load(open(BASE / "data" / "raw" / "huts_landmarks.json", encoding="utf-8"))["elements"]}
 huts_clean = {x["osm_id"] for x in json.load(open(CLEAN / "huts.json", encoding="utf-8"))}
 accom = {osm_key(x) for f in ("accomodations.json", "hotels.json")
-         for x in json.load(open(BASE / "data" / f, encoding="utf-8"))["elements"]}
+         for x in json.load(open(BASE / "data" / "raw" / f, encoding="utf-8"))["elements"]}
 accom_clean = set()
 for a in json.load(open(CLEAN / "accommodations.json", encoding="utf-8")):
     accom_clean |= set(a["merged_osm_ids"] or [a["osm_id"]])

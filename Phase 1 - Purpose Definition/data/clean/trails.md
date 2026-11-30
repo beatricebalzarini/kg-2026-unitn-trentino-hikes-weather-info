@@ -1,6 +1,6 @@
 # Cleaning: trails.json
 
-- **Source**: `data/trails.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/trails.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_trails.py`
 - **Outputs**:
   - `data/clean/trails.json`: 1585 trail entities (flat), 1.7 MB (the source is 87 MB)
@@ -9,7 +9,7 @@
 ## Input
 1657 `relation` elements with `route=hiking` (1656 `type=route`, 1 `type=superroute`). Members: 34,423 ways with full geometry, 1285 nodes (796 `guidepost`, 9 `board`, the rest unlabeled).
 
-**Key finding**: the way members are referenced as `_fullGeom<id>`, and `<id>` is the OSM way id. All 26,507 distinct way ids match **100%** the ways of `data/ways.json`, so surface/incline/sac_scale of each trail can be derived from `ways.json` later (CQ #2, #3, #7, #15, #16).
+**Key finding**: the way members are referenced as `_fullGeom<id>`, and `<id>` is the OSM way id. All 26,507 distinct way ids match **100%** the ways of `data/raw/ways.json`, so surface/incline/sac_scale of each trail can be derived from `ways.json` later (CQ2, CQ3, CQ6, CQ11).
 
 ## Filtering
 | Rule | Dropped | Why |
@@ -41,17 +41,17 @@ The rule that kept each trail is stored in `province_rule` (`endpoint` or `lengt
 | `wikidata` | as is (18 trails) | external linking in the later phases (kept wherever present, user decision) |
 | `operator` | normalized list (see below) | – |
 | `cai_scale` | base of `cai_scale`: `T`, `E`, `EE`, `EEA` | difficulty |
-| `ferrata_grade` | grade after `EEA:` (`F`, `PD`, `MD`, `D`) | #19 |
-| `via_ferrata_scale` | as is (22 trails) | #19 |
-| `distance_km` | `distance` → float (declared) | #18 |
-| `length_km_computed` | geodesic (haversine) length of the main ways | #18 |
-| `duration_forward_min`, `duration_backward_min` | `"HH:MM"` → minutes | #8 |
-| `ascent_m`, `descent_m` | → integer metres | #1, #6 |
-| `ele_from_m`, `ele_to_m`, `ele_max_m`, `ele_min_m` | `ele:*` → integer (~20 trails) | #9 |
-| `roundtrip` | `roundtrip` tag; if missing, computed from geometry (see below) | #20 |
+| `ferrata_grade` | grade after `EEA:` (`F`, `PD`, `MD`, `D`) | CQ14 |
+| `via_ferrata_scale` | as is (22 trails) | CQ14 |
+| `distance_km` | `distance` → float (declared) | CQ13 |
+| `length_km_computed` | geodesic (haversine) length of the main ways | CQ13 |
+| `duration_forward_min`, `duration_backward_min` | `"HH:MM"` → minutes | CQ7 |
+| `ascent_m`, `descent_m` | → integer metres | CQ1 |
+| `ele_from_m`, `ele_to_m`, `ele_max_m`, `ele_min_m` | `ele:*` → integer (~20 trails) | CQ8 |
+| `roundtrip` | `roundtrip` tag; if missing, computed from geometry (see below) | CQ15 |
 | `roundtrip_source` | `tag`, `geometry` or `null` | provenance |
 | `province_rule` | `endpoint` or `length_50`: which province rule kept the trail | provenance |
-| `start`, `end` | lat/lon of the two endpoints of the main line | #11, #17 |
+| `start`, `end` | lat/lon of the two endpoints of the main line | CQ10, CQ12 |
 | `main_way_ids` | `"way/{id}"` of the main ways (roles `""`, `forward`, `backward`), in member order, deduplicated | join with `ways.json` |
 | `guidepost_node_ids` | `"node/{id}"` of the node members with role `guidepost` or `board` | join with `guideposts.json` |
 

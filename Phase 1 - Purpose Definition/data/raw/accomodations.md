@@ -41,22 +41,3 @@
 
 
 * **Administrative / noisy tags**: `ref:vatin` 47, `ref:cin` 40 (national accommodation id), `check_date` 40, `source` 27, `building*` (276 elements have `building`, mostly "yes"), plus a few restaurants/hotels with `amenity` (27) and `cuisine` 14.
-
-
-# todo: 
-- treat ways as "nodes"
-- delete lake garda
-- treat relations as nodes
-- nodes -> tourism_accomodation
-- remove timestamp
-- remove official references
-
-## suggested todo:
-- ways and relations carry no point of their own: turn them into points using `center`, so all 617 elements have one `lat`/`lon`
-- merge `contact:phone`/`phone`, `contact:email`/`email`, `contact:website`/`website` into single fields
-- normalize the values: `power_supply` has `y`, `addr:province` has "TN" and "Trento", `stars`, `rooms` and `capacity:pitches` should become numbers, and yes/no flags should become booleans
-- keep `tourism` plus `guest_house` as a two-level category (hotel-like, B&B, agritourism, camp_site, chalet, hostel) instead of a single flat field
-- split the camping-only attributes (`tents`, `caravans`, `motorhome`, `capacity:pitches`, ...) from the room-based ones (`rooms`, `stars`)
-- drop the 50 unnamed elements or give them a fallback label, and deduplicate repeated names that share the same address
-- assign each accommodation to a municipality (point-in-polygon with municipalities.json) and compute the distance to the nearest trailhead
-- remove `building*`, `source`, `ref:vatin`, `ref:cin`, `check_date` and `fax` (not useful for hiking)

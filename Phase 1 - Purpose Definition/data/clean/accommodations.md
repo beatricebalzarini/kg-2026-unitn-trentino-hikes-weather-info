@@ -1,8 +1,8 @@
 # Cleaning: accomodations.json + hotels.json → accommodations.json
 
 - **Sources** (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL):
-  - `data/accomodations.json`: 617 elements, `tourism` = guest_house, camp_site, chalet, hostel
-  - `data/hotels.json`: 1765 elements, `tourism` = hotel, apartment, motel (second export, made because the first query had no hotels; see `data/hotels.md`)
+  - `data/raw/accomodations.json`: 617 elements, `tourism` = guest_house, camp_site, chalet, hostel
+  - `data/raw/hotels.json`: 1765 elements, `tourism` = hotel, apartment, motel (second export, made because the first query had no hotels; see `data/raw/hotels.md`)
 - **Script**: `cleaning/clean_accommodations.py` (shared POI helpers in `cleaning/poi_common.py`)
 - **Other input**: `data/clean/municipalities_boundaries.geojson`
 - **Output**: `data/clean/accommodations.json`: **2348** accommodations, one file for both sources (the file name is spelled correctly, with two "m")
@@ -37,24 +37,24 @@ The kept entity takes the smallest `osm_id` of the group, the **centroid** of th
 | `osm_id` | `"{type}/{id}"` (smallest id for merged groups) | key |
 | `name` | `name`; if missing, generated `"{type} – {municipality}"` (e.g. "Campeggio – Levico Terme", "Hotel – Canazei"), 76 | label |
 | `name_source` | `name` or `generated` | provenance |
-| `category` | one category: the `guest_house=*` subtype when it is bed_and_breakfast / agritourism / hotel / apartment, else `tourism`. Result: hotel 1371, apartment 376, guest_house 306, camp_site 97, chalet 84, bed_and_breakfast 58, agritourism 35, hostel 17, motel 4 | #5 |
+| `category` | one category: the `guest_house=*` subtype when it is bed_and_breakfast / agritourism / hotel / apartment, else `tourism`. Result: hotel 1371, apartment 376, guest_house 306, camp_site 97, chalet 84, bed_and_breakfast 58, agritourism 35, hostel 17, motel 4 | CQ5 |
 | `source_dataset` | `accomodations.json` (601) or `hotels.json` (1747) | provenance |
 | `stars` | integer, the leading digit (user decision): `3S` ("superior") → 3, `4S` → 4, `3.5` → 3, `4-5` → 4. Result: 1★ 7, 2★ 44, 3★ 369, 4★ 112, 5★ 5 (537 filled) | – |
 | `rooms` | → integer (53) | – |
-| `capacity` | `capacity`, else `beds` → integer (12) | #5 |
+| `capacity` | `capacity`, else `beds` → integer (12) | CQ5 |
 | `capacity_source` | `capacity`, `beds` or `null` | provenance |
 | `capacity_pitches`, `tents`, `caravans`, `motorhome` | only for `camp_site`: integer and booleans (23, 82, 85, 67) | – |
 | `wheelchair` | `yes` / `limited` / `no` (164) | elderly/disabled persona |
 | `dog` | `yes`/`leashed` → true, `no` → false (64) | – |
 | `internet_access` | `yes`/`wlan`/`wired` → true, `no` → false (first value if multi-valued) (332) | – |
-| `food_service` | **true only if a tag says so** (`cuisine`, or `amenity` = restaurant / bar / cafe / fast_food / pub), else `null` = not verified (108 true) | #4 |
+| `food_service` | **true only if a tag says so** (`cuisine`, or `amenity` = restaurant / bar / cafe / fast_food / pub), else `null` = not verified (108 true) | CQ4 |
 | `food_service_source` | `tag` or `null` | provenance |
-| `cuisine` | list, as in `food_drink.json` (57) | #4 |
+| `cuisine` | list, as in `food_drink.json` (57) | CQ4 |
 | `opening_hours` | as is (24) | – |
 | `operator` | list, same normalization as the huts; names of private persons kept (public OSM data, user decision) (133) | – |
-| `ele_m` | `ele` → integer (36) | #9 |
+| `ele_m` | `ele` → integer (36) | CQ8 |
 | `lat`, `lon` | node position or `center`; centroid for merged groups | spatial joins |
-| `municipality_istat` | point-in-polygon with the municipalities | #22 |
+| `municipality_istat` | point-in-polygon with the municipalities | CQ19 |
 | `phone` | list from `phone` + `contact:phone` + `contact:mobile` + `mobile`, normalized as for the huts (948) | contacts |
 | `email`, `website` | `email`/`contact:email` (lowercased), `website`/`contact:website` (706, 1066) | contacts |
 | `wikidata` | as is (56) | linking |

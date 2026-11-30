@@ -44,18 +44,3 @@
 
 
 * **Administrative / noisy tags**: `ref:vatin` 382, `ref:pat:id`, `ref:pat:cat`, `ref:rea_tn`, `ref:it:vat`, `check_date` 397, `check_date:opening_hours` 94, `opening_hours:signed`, `source`, `building` 682.
-
-
-# todo:
-- remove timestamp
-- remove official references
-
-## suggested todo:
-- turn ways and relations into points using `center`
-- keep `amenity` as the category (restaurant, bar, cafe, fast_food, pub) and normalize `cuisine` into a list
-- separate the elements with `tourism=alpine_hut|hotel|guest_house` and link them to the accommodation/hut datasets instead of keeping duplicates
-- keep only hiking-relevant attributes: `name`, `amenity`, `cuisine`, `opening_hours`, `outdoor_seating`, `wheelchair`, `diet:*`, `website`, `phone`, and one address
-- merge `phone`/`contact:phone` and `website`/`contact:website`, and drop the social network links
-- remove `check_date*`, `source`, `building`, `opening_hours:signed` (remove the `ref:*` identifiers as already planned)
-- flag amenities within a given distance of a trail or trailhead (for example 500 m) so they become useful in the graph
-- rename `amenity` to something less generic (e.g. `food_drink`) to avoid clashing with `amenity` in other files

@@ -1,7 +1,7 @@
 """Clean lakes_geom.json -> lakes.json + glaciers.json (+ polygon GeoJSONs).
 
-Input:  data/lakes_geom.json (Overpass export with full geometry, 227 ways/relations)
-        (data/lakes.json, the first export with only `center`, is no longer used)
+Input:  data/raw/lakes_geom.json (Overpass export with full geometry, 227 ways/relations)
+        (data/raw/lakes.json, the first export with only `center`, is no longer used)
 Output: data/clean/lakes.json, data/clean/glaciers.json
         data/clean/lakes_geometry.geojson, data/clean/glaciers_geometry.geojson
 """
@@ -16,7 +16,7 @@ from shapely.strtree import STRtree
 from route_common import BASE, haversine_m
 from poi_common import CLEAN, Municipalities, ele_m, osm_key
 
-SRC = BASE / "data" / "lakes_geom.json"
+SRC = BASE / "data" / "raw" / "lakes_geom.json"
 BASIN_MAX_DISTANCE_M = 1000      # same name closer than this -> basins/parts of the same object
 GEOD = Geod(ellps="WGS84")
 

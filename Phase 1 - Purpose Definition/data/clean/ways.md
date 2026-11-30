@@ -1,11 +1,11 @@
 # Cleaning: ways.json + full_stroller_mtb.json + via ferrata ways → ways.json (all route segments)
 
 - **Sources** (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL):
-  - `data/ways.json`: segments of the hiking trails (`trails.json`)
-  - `data/full_stroller_mtb.json`: segments of the bike routes (`mtb.json`) and foot routes (`stroller.json`)
-  - `data/via_ferrata_routes.json`: the ways of the via ferrata rebuilt in `via_ferrata.json` (see `via_ferrata.md`)
+  - `data/raw/ways.json`: segments of the hiking trails (`trails.json`)
+  - `data/raw/full_stroller_mtb.json`: segments of the bike routes (`mtb.json`) and foot routes (`stroller.json`)
+  - `data/raw/via_ferrata_routes.json`: the ways of the via ferrata rebuilt in `via_ferrata.json` (see `via_ferrata.md`)
 - **Script**: `cleaning/clean_ways.py`
-- **Other inputs**: the raw route files `data/trails.json`, `data/mtb.json`, `data/stroller.json`, `data/via_ferrata_routes.json` (for the way geometry), and the cleaned `data/clean/trails.json`, `mtb.json`, `foot_routes.json`, `via_ferrata.json` (for `main_way_ids`)
+- **Other inputs**: the raw route files `data/raw/trails.json`, `data/raw/mtb.json`, `data/raw/stroller.json`, `data/raw/via_ferrata_routes.json` (for the way geometry), and the cleaned `data/clean/trails.json`, `mtb.json`, `foot_routes.json`, `via_ferrata.json` (for `main_way_ids`)
 - **Output**: `data/clean/ways.json`: **26,047 way segments** of all the kept routes (one file, user decision)
 
 ## Input
@@ -46,18 +46,18 @@ Road ways (`residential`, `tertiary`, `secondary`, `primary`, `unclassified`, `s
 | `highway` | as is (path, track, residential, cycleway, steps, via_ferrata, ...); `null` for lifts | segment type (e.g. `steps` excludes strollers) |
 | `aerialway` | `gondola` / `chair_lift` / `cable_car` for the 13 lifts used as stages of bike routes, else `null` | to exclude lifts from surface/slope aggregates; later link with `public_transportation` |
 | `length_m` | geodesic (haversine) length of the way geometry taken from the raw route files | weight for route-level percentages |
-| `surface` | `surface`, with non-standard values mapped to OSM ones (see below) | #16 (asphalt) |
-| `surface_class` | `paved` / `unpaved` / `null` (see below) | #3, #7, #15, #16 |
+| `surface` | `surface`, with non-standard values mapped to OSM ones (see below) | CQ6 (asphalt) |
+| `surface_class` | `paved` / `unpaved` / `null` (see below) | CQ3, CQ6, CQ11 |
 | `surface_source` | `tag`, `inferred_highway`, `inferred_tracktype` or `null` | provenance |
-| `smoothness` | ordinal: excellent 1, good 2, intermediate/medium 3, bad 4, very_bad 5, horrible 6, very_horrible 7, impassable 8 | #3, #15 |
-| `incline_pct` | absolute slope in % (see below) | #2 |
-| `width_m` | float metres (see below) | #3, #15 |
+| `smoothness` | ordinal: excellent 1, good 2, intermediate/medium 3, bad 4, very_bad 5, horrible 6, very_horrible 7, impassable 8 | CQ3, CQ11 |
+| `incline_pct` | absolute slope in % (see below) | CQ2 |
+| `width_m` | float metres (see below) | CQ3, CQ11 |
 | `sac_scale` | ordinal: strolling 0, hiking 1, mountain_hiking 2, demanding_mountain_hiking 3, alpine_hiking 4, demanding_alpine_hiking 5, difficult_alpine_hiking 6; multi-valued → max | difficulty |
-| `mtb_scale` | 0–6, `+`/`-` removed, multi-valued (`0;1`, `2;1`) → max | #10 |
-| `bicycle_allowed` | `yes`/`designated`/`permissive`/`mtb`/`official` → true; `no`/`dismount`/`private` → false; otherwise (`unknown`, missing) null | #10 |
-| `wheelchair` | as is: `yes`/`limited`/`no` | #15 |
-| `stroller` | as is: `yes`/`no` | #3 |
-| `via_ferrata_scale` | as is (0 … 4, with `+`/`-`) | #19 |
+| `mtb_scale` | 0–6, `+`/`-` removed, multi-valued (`0;1`, `2;1`) → max | CQ9 |
+| `bicycle_allowed` | `yes`/`designated`/`permissive`/`mtb`/`official` → true; `no`/`dismount`/`private` → false; otherwise (`unknown`, missing) null | CQ9 |
+| `wheelchair` | as is: `yes`/`limited`/`no` | CQ11 |
+| `stroller` | as is: `yes`/`no` | CQ3 |
+| `via_ferrata_scale` | as is (0 … 4, with `+`/`-`) | CQ14 |
 
 ## Transformations
 
@@ -72,7 +72,7 @@ Road ways (`residential`, `tertiary`, `secondary`, `primary`, `unclassified`, `s
    - `inferred_highway` → `unpaved`: path, via_ferrata, bridleway
    - `inferred_tracktype` (only `highway=track`): `tracktype=grade1` → `paved`, `grade2`–`grade5` or no tracktype → `unpaved`
    - `steps`, `construction`, `road`, missing `highway`, lifts: no class (`null`)
-   - `surface` itself stays `null` when inferred: only the class is inferred, so CQ #16 ("totally asphalted") can rely on real `asphalt` tags only.
+   - `surface` itself stays `null` when inferred: only the class is inferred, so CQ6 ("totally asphalted") can rely on real `asphalt` tags only.
 
 **This is an assumption, not a measured value**: e.g. some `unclassified` or `service` roads in the mountains may be unpaved.
 
@@ -108,5 +108,5 @@ Road ways (`residential`, `tertiary`, `secondary`, `primary`, `unclassified`, `s
 - Every kept way has a `length_m`.
 
 ## Open points
-- **`incline_pct` is available on only 413 ways (1.6%)**, so CQ #2 (max slope) and the MTB persona (slope ≤ 15%) cannot be answered from OSM tags alone. Options: a DEM to compute slopes from the geometry, or answering only partially.
-- `wheelchair` (315) and `stroller` (44) are rare: CQ #3 and #15 will need a rule based on `surface_class`, `smoothness`, `width_m`, `highway` (no `steps`) and `sac_scale`.
+- **`incline_pct` is available on only 413 ways (1.6%)**, so CQ2 (max slope) and the MTB persona (slope ≤ 15%) cannot be answered from OSM tags alone. Options: a DEM to compute slopes from the geometry, or answering only partially.
+- `wheelchair` (315) and `stroller` (44) are rare: CQ3, CQ11 will need a rule based on `surface_class`, `smoothness`, `width_m`, `highway` (no `steps`) and `sac_scale`.

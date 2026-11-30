@@ -26,12 +26,3 @@
 
 
 * There are no other tags: no `ele`, `operator`, `ref`, parking or route information.
-
-
-# todo (suggested):
-- remove timestamp
-- with only 3 elements, this is not enough to be useful: widen the Overpass query (also `information=guidepost` with `hiking=yes`, `amenity=parking` near trails, start nodes of `route=hiking` relations, `public_transport` stops near trails) to build a real set of trailheads
-- derive trailheads from trails.json: the first node of the first way of every relation, or the `start` role members and the `from` tag
-- give each trailhead a stable `name` (fallback: `from` of the trail) and `ele` (from DEM) so the weather can be linked
-- link every trailhead to the closest public transport stop and the closest parking
-- decide whether to rename `highway=trailhead` to a `trailhead` class and drop the `highway` tag

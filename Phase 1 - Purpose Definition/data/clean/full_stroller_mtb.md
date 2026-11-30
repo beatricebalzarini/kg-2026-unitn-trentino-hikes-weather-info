@@ -1,6 +1,6 @@
 # Cleaning: full_stroller_mtb.json
 
-- **Source**: `data/full_stroller_mtb.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/full_stroller_mtb.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_ways.py`
 - **Output**: merged into `data/clean/ways.json` (user decision: one file for all route segments)
 

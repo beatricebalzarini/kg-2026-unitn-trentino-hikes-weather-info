@@ -1,7 +1,7 @@
 """Clean accomodations.json + hotels.json -> accommodations.json (one file for all accommodations).
 
-Input:  data/accomodations.json (Overpass export, 617: guest_house, camp_site, chalet, hostel)
-        data/hotels.json        (Overpass export, 1765: hotel, apartment, motel)
+Input:  data/raw/accomodations.json (Overpass export, 617: guest_house, camp_site, chalet, hostel)
+        data/raw/hotels.json        (Overpass export, 1765: hotel, apartment, motel)
 Output: data/clean/accommodations.json
 """
 import json
@@ -88,7 +88,7 @@ def build(el, t, src, munis):
 munis = Municipalities()
 rows, stats, seen = [], Counter(), set()
 for src in SOURCES:
-    for el in json.load(open(BASE / "data" / src, encoding="utf-8"))["elements"]:
+    for el in json.load(open(BASE / "data" / "raw" / src, encoding="utf-8"))["elements"]:
         t, key = el["tags"], osm_key(el)
         if key in seen:
             stats["duplicate_osm_id_across_sources"] += 1

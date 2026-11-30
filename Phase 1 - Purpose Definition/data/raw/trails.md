@@ -50,16 +50,3 @@
 
 
 * **Other**: `description` (e.g. "Sentiero Italia - Tappa C09"), `importance` 27, `rwn:name`, `network:type` 65, `note` 67, `source:ref` 64.
-
-
-# todo (suggested):
-- remove timestamp
-- split by `network` (local/regional/national/international) or by `cai_scale`, as these are the main filters for a hiker
-- turn `duration:forward`/`backward` ("HH:MM") into minutes and `distance`, `ascent`, `descent` into numbers; check the units, `distance` is a string in kilometres
-- normalize `cai_scale` into a separate numeric/enum difficulty (T, E, EE, EEA, EEA:F/PD/MD/D)
-- normalize `operator` (SAT / Società degli Alpinisti Tridentini / SAT Sezione di ...)
-- give every trail a usable label: only 762 have a `name`, so build one from `ref` + `from` + `to`
-- remove `note:project_page`, `source`, `source:ref`, `osmc:symbol`, `symbol*`, `website`, and long `note`/`description` values
-- drop the `members` geometry from the knowledge-graph file (keep it in a separate geometry file) and keep only `bounds`/start point/end point, since 87 MB is too heavy
-- keep the 1 `superroute` apart: it groups other routes (Sentiero Italia-like) and should be modelled as a parent route
-- link each trail to the trailheads, huts, POIs and municipalities it passes by (spatial join)

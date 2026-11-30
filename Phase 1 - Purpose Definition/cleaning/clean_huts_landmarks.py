@@ -1,6 +1,6 @@
 """Clean huts_landmarks.json -> huts, landmarks (+ two pending files for later steps).
 
-Input:  data/huts_landmarks.json (Overpass export, 5749 nodes/ways/relations)
+Input:  data/raw/huts_landmarks.json (Overpass export, 5749 nodes/ways/relations)
 Output: data/clean/huts.json                       -> alpine huts, bivouacs, emergency shelters
         data/clean/landmarks.json                  -> peaks, saddles, viewpoints, waterfalls, caves, ...
         data/clean/_pending_bus_shelters.json      -> bus stop shelters, for the public transport step
@@ -14,7 +14,7 @@ from poi_common import (CLEAN, Municipalities, cuisine_list, ele_m, first_of, no
                         phones, position, to_int, yes_no)
 from shapely.geometry import Point
 
-SRC = BASE / "data" / "huts_landmarks.json"
+SRC = BASE / "data" / "raw" / "huts_landmarks.json"
 
 EMERGENCY_TYPES = {"basic_hut", "lean_to", "rock_shelter", "weather_shelter", "basic", "hut"}
 REST_TYPES = {"gazebo", "picnic_shelter", "sun_shelter", "pavilion", "picnic_table", "cabana"}

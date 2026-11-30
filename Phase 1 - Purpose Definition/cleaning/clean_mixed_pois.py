@@ -1,6 +1,6 @@
 """Clean mixed_pois.json -> water points, cultural landmarks, guideposts, tourist info, rest areas.
 
-Input:  data/mixed_pois.json (Overpass export, 17958 nodes/ways/relations)
+Input:  data/raw/mixed_pois.json (Overpass export, 17958 nodes/ways/relations)
         data/clean/{huts,landmarks,lakes,glaciers,food_drink,accommodations,_pending_rest_areas,_pending_bus_shelters}.json
             (objects already cleaned elsewhere are excluded)
         data/clean/{trails,mtb,foot_routes}.json (guidepost_node_ids of the kept routes)
@@ -16,7 +16,7 @@ from shapely.geometry import Point
 from route_common import BASE
 from poi_common import CLEAN, Municipalities, ele_m, osm_key, position
 
-SRC = BASE / "data" / "mixed_pois.json"
+SRC = BASE / "data" / "raw" / "mixed_pois.json"
 
 ACCOMMODATION_TOURISM = {"hotel", "guest_house", "hostel", "motel", "apartment", "chalet", "camp_site"}
 MILITARY_HISTORIC = {"bunker", "trench", "battlefield", "cannon", "ww1", "military"}

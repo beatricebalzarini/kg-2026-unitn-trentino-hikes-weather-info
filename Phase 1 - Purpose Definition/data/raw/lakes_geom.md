@@ -15,7 +15,7 @@
   );
   out geom;
   ```
-  Same selection as `lakes.json`, but with **full geometry** (`out geom`). It replaces `lakes.json`, which had only a `center` (see `clean/OPEN_ISSUES.md` #2).
+  Same selection as `lakes.json`, but with **full geometry** (`out geom`). It replaces `lakes.json`, which had only a `center` (see `../../decisions.md`, issue #2).
 
 
 * **Geographical Scope**: Named lakes and glaciers that touch the Autonomous Province of Trento (area of relation 45756). The area filter keeps the ways/relations with at least a part in the area, so it includes large border objects such as Lake Garda, Lake Idro and the glaciers shared with Lombardia and Alto Adige.
@@ -63,12 +63,3 @@ The 14 elements whose centre was outside Trentino in `lakes.json`, measured with
 | Fürkeleferner - Vedretta della Forcola | 1% |
 | Ghiacciaio dei Forni | 1% |
 | Lago d'Idro, Ultenmarktferner - Vedretta Ultima, Vedretta del Pasquale, Ghiacciaio di Dosegù, Ghiacciaio dell'Adamello, Gramsenferner - Vedretta di Grames, Hohenferner - Vedretta Alta, Zufallferner - Vedretta del Cevedale, Vedretta di Pisgana | < 1% (they only touch the border) |
-
-
-# todo (suggested):
-- remove timestamp
-- clean it with the same rules as `lakes.json` (`cleaning/clean_lakes.py`): split lakes / glaciers, same fields, same renaming of same-name objects; this file then replaces `lakes.json` as the source
-- decide the province rule for the border objects now that the polygons are available (e.g. keep if any part is inside, or if at least X% of the area is inside): with a 50% rule all 14 would be dropped, including Lake Garda (4%); with "any part inside" they are all kept
-- compute `area_km2` and keep a simplified polygon (or the shore line) in a separate GeoJSON, as for the routes: it allows "trail passes by lake X" (CQ #21) to use the distance from the shore instead of from the centre
-- compute a representative point inside the polygon (the old `center` can fall outside the lake for irregular shapes) and the municipality from it
-- remove `salt`, `tidal`, `wikipedia`, the Lake Garda translations, `fixme`, `image`, `area`, `source*`

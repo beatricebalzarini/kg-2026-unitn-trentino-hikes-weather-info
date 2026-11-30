@@ -44,7 +44,7 @@ Daily rules. A flag is `null` if an input is missing and the rule cannot be deci
 | `PREV_DAYS` | 3 days (D-3..D-1) | **arbitrary** (inherited from the first script) |
 | `BAD_CODES` | fog, thunderstorm, snow (WMO codes above) | **choice**: weather that is not "good" even without rain |
 
-### What changed from the first script (`new_script.py`)
+### What changed from the first script (`new_script.py`, now removed: it is in the git history)
 - missing values are `null`, not `false` (before, a missing `snow_depth` became "no snow");
 - `snow` no longer fires on any snowfall > 0;
 - `dry` also requires no snow on the ground;
@@ -58,7 +58,7 @@ Discarded alternatives: ordinal levels (dry/damp/wet, none/patchy/covered: the C
 3. **The centre of the municipality and the representative elevation are different places** (the village is lower than the median of the territory).
 4. **Daily values of today** come from the model run of the day and may change on the next run: the last `REFRESH_DAYS` (3) stored days are downloaded again at every run.
 5. **Sunshine** is computed by the model without the shadow of the terrain: `good_weather` is optimistic in narrow valleys.
-6. **A route has no weather of its own**: it is linked to the municipalities it crosses (`routes.municipalities_istat`). Agreed query rules (`field-review.md` D11): not wet = `dry` true in all of them; snowy = `snow` true in at least one. The relation `hasWeather` is built in Phase 4.
+6. **A route has no weather of its own**: it is linked to the municipalities it crosses (`routes.municipalities_istat`). Agreed query rules (`decisions.md` D11): not wet = `dry` true in all of them; snowy = `snow` true in at least one. The relation `hasWeather` is built in Phase 4.
 
 ## How it is run
 - `run_all.py` runs `fetch_weather.py` and `build_weather.py` before `schema_report.py`.

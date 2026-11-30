@@ -1,6 +1,6 @@
 # Cleaning: province_boundaries.json
 
-- **Source**: `data/province_boundaries.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/province_boundaries.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_province_boundaries.py`
 - **Outputs**:
   - `data/clean/province.json`: the province as a single flat entity

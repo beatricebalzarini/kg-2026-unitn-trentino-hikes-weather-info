@@ -3,7 +3,7 @@
 Despite the file name, nothing in the data says these routes are stroller-friendly (see foot_routes.md):
 they are kept as generic walking routes, kind = "foot".
 
-Input:  data/stroller.json
+Input:  data/raw/stroller.json
 Output: data/clean/foot_routes.json             -> one entity per walking route (flat attributes)
         data/clean/foot_routes_geometry.geojson -> main line of every route
 """
@@ -15,7 +15,7 @@ from shapely.geometry import mapping
 from route_common import (BASE, endpoints, guideposts, load_province, norm_operator,
                           province_rule, roundtrip, route_geometry)
 
-SRC = BASE / "data" / "stroller.json"
+SRC = BASE / "data" / "raw" / "stroller.json"
 OUT = BASE / "data" / "clean"
 
 province = load_province()

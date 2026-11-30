@@ -58,7 +58,7 @@ DOCS = {
         "length_km": "length computed from the geometry",
         "duration_forward_min": "walking time, forward (OSM tag, else estimated for `trail` and `foot`)",
         "duration_backward_min": "walking time, backward (OSM tag, else estimated for `trail` and `foot`)",
-        "duration_forward_source": "`tag` or `estimated` (D10 in `field-review.md`)", "duration_backward_source": "`tag` or `estimated`",
+        "duration_forward_source": "`tag` or `estimated` (D10 in `decisions.md`)", "duration_backward_source": "`tag` or `estimated`",
         "paved_pct": "derived: % of the length that is paved, over the segments with a known surface class (tagged or inferred); null if known on < 90% of the length",
         "paved_tagged_pct": "derived: % of the length whose surface class comes from the `surface` tag (how much `paved_pct` rests on tags)",
         "stroller_suitable": "derived (D8): false = something known excludes it; true = nothing excludes it, slope <= 10% and surface tagged and suitable everywhere; null = not verified",
@@ -172,7 +172,7 @@ lines = ["# Entity files — schema", "",
          "OSM data © OpenStreetMap contributors, ODbL.", "",
          "Every row of a file has the same fields in the same order; `null` = not applicable or not known "
          "(an inferred or estimated value is declared by a `*_source` field or by the description of the field). The derived Route "
-         "attributes follow the rules D7-D11 of `Phase 1 - Purpose Definition/field-review.md` (`derive_routes.py`, check in "
+         "attributes follow the rules D7-D11 of `Phase 1 - Purpose Definition/decisions.md` (`derive_routes.py`, check in "
          "`derived_validation.json`); `max_incline_pct` and the missing elevations come from the DEM (`dem.md`).",
          "", "## Overview", "",
          "| File | EType | Entities | Fields | Built from (`data/clean/`) |", "|---|---|---|---|---|"]

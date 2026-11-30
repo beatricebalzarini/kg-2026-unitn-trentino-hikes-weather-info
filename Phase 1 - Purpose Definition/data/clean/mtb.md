@@ -1,6 +1,6 @@
 # Cleaning: mtb.json
 
-- **Source**: `data/mtb.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/mtb.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_mtb.py` (shared helpers in `cleaning/route_common.py`, same rules as `clean_trails.py`)
 - **Outputs**:
   - `data/clean/mtb.json`: 134 bike routes (85 `mtb`, 49 `bicycle`), 222 KB
@@ -21,21 +21,21 @@ Kept by rule 1 (`endpoint`): 130. Kept by rule 2 (`length_50`): 4.
 | Field | Source / transformation | CQ |
 |---|---|---|
 | `osm_id` | `"relation/{id}"` (uniform id format `{type}/{id}`, see `README.md`) | key |
-| `kind` | `route`: `mtb` or `bicycle` | #10 |
+| `kind` | `route`: `mtb` or `bicycle` | CQ9 |
 | `ref`, `from`, `to`, `description` | as is | label / text |
 | `wikidata` | as is (5 routes) | external linking in the later phases (kept wherever present, user decision) |
 | `name` | see "Labels" below | label |
 | `name_source` | `name` 78, `name_stage` 23, `ref` 13, `ref_from_to` 10, `from_to` 5, `osm_id` 5 | provenance |
 | `operator` | list, same normalization as the trails (SAT / CAI / AVS); here no variant needed merging | – |
-| `cai_scale_mtb` | `cai_scale:mtb`: CAI MTB difficulty scale (`MC` 21, `OC` 2) | #10 |
-| `mtb_scale` | `mtb:scale` → 0–6 (8 routes) | #10 |
-| `distance_km` | `distance`, or `length` when `distance` is missing (2 routes) → float | #18 |
+| `cai_scale_mtb` | `cai_scale:mtb`: CAI MTB difficulty scale (`MC` 21, `OC` 2) | CQ9 |
+| `mtb_scale` | `mtb:scale` → 0–6 (8 routes) | CQ9 |
+| `distance_km` | `distance`, or `length` when `distance` is missing (2 routes) → float | CQ13 |
 | `distance_source` | `distance`, `length` or `null` | provenance |
-| `length_km_computed` | geodesic length of the main ways | #18 |
-| `ascent_m`, `descent_m` | → integer (8 and 5 routes only) | #1, #6 |
-| `roundtrip`, `roundtrip_source` | same rule as the trails: tag first, else geometry only if the ways merge into one line (50 m tolerance), else `null` | #20 |
+| `length_km_computed` | geodesic length of the main ways | CQ13 |
+| `ascent_m`, `descent_m` | → integer (8 and 5 routes only) | CQ1 |
+| `roundtrip`, `roundtrip_source` | same rule as the trails: tag first, else geometry only if the ways merge into one line (50 m tolerance), else `null` | CQ15 |
 | `province_rule` | `endpoint` or `length_50` | provenance |
-| `start`, `end` | endpoints of the main line | #11, #17 |
+| `start`, `end` | endpoints of the main line | CQ10, CQ12 |
 | `main_way_ids` | `"way/{id}"` of the ways with role `""`, `forward`, `backward` → join with `ways.json` | segments |
 | `guidepost_node_ids` | `"node/{id}"` of the `guidepost`/`board` node members (49) | join with `guideposts.json` |
 
@@ -69,5 +69,5 @@ After this, no two routes share the same name.
   - longer computed length: "MTB: Latemar Tour" (52.8 vs 38.0, the `forward` and `backward` ways are both counted), "Pista Ciclabile Taio - Sabino" (8.2 vs 7.0, from `length`).
 
 ## Open points
-- `distance` is declared on only 25 routes and `ascent` on 8: CQ #18 will rely on `length_km_computed`, and CQ #1/#6 (height difference) for bike routes need a DEM.
+- `distance` is declared on only 25 routes and `ascent` on 8: CQ13 will rely on `length_km_computed`, and CQ1 (height difference) for bike routes need a DEM.
 - Segment-level data (surface, mtb_scale per way, ...) come from `full_stroller_mtb.json` (step 7).

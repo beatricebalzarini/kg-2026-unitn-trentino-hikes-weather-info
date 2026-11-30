@@ -1,25 +1,29 @@
-# Information gathering and cleaning: from the raw OSM exports to the entity files
+# Phase 1 – Purpose Definition: data gathering and cleaning
+
+Guide to this folder: from the raw exports to the entity files of the KG.
 
 This document explains, step by step, how the data of the Trentino hikes KG went from the raw OpenStreetMap (OSM) exports to the files we have now. It is meant for the project team: after reading it you should know what each file is, why it looks the way it does, which decisions were taken and where to find the details.
 
-Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the weather data (Open-Meteo, section 7b). The field review that decides which attributes the entity files keep is also a Phase 1 record: `Phase 1 - Purpose Definition/field-review.md`.
+Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the elevation model (section 6) and the weather data (Open-Meteo, section 7b). Personas, scenarios and the 19 competency questions (CQs) are in the project report.
 
-**Where things are** (all paths inside `Phase 1 - Purpose Definition/`):
+**Where things are** (all paths inside this folder):
 
 | What | Where |
 |---|---|
-| Raw OSM exports (never modified) | `data/*.json` (+ one `.md` of metadata each) |
-| Cleaning scripts | `cleaning/` |
+| Raw OSM exports (never modified) | `data/raw/*.json` (+ one `.md` of metadata each) |
+| Scripts (cleaning, enrichment, entity files) | `cleaning/` (entry point `run_all.py`) |
 | Intermediate cleaned files (one per source) + one `.md` per file | `data/clean/` |
 | **Final entity files** (one per ER entity type) | `data/entities/` |
-| Personas, scenarios, competency questions (CQs) | `initial-proposals.md` |
-| ER model | `ER-model.md` |
+| Elevation model and weather cache (downloaded, not in git) | `data/dem/`, `data/weather/` |
+| ER model (description, Mermaid diagram) | `ER-model.md`, `ER-diagram.mmd` |
+| Decision log, open questions | `decisions.md`, `OPEN_ISSUES.md` |
+| Report source (Phase 1 section) | `PDEF.tex` (not in git: the report is edited on Overleaf) |
 
 ---
 
 ## 1. The goal and the starting point
 
-The purpose of the KG: help people choose a hike in Trentino (families with strollers, mountaineers, MTB riders, people in wheelchairs, ...). `initial-proposals.md` lists the personas and about 20 CQs, for example *which trails are stroller-friendly? have food points? are reachable by public transport? have a given height difference? pass by landmark X?*
+The purpose of the KG: help people choose a hike in Trentino (families with strollers, mountaineers, MTB riders, people in wheelchairs, ...). The project report lists 7 personas and 19 CQs, for example *which trails are stroller-friendly? have food points? are reachable by public transport? have a given height difference? pass by landmark X?*
 
 The data comes from OpenStreetMap, downloaded with **Overpass Turbo** queries, one query per theme. The result is a set of JSON files, all with the same envelope (`version`, `generator`, `osm3s`, `elements`), where `elements` is a list of OSM objects:
 
@@ -47,7 +51,7 @@ Each raw file has an explanatory `.md` next to it (overview, structure, fields, 
 
 ## 2. How we worked
 
-1. **Decide what to keep before cleaning.** In `initial-proposals.md` we built a table *CQ → needed attribute → source file*. A field was kept only if it answers a CQ, or if it links two datasets (ids, coordinates, municipality code). Everything else (editing metadata, translations, urban/car tags, social links, ...) was dropped.
+1. **Decide what to keep before cleaning.** We built a table *CQ → needed attribute → source file* (on the first draft of the CQs, later replaced by the final list of the report). A field was kept only if it answers a CQ, or if it links two datasets (ids, coordinates, municipality code). Everything else (editing metadata, translations, urban/car tags, social links, ...) was dropped.
 2. **Clean one source at a time.** For each file: analyse it, propose the changes with the reasons, get the team's approval, write the script, run it, write a `.md` documenting what was kept, removed and transformed.
 3. **The raw files are never modified.** Cleaned data goes to new folders; each cleaning step is a script, so everything can be rebuilt.
 4. **Everything is reproducible.** One command rebuilds all the outputs from the raw files (see section 9).
@@ -107,7 +111,7 @@ Shared helpers are in `poi_common.py`. For points, ways and relations are turned
 | `lakes_geom` | `lakes.json` (160), `glaciers.json` (67) + polygon files | rule: **any part of the polygon inside Trentino**; `area_km2`, `area_inside_pct`, list of the Trentino municipalities touched; a point guaranteed inside the polygon. Lakes with the same name are different objects and are renamed ("Lago Nero (Pinzolo)", "Tre Laghi – basin 1"), the original name stays in `name_osm` |
 | `public_transportation` | `transport_stops` (3781), `aerialways` (204) | stops with the same name, mode and within 100 m merged; the 203 bus shelters parked earlier are matched to the nearest stop within 30 m (`has_shelter`); operators normalized; lift seats and capacity dropped |
 
-Not used: `singular_paths` (its useful ways are already in `ways.json`, the other 6930 belong to no route), `trailheads` (3 points, none at a route end: we use route `start`/`end`; trailheads may be built in Phase 4), `parking` (exported but not cleaned: only needed if trailheads are built), the first `lakes.json` export (replaced by `lakes_geom`).
+Not used as a source (`data/clean/unused_sources.md`): `singular_paths` (its useful ways are already in `ways.json`, the other 6930 belong to no route), `trailheads` (3 points, none at a route end; a `Trailhead` entity derived from the route endpoints is planned, `OPEN_ISSUES.md` #6), the first `lakes.json` export (replaced by `lakes_geom`). `parking` is exported but not cleaned yet (`OPEN_ISSUES.md` #8).
 
 ---
 
@@ -121,15 +125,25 @@ After each file was cleaned on its own, three problems appeared that no single f
 
 **Uniform ids.** Every id is `"{type}/{id}"` (`relation/129319`, `way/4699598`, `node/123`), ISTAT code for municipalities and province, `via_ferrata/<slug>` for the rebuilt via ferrata. In the KG the id becomes the entity URI.
 
+
+### Conventions of the cleaned files (`data/clean/`)
+- **Ids**: `"{type}/{id}"` with the OSM element type: `relation/129319` (routes, municipalities, province), `way/4699598` (segments, polygons), `node/123` (points). OSM ids are unique only together with the type, and the id will become the entity URI in the KG. The only non-OSM ids are the via ferrata rebuilt from several ways: `via_ferrata/<slug>`. References use the same format (`main_way_ids`, `guidepost_node_ids`, `municipality_osm_ids`, `merged_osm_ids`, `duplicates`).
+- **Municipality**: `municipality_istat` (or `municipalities_istat` for lakes/glaciers) = 6-digit ISTAT code, key of `municipalities.json`.
+- **Provenance**: every derived or inferred value has a `*_source` field (`name_source`, `roundtrip_source`, `surface_source`, `food_service_source`, ...). Values not stated by a tag are left `null` (= not verified), never guessed.
+- **Generated labels**: unnamed objects get `"{type} – {municipality}"` with `name_source = "generated"`.
+- **`wikidata`**: kept on every entity where present (not on way segments).
+- **Geometry**: lines and polygons are in separate `*_geometry.geojson` files (WGS84), the JSON files only carry points.
+- **Duplicates**: the same object is one entity. Merges inside a file are listed in `merged_osm_ids`; duplicates removed from another file in `duplicates` (see `cross_file_duplicates.md`). The same OSM object with two roles (e.g. a lift that is also a route segment) keeps the same id in both files and becomes one KG entity with two types (`_shared_objects.json`).
+
 ---
 
 ## 5. Extra exports and open issues
-Three things were not possible with the first exports and needed new Overpass queries (documented in `data/hotels.md`, `data/lakes_geom.md`, `data/parking.md`):
+Three things were not possible with the first exports and needed new Overpass queries (documented in `data/raw/hotels.md`, `data/raw/lakes_geom.md`, `data/raw/parking.md`):
 - **Hotels were missing**: the first accommodation query had no `tourism=hotel|apartment|motel` → `hotels.json`, merged into `accommodations.json`.
 - **Lakes had no polygons**, so large lakes (Garda) and border glaciers could not be filtered by province → `lakes_geom.json`.
 - **Car parks** (optional): exported, not cleaned.
 
-Remaining and decided points are in `data/clean/OPEN_ISSUES.md` (weather: solved; field review: mostly done; trailheads and car parks: decided, plan to approve; ...).
+Solved issues and decisions are in `decisions.md`; the questions still open (trailheads, car parks, two field choices) in `OPEN_ISSUES.md`.
 
 ---
 
@@ -163,7 +177,7 @@ With the ER model of `ER-model.md` (10 entity types: 8 OSM + 2 weather) fixed, t
 | `weather_observations.json` | 126,160 | Open-Meteo Historical Forecast API (see section 7b) |
 | **total** | **179,529** (OSM 53,203) | |
 
-Modelling choices behind the grouping: lakes and glaciers are Landmarks (reached or seen along a route); fountains, rest areas, signposts and tourist offices are Facilities (otherwise "at least 3 landmarks" would be flooded by 4000 fountains); huts, accommodation and food & drink places are one Hospitality entity with two attributes, `overnight` and `food_service` (CQ #5 and #4); stops and lift lines are one Transport entity; Municipality and Province stay separate to keep the `partOf` relationship.
+Modelling choices behind the grouping: lakes and glaciers are Landmarks (reached or seen along a route); fountains, rest areas, signposts and tourist offices are Facilities (otherwise "at least 3 landmarks" would be flooded by 4000 fountains); huts, accommodation and food & drink places are one Hospitality entity with two attributes, `overnight` and `food_service` (CQ5, CQ4); stops and lift lines are one Transport entity; Municipality and Province stay separate to keep the `partOf` relationship.
 
 **Uniform schema.** In every entity file all rows have the same fields in the same order: `id`, `name`, `name_source`, `name_osm`, `category` first; position, municipality, `wikidata`, `source_dataset` (the raw export), `merged_osm_ids` and provenance fields last. The subtype of an entity is always `category`. The `name_source` vocabulary is common (`name`, `name_stage`, `name_disambiguated`, `ref_from_to`, `ref`, `from_to`, `generated`). `data/entities/SCHEMA.md` is **generated from the data** and documents every field (type, fill rate, values, meaning) and the references between files.
 
@@ -179,12 +193,12 @@ The weather was added as two entity types, `WeatherPoint` and `WeatherObservatio
 - **Run**: incremental (only the missing days are downloaded; resumable cache in `data/weather/`, in `.gitignore`); the free API limits (per minute, per hour) make the first download slow (about 1.5 hours here). The output changes with the date of the run.
 
 ## 7c. Review of the attributes
-Record: `Phase 1 - Purpose Definition/field-review.md`. The structural sparsity (a field that exists for one category only) was separated from the real one; the fields no CQ needs and that are almost always empty were removed from the entity files, **only in `build_entities.py`** (the files in `data/clean/` keep everything). Example: `hospitality.json` goes from 40 to 19 fields.
+Record: `decisions.md` (D1-D6). The structural sparsity (a field that exists for one category only) was separated from the real one; the fields no CQ needs and that are almost always empty were removed from the entity files, **only in `build_entities.py`** (the files in `data/clean/` keep everything). Example: `hospitality.json` goes from 40 to 19 fields.
 
 ---
 
 ## 7d. Derived Route attributes
-`derive_routes.py` adds to `routes.json` what several CQs need and no source states. The decisions, with the options compared, the reasons and the limits, are in `field-review.md` (D7-D11).
+`derive_routes.py` adds to `routes.json` what several CQs need and no source states. The decisions, with the options compared, the reasons and the limits, are in `decisions.md` (D7-D11).
 
 | Attribute | Rule in short | Result (1757 routes) |
 |---|---|---|
@@ -199,22 +213,24 @@ Checked: the counts coincide with the simulations used for the decisions, and no
 ---
 
 ## 8. What is not done yet (next steps)
-- **Relationships** that need spatial joins: `passesBy`, `nearTo`, `startsNear`, with the distances to be fixed (`crosses` is materialised as `routes.municipalities_istat`; the lift line – station link was dropped, `field-review.md` D12).
+- **Relationships** that need spatial joins: `passesBy`, `nearTo`, `startsNear`, with the distances to be fixed (`crosses` is materialised as `routes.municipalities_istat`; the lift line – station link was dropped, `decisions.md` D12).
 - **Weather link**: the weather is downloaded (section 7b) and the routes have their municipalities (section 7d); the relation `hasWeather` is built in Phase 4.
-- **Trailheads and car parks**: decided (a `Trailhead` entity derived from the route endpoints; public car parks as Facility, those within 300 m of a start/end linked to the trailhead); plan to be approved, then implemented.
+- **Trailheads and car parks**: decided (a `Trailhead` entity derived from the route endpoints; public car parks as Facility, those within 300 m of a start/end linked to the trailhead); plan to be approved, then implemented (`OPEN_ISSUES.md` #6, #8).
 - **Metadata** for the catalogue in `Metadata/` (from the `.md` files described here).
-- **Review of the `null` values**: done for the entity files (section 7c); still open: the `mtb_scale` derivation rule and `facilities.on_kept_route`. Also tracked as issue #10 in `data/clean/OPEN_ISSUES.md`.
+- **Review of the `null` values**: done for the entity files (section 7c); still open: the `mtb_scale` derivation rule and `facilities.on_kept_route`. Also tracked as issue #10 in `OPEN_ISSUES.md`.
 
 ---
 
 ## 9. How to rebuild everything
-From the repository root (needs `shapely`, `pyproj`, `rasterio`, installed in `.venv`; the first run downloads the DEM, about 250 MB):
+From the repository root (the first run downloads the DEM, about 250 MB, and the weather, slow because of the free API limits):
 
 ```
+python -m venv .venv
+.venv/bin/pip install -r requirements.txt
 .venv/bin/python "Phase 1 - Purpose Definition/cleaning/run_all.py"
 ```
 
-It runs 21 steps in order (several scripts read the outputs of the previous ones), then runs integrity checks: ids unique and in the uniform format, every `segment_id` of a route exists, every municipality code exists, the province lists exactly the 166 municipalities. It writes a hash of every output in `cleaning/last_run_hashes.json`: **two consecutive runs on the same day give identical files** (the weather files grow with the date of the run).
+It runs 21 steps in order (several scripts read the outputs of the previous ones), then runs integrity checks: ids unique and in the uniform format, every `segment_id` of a route exists, every municipality code exists, the province lists exactly the 166 municipalities. It writes a short fingerprint (SHA-256 hash) of every output in `cleaning/last_run_hashes.json`, so two runs can be compared file by file: **two consecutive runs on the same day give identical files** (the weather files grow with the date of the run).
 
 | # | Step | Produces |
 |---|---|---|
@@ -236,10 +252,11 @@ It runs 21 steps in order (several scripts read the outputs of the previous ones
 |---|---|
 | Every cleaned file: kept/removed fields, rules, checks | `data/clean/<name>.md`, `data/clean/README.md` |
 | Duplicates between files | `data/clean/cross_file_duplicates.md` |
-| Decisions still open | `data/clean/OPEN_ISSUES.md` |
+| Decisions taken, and still open | `decisions.md`, `OPEN_ISSUES.md` |
 | Fields of the final files | `data/entities/SCHEMA.md`, `data/entities/README.md` |
 | Elevation enrichment | `data/entities/dem.md` |
 | Weather (source, rules, thresholds, limits) | `data/entities/weather.md`, `data/entities/weather_manifest.json` |
-| Which attributes the entity files keep, and why | `Phase 1 - Purpose Definition/field-review.md` |
-| ER model, CQ coverage | `ER-model.md`, `initial-proposals.md` |
-| Raw exports | `data/<name>.md` |
+| Which attributes the entity files keep, derived attributes | `decisions.md` |
+| ER model, CQ coverage | `ER-model.md`, `ER-diagram.mmd` |
+| Raw exports | `data/raw/<name>.md` |
+| Sources not used | `data/clean/unused_sources.md` |

@@ -38,14 +38,3 @@
 
 
 * **Names and sources**: `name` 8318 (many repeated, "Ciclovia della Valsugana" 64), `source` 1629 ("SAT;survey:CAI", "www.sat.tn.it", ...).
-
-
-# todo (suggested):
-- remove timestamp
-- this file has no geometry: re-export with `out geom` (or `out center`) or join it with singular_paths.json by `id`; otherwise the ways cannot be used spatially
-- split by `highway` into hiking paths (`path`, `footway`, `steps`, `via_ferrata`), tracks (`track`), roads (`unclassified`, `residential`, `service`, `tertiary`, `secondary`, `primary`) and cycleways
-- drop the road-only ways (`residential`, `service`, `tertiary`, `secondary`, `primary`, `unclassified`, about 7400) unless they are needed for access to trailheads
-- remove `maxspeed`, `lanes`, `oneway`, `lit`, `sidewalk`, `lane_markings`, `service`, `cycleway:both`, `piste:type` and the many tags useful only for car routing
-- normalize `sac_scale`, `mtb:scale`, `trail_visibility`, `smoothness`, `surface` into ordered levels, and `width`/`incline` into numbers
-- use `designation` (IT-TN forest road types A/B/L) as a separate attribute for forest roads, and give a clear label to the 21 ways without `highway`
-- decide the overlap with singular_paths.json and full_stroller_mtb.json (same ways in several files)

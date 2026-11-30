@@ -41,20 +41,3 @@
 
 
 * **Links and metadata**: `wikidata` 744, `wikipedia` 221, `importance` 44, `source` 192.
-
-
-# todo:
-- remove timestamp
-- divide by natural, tourism, amenity, waterway
-- remove prominance, importance, source, wikidata, wikipedia
-
-## suggested todo:
-- turn ways and relations into points using `center`
-- add an explicit `category` field and make it consistent (peak, saddle/pass, cave, cliff, viewpoint, alpine_hut, wilderness_hut, shelter, waterfall, bunker/ruins, ...), so the types are easy to query
-- separate real shelter buildings (`alpine_hut`, `wilderness_hut`, `shelter_type=basic_hut|weather_shelter`) from viewpoints and peaks: `amenity=shelter` (971) mixes huts and small rain shelters
-- unify the `operator` spellings ("SAT" and "Società degli Alpinisti Tridentini")
-- convert `ele`, `capacity`, `height` into numbers; consider `ele` as an optional field and fill it from a DEM for the 2830 elements without it
-- make `fee`, `winter_room`, `fireplace`, `reservation` booleans/enums consistently
-- merge `description`/`description:it`/`note` into a single description, and keep `name:it`/`name:de`/`name:lld` as alternative labels
-- remove entries without name AND without useful tags (e.g. unnamed cave entrances, which are not hiking destinations)
-- link each hut and peak to the trails that pass within about 200 m (using trails.json geometry), and to the municipality

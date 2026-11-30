@@ -1,17 +1,17 @@
 # Cleaning: municipalities.json
 
-- **Source**: `data/municipalities.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/municipalities.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_municipalities.py`
 - **Outputs**:
   - `data/clean/municipalities.json`: 166 municipality entities (flat), sorted by ISTAT code
-  - `data/clean/municipalities_boundaries.geojson`: one polygon per municipality, used to assign trails/POIs/weather to a municipality (CQ #22 "weather for zone X")
+  - `data/clean/municipalities_boundaries.geojson`: one polygon per municipality, used to assign trails/POIs/weather to a municipality (CQ19 "weather for zone X")
 
 ## Input
 166 `relation` elements (`admin_level=8`), one per municipality of the Autonomous Province of Trento:
 - 11 tags present in every relation, plus 28 rare tags (names in other languages, coat of arms, flag, ...)
 - 1275 `outer` and 3 `inner` way members (93,332 points), 165 `admin_centre` nodes, 45 `label` nodes
 
-Correction to `data/municipalities.md`: the largest municipality has 119,953 inhabitants (Trento), not 10,422.
+Correction to `data/raw/municipalities.md`: the largest municipality has 119,953 inhabitants (Trento), not 10,422.
 
 ## Changes
 

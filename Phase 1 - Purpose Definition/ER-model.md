@@ -1,6 +1,6 @@
 # ER model — Trentino hikes KG (Phase 1, Purpose Definition)
 
-First (graphical) version of the KG structure: entity types (ETypes), their attributes and the relationships between them, derived from the personas, scenarios and competency questions in the project report (final CQ numbering; `initial-proposals.md` holds the earlier drafts) and aligned with the data in `data/entities/` (2026-11-30).
+First (graphical) version of the KG structure: entity types (ETypes), their attributes and the relationships between them, derived from the personas, scenarios and competency questions in the project report (final list of 19 CQs) and aligned with the data in `data/entities/` (2026-11-30).
 
 **Diagram:** [`ER-diagram.mmd`](ER-diagram.mmd) (Mermaid). It is the only copy of the diagram code.
 
@@ -14,7 +14,7 @@ The colours show the **focus** of an EType, as in the example of the course slid
 
 Scope of this version:
 - **weather** is in as two entity types, `WeatherPoint` and `WeatherObservation` (Open-Meteo, one point per municipality; see `data/entities/weather.md`);
-- attributes that no competency question needs, or that are almost always empty, were removed in the field review (`Phase 1 - Purpose Definition/field-review.md`);
+- attributes that no competency question needs, or that are almost always empty, were removed in the field review (`decisions.md`);
 - the derived Route attributes follow the decisions D7-D11 of the same document;
 - the **focus** of each EType: Core = Route, Hospitality, Transport, WeatherObservation; Common = Landmark, Municipality, Province; Contextual = Segment, Facility, WeatherPoint (the classification of properties and relationships is in the project report, Concept Identification).
 
@@ -37,7 +37,7 @@ Design choices:
 - **Landmark** includes lakes and glaciers (they are reached or seen along a route, like a peak or a waterfall). Water points, rest areas, guideposts and tourist offices are **not** landmarks: they are services (**Facility**). Otherwise "passes by landmark X" (CQ #16) and "at least 3 landmarks" (student persona) would be flooded by ~4000 fountains.
 - **Hospitality** merges huts, accommodations and food & drink places. CQ #4 (food) and CQ #5 (overnight stay) become two attributes of the same EType, `food_service` and `overnight`, and objects that are both (a hut with a kitchen, a hotel with a restaurant) are one entity.
 - **Emergency shelters** (lean-to, basic huts, rock shelters) are not hospitality: they are a **Facility**.
-- **Transport** merges stops/stations and lift lines. Lines and stations are not linked to each other (`field-review.md`, D12).
+- **Transport** merges stops/stations and lift lines. Lines and stations are not linked to each other (`decisions.md`, D12).
 - **Municipality** and **Province** are separate ETypes, so that the `partOf` relationship between them is explicit.
 - **Weather**: a route has no weather of its own: it is linked to the weather of the municipalities it crosses (see Relationships). `WeatherPoint` is separate from `WeatherObservation` so that the point (and its elevation) is stored once and the ~126,000 daily rows only refer to it.
 

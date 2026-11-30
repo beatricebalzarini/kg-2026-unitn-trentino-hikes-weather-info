@@ -1,8 +1,8 @@
 """Clean the way segments of all the kept routes into ONE file.
 
 Sources (tags only, no geometry):
-  data/ways.json               -> segments of the hiking trails (trails.json)
-  data/full_stroller_mtb.json  -> segments of the bike routes (mtb.json) and foot routes (stroller.json)
+  data/raw/ways.json               -> segments of the hiking trails (trails.json)
+  data/raw/full_stroller_mtb.json  -> segments of the bike routes (mtb.json) and foot routes (stroller.json)
 Geometry for the length: the raw route files (trails.json, mtb.json, stroller.json) carry every way geometry.
 Kept routes: data/clean/trails.json, mtb.json, foot_routes.json (main_way_ids).
 Output: data/clean/ways.json  -> one entity per way segment used by at least one kept route
@@ -157,7 +157,7 @@ for seg_file, raw_files, clean_files in SOURCES:
 
     lengths = {}
     for f in raw_files:
-        for rel in json.load(open(DATA / f, encoding="utf-8"))["elements"]:
+        for rel in json.load(open(DATA / "raw" / f, encoding="utf-8"))["elements"]:
             # a way with its own geometry counts as a member of itself
             members = rel.get("members", []) or ([{**rel, "ref": rel["id"]}] if rel["type"] == "way" else [])
             for m in members:
@@ -167,7 +167,7 @@ for seg_file, raw_files, clean_files in SOURCES:
                         g = m["geometry"]
                         lengths[wid] = round(line_length_m([(q["lon"], q["lat"]) for q in g]), 1)
 
-    for el in json.load(open(DATA / seg_file, encoding="utf-8"))["elements"]:
+    for el in json.load(open(DATA / "raw" / seg_file, encoding="utf-8"))["elements"]:
         t = el.get("tags", {})
         if el["id"] not in used:
             stats[f"{seg_file}: dropped_not_in_kept_routes"] += 1

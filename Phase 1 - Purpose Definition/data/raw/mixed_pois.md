@@ -53,20 +53,3 @@
 
 
 * **Noisy tags**: `check_date` 1231, `source` 296, `ref` 266 ("Sat", numbers, ...).
-
-
-# todo:
-- remove timestamp
-- divide by amenity, tourism, historic
-- remove check_date
-
-## suggested todo:
-- split the file by main category as already planned (`tourism`, `historic`, `amenity`) and, in addition, give each element exactly one `category` (the first rule that matches), so no element is counted twice
-- split `tourism=information` further into guidepost / board / map / route_marker / office, because they are 8723 of the 17958 elements and carry different tags
-- drop the most generic elements for a knowledge graph: guideposts without `name` and `destination` (they carry no information), or turn their `direction_*` and `destination` tags into links to the destination places
-- separate drinking water (3926 points) as a distinct `water_point` class, keeping `fountain` and `bottle`
-- normalize `operator` (SAT / Società degli Alpinisti Tridentini), `denomination` (catholic / roman_catholic), `military` (trench / trincea)
-- convert `ele`, `start_date`, `fee`, `wheelchair` to proper numbers/dates/booleans; `start_date` mixes years and full dates
-- turn ways and relations into points using `center`
-- remove `source`, `ref`, `material`, `colour`, `map_size`, `map_type` and the `direction_*` tags if not used
-- link each POI to the closest trail (trails.json, singular_paths.json) and municipality

@@ -1,7 +1,7 @@
 """Compute the derived attributes of the routes and add them to data/entities/routes.json.
 
 Run by run_all.py after enrich_dem.py (it needs max_incline_pct and the filled ascent/descent).
-Rules, options considered, reasons and limits: `Phase 1 - Purpose Definition/field-review.md`, decisions D7-D11.
+Rules, options considered, reasons and limits: `Phase 1 - Purpose Definition/decisions.md`, decisions D7-D11.
 
   paved_pct, paved_tagged_pct          D7   share of asphalt / paved surface (CQ #6)
   stroller_suitable                    D8   (CQ #3), true / false / null = not verified
@@ -178,7 +178,7 @@ def main():
     for d in ("forward", "backward"):
         counts[f"walking_duration_{d}_source"] = {str(k): v for k, v in
                                                   Counter(r[f"duration_{d}_source"] for r in walking).items()}
-    report = {"rules": "Phase 1 - Purpose Definition/field-review.md, D7-D11",
+    report = {"rules": "Phase 1 - Purpose Definition/decisions.md, D7-D11",
               "parameters": {"paved_min_known_share": PAVED_MIN_KNOWN, "stroller": STROLLER, "wheelchair": WHEELCHAIR,
                              "duration": {"km_h": KMH, "ascent_m_h": UP_MH, "descent_m_h": DOWN_MH,
                                           "categories": ESTIMATED_CATEGORIES}},

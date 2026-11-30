@@ -47,16 +47,3 @@
 
 
 * **Other**: `ele` 90, `wikidata` 68, `wikipedia` 55, `building` 93, `oneway` 39, `bicycle` 35, `source` 105, `note` 36, `name:it` 35, `alt_name` 32, `check_date:shelter` 128.
-
-
-# todo (suggested):
-- remove timestamp
-- split the file by mode: bus stops, railway stations, bus stations and lifts (`aerialway`), because their attributes and use are different
-- keep the `public_transport` tag as the type (stop vs. platform vs. station) and avoid counting the same stop twice (platform + stop_position + station nodes)
-- turn ways and relations into points using `center`
-- normalize `operator` ("Trentino Trasporti", "Trentino trasporti S.p.A.", "Trentino trasporti", ...)
-- drop the 478 elements without name, or give them a fallback name; they are mostly platforms
-- remove stop-furniture tags that are not needed (`bench`, `bin`, `shelter`, `tactile_paving`, `lit`, `check_date:shelter`, `source`, `note`)
-- move the `aerialway` lifts to the same class as the ones in full_stroller_mtb.json, and keep `aerialway:capacity|duration|occupancy` as numbers
-- add the distance of each stop to the nearest trailhead and trail, and the municipality (point-in-polygon)
-- remove `wikidata`, `wikipedia`, `building`

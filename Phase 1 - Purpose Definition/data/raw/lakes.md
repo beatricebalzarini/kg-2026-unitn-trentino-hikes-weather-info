@@ -44,18 +44,3 @@
 
 
 * **Noisy tags**: `salt` 16, `tidal` 7, `intermittent` 10, `description` 9 ("Laghi naturali", "Ghiacciai perenni"), `source`, `fixme`, `area`, `image`.
-
-
-# todo:
-- remove timestamp
-- divide by lake and glacier
-- remove salt, tidal, wikidata, wikipedia
-
-## suggested todo:
-- split the file into `lakes` (`natural=water`) and `glaciers` (`natural=glacier`) as already planned: they behave very differently (swimming, fishing vs. high-altitude and ice)
-- keep only the Italian/German/Ladin names, and drop the Lake Garda translations (`name:af`, `name:ar`, ...)
-- normalize `ele` and `elevation` into a single numeric `ele` in metres
-- fill missing `ele` (179 of 226) from a DEM, since altitude is useful for the weather
-- find the lake area/perimeter from the polygon geometry (the file does not contain it, so re-export with `out geom` if needed)
-- convert `swimming`, `fishing`, `boat`, `motorboat` into booleans, and remove `fixme`, `image`, `area`, `source*`
-- link each lake to the nearest trails and huts, and to its municipality

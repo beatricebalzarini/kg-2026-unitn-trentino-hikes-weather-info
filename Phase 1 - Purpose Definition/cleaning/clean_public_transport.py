@@ -1,6 +1,6 @@
 """Clean public_transportation.json -> transport stops + aerialway lines.
 
-Input:  data/public_transportation.json (Overpass export, 4948 nodes/ways/relations)
+Input:  data/raw/public_transportation.json (Overpass export, 4948 nodes/ways/relations)
         data/clean/_pending_bus_shelters.json (bus shelters parked by clean_huts_landmarks.py)
 Output: data/clean/transport_stops.json  -> bus stops/stations, train stations, funicular and lift stations
         data/clean/aerialways.json       -> lift lines (chair lifts, gondolas, cable cars)
@@ -16,7 +16,7 @@ from route_common import BASE, haversine_m
 from poi_common import CLEAN, Municipalities, ele_m, osm_key, position
 from normalize import norm_operator
 
-SRC = BASE / "data" / "public_transportation.json"
+SRC = BASE / "data" / "raw" / "public_transportation.json"
 SHELTER_MATCH_M = 30          # a pending bus shelter belongs to the nearest bus stop within this distance
 MERGE_STOPS_M = 100           # same name + same mode within this distance -> one stop (user decision)
 LIFT_LINES = {"chair_lift", "gondola", "cable_car", "mixed_lift", "drag_lift", "t-bar", "platter", "magic_carpet", "yes"}

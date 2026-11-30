@@ -1,6 +1,6 @@
 """Clean mtb.json (mountain-bike and cycling route relations).
 
-Input:  data/mtb.json                       (Overpass export, 144 route relations with full geometry)
+Input:  data/raw/mtb.json                       (Overpass export, 144 route relations with full geometry)
 Output: data/clean/mtb.json                 -> one entity per bike route (flat attributes)
         data/clean/mtb_geometry.geojson     -> main line of every route
 """
@@ -13,7 +13,7 @@ from shapely.geometry import mapping
 from route_common import (BASE, endpoints, guideposts, load_province, norm_operator,
                           province_rule, roundtrip, route_geometry, to_float, to_int_m)
 
-SRC = BASE / "data" / "mtb.json"
+SRC = BASE / "data" / "raw" / "mtb.json"
 OUT = BASE / "data" / "clean"
 KIND_LABEL = {"mtb": "Percorso MTB", "bicycle": "Percorso ciclabile"}
 

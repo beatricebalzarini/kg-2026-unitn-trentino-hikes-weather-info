@@ -12,7 +12,7 @@
   );
   out center;
   ```
-  Optional dataset: it is needed only if trailheads are built later as "route endpoints near a car park / stop / hut / village" (option B in `clean/trailheads.md`; the current decision is option C, no trailhead entity).
+  Optional dataset: it is needed only if trailheads are built later as "route endpoints near a car park / stop / hut / village" (option B in `../clean/unused_sources.md`; the first decision was option C, no trailhead entity).
 
 
 * **Geographical Scope**: Car parks of the Autonomous Province of Trento (area of relation 45756). 10,855 of 10,857 fall inside the province polygon.
@@ -50,11 +50,3 @@
 
 
 * **Noisy tags**: `orientation` 249, `layer` 93, `lit` 81, `level` 33, `maxheight` 21, `hgv` 25, `building` 20, `addr:*`, `check_date*`, `source`, `description`, `ref`, `area`.
-
-
-# todo (suggested):
-- remove timestamp
-- use only if trailheads are built (option B); otherwise this file is not needed for the CQs
-- keep only the car parks useful to hikers: drop `access` = private / customers / no / permit, and probably `street_side` / `lane` (parking along urban streets), keeping `surface`, `underground`, `multi-storey`, `layby` and the ones near a route endpoint
-- keep few fields: `name` (fallback generated from the municipality), `parking` type, `fee` (normalized to boolean, the opening-hours-like values moved apart), `capacity` (integer), `park_ride`, `wheelchair`, position, municipality
-- remove `orientation`, `layer`, `lit`, `level`, `maxheight`, `hgv`, `building`, `addr:*`, `check_date*`, `source`, `capacity:women`, `capacity:parent`

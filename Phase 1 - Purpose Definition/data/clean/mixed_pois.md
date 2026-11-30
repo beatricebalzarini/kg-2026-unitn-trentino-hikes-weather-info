@@ -1,6 +1,6 @@
 # Cleaning: mixed_pois.json → water points, cultural landmarks, guideposts, tourist info, rest areas
 
-- **Source**: `data/mixed_pois.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
+- **Source**: `data/raw/mixed_pois.json` (Overpass API 0.7.62.4, OSM data © OpenStreetMap contributors, ODbL)
 - **Script**: `cleaning/clean_mixed_pois.py` (shared POI helpers in `cleaning/poi_common.py`)
 - **Other inputs**: the cleaned `huts`, `landmarks`, `food_drink`, `accommodations` and the two `_pending_*` files (to exclude objects already cleaned), `trails`/`mtb`/`foot_routes` (`guidepost_node_ids`), `_pending_rest_areas.json`, `municipalities_boundaries.geojson`
 - **Outputs**:
@@ -57,10 +57,10 @@ Common to water points, cultural landmarks, guideposts and tourist info:
 | `osm_id` | `"{type}/{id}"` | key |
 | `name` | `name`; if missing, generated `"{type} – {municipality}"` (e.g. "Fontanella – Ledro", "Capitello – Arco", "Cartello – Predazzo") | label |
 | `name_source` | `name` or `generated` | provenance |
-| `category` | see Classification | #21 |
-| `ele_m` | `ele` → integer | #9 |
+| `category` | see Classification | CQ16 |
+| `ele_m` | `ele` → integer | CQ8 |
 | `lat`, `lon` | node position or `center` | spatial joins |
-| `municipality_istat` | point-in-polygon with the municipalities | #22 |
+| `municipality_istat` | point-in-polygon with the municipalities | CQ19 |
 | `wikidata` | as is | linking |
 
 Specific fields:

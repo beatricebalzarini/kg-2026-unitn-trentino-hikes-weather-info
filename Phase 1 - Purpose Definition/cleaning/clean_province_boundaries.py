@@ -1,6 +1,6 @@
 """Clean province_boundaries.json.
 
-Input:  data/province_boundaries.json (Overpass export, 1 relation)
+Input:  data/raw/province_boundaries.json (Overpass export, 1 relation)
 Output: data/clean/province.json            -> province entity (flat attributes)
         data/clean/province_boundary.geojson -> province polygon (used as spatial filter)
 """
@@ -11,8 +11,8 @@ from shapely.geometry import LineString, Point, mapping
 from shapely.ops import polygonize, unary_union
 
 BASE = Path(__file__).resolve().parent.parent
-SRC = BASE / "data" / "province_boundaries.json"
-MUNI = BASE / "data" / "municipalities.json"
+SRC = BASE / "data" / "raw" / "province_boundaries.json"
+MUNI = BASE / "data" / "raw" / "municipalities.json"
 OUT = BASE / "data" / "clean"
 OUT.mkdir(parents=True, exist_ok=True)
 

@@ -10,7 +10,7 @@ Uniform schema (same in every file, see data/entities/SCHEMA.md):
   - `name_source` vocabulary: name, name_stage, name_disambiguated, ref_from_to, ref, from_to, generated;
   - `ele_source` = "tag" when `ele_m` is set; `source_dataset` = the raw OSM export the entity comes from;
   - fields that no competency question needs, or that are almost always empty, are NOT carried to the entity files
-    (field review, issue #10: `Phase 1 - Purpose Definition/field-review.md`). They stay in data/clean/, together with
+    (field review, issue #10: `Phase 1 - Purpose Definition/decisions.md`). They stay in data/clean/, together with
     `merged_osm_ids` / `duplicates` (the trace of the OSM objects merged into one entity), described in the .md files there.
 """
 import json
