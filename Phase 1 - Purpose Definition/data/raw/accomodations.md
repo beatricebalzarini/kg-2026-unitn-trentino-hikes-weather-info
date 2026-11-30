@@ -3,6 +3,16 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  nwr["tourism"~"^(camp_site|hostel|guest_house|chalet)$"](area.a);
+  out center;
+  ```
+  Accommodation other than huts (hotels were exported later, `hotels.json`).
+
+
 * **Geographical Scope**: Accommodation facilities (`tourism=*`) across Trentino; some of them sit on the Lake Garda shore (e.g. Camping Garda, Camping Brione, Punta Lago).
 
 

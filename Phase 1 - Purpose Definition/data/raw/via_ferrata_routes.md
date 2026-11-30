@@ -3,6 +3,20 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  (
+    way["highway"="via_ferrata"](area.a);
+    way["via_ferrata_scale"](area.a);
+    rel["via_ferrata_scale"](area.a);
+  );
+  out tags geom;
+  ```
+  Via ferrata and equipped paths.
+
+
 * **Geographical Scope**: Via ferrata (protected climbing routes) and the hiking routes that reach them in Trentino.
 
 

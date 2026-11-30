@@ -3,6 +3,9 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query**: the text of the Overpass query was not saved; to be recovered.
+
+
 * **Geographical Scope**: Hiking route relations (`route=hiking`) of Trentino.
 
 

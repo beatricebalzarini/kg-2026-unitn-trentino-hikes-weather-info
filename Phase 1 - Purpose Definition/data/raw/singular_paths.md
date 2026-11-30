@@ -3,6 +3,21 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  (
+    way["highway"="cycleway"](area.a);
+    way["highway"~"^(footway|path|pedestrian|track)$"]["wheelchair"~"^(yes|designated|limited)$"](area.a);
+    way["highway"~"^(footway|path|pedestrian|track|cycleway)$"]["stroller"="yes"](area.a);
+    way["highway"~"^(path|track|cycleway)$"]["mtb:scale"](area.a);
+  );
+  out tags geom;
+  ```
+  Single ways that may not belong to any route (cycleways, wheelchair, stroller and MTB paths).
+
+
 * **Geographical Scope**: Single path/track/cycleway segments of Trentino, as OSM `way` objects.
 
 

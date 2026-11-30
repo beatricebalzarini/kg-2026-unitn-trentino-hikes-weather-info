@@ -3,6 +3,19 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  (
+    nwr["natural"="water"]["water"="lake"]["name"](area.a);
+    nwr["natural"="glacier"]["name"](area.a);
+  );
+  out center;
+  ```
+  Named lakes and glaciers, centre only (replaced by `lakes_geom.json`, with the polygons).
+
+
 * **Geographical Scope**: Lakes and glaciers of Trentino (including part of Lake Garda).
 
 

@@ -3,6 +3,23 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  (
+    node["highway"="bus_stop"](area.a);
+    node["public_transport"="platform"](area.a);
+    nwr["railway"~"^(station|halt)$"](area.a);
+    nwr["public_transport"="station"](area.a);
+    nwr["aerialway"="station"](area.a);
+    way["aerialway"~"^(cable_car|gondola|chair_lift|mixed_lift)$"](area.a);
+  );
+  out center;
+  ```
+  Bus stops, platforms, stations and lifts.
+
+
 * **Geographical Scope**: Public transport of Trentino: bus stops, railway stations, bus stations and cable cars/lifts, around Trento, the valleys (Val di Fassa, Val di Non) and the Garda area.
 
 

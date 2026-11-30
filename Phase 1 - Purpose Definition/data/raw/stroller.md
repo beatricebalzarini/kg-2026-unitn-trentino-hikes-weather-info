@@ -3,6 +3,16 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  rel["route"~"^(foot|walking)$"](area.a);
+  out geom;
+  ```
+  Walking routes that are not hiking routes (promenades, lakeside walks), considered for the stroller and wheelchair questions. Nothing in the query selects stroller-friendly routes.
+
+
 * **Geographical Scope**: Stroller-friendly itineraries, mostly near Trento, Andalo and Imèr.
 
 

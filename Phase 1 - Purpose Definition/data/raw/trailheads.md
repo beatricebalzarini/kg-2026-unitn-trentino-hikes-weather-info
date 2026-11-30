@@ -3,6 +3,16 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  nwr["highway"="trailhead"](area.a);
+  out center;
+  ```
+  Trailheads tagged in OSM.
+
+
 * **Geographical Scope**: Starting points of trails in Trentino (latitude about 46.01-46.44, longitude about 10.87-11.84).
 
 

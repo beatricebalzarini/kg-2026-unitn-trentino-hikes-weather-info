@@ -8,7 +8,7 @@ All paths below are inside `../Phase 1 - Purpose Definition/`.
 
 | Resource | Type | Licence and attribution | Metadata |
 |---|---|---|---|
-| OpenStreetMap, 22 Overpass exports (12 and 18 November 2026) | data, JSON | ODbL; "© OpenStreetMap contributors" | one description per export: `data/raw/<name>.md` (structure, fields, counts) |
+| OpenStreetMap, 22 Overpass exports (12 and 18 November 2026) | data, JSON | ODbL; "© OpenStreetMap contributors" | one description per export: `data/raw/<name>.md` (Overpass query, structure, fields, counts; the query of `trails`, `huts_landmarks` and `mixed_pois` is still to be recovered) |
 | Open-Meteo Historical Forecast API, daily weather 2024-11-01 → day of the run | data, JSON (API) | CC BY 4.0; "Weather data by Open-Meteo.com" | `data/entities/weather.md` (source, decisions, rules, limits), `data/entities/weather_manifest.json` (period, run date, thresholds, counts) |
 | Copernicus DEM GLO-30, 6 tiles | data, GeoTIFF (not in git) | free use with attribution: "Copernicus DEM © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA" | `data/entities/dem.md` (tiles, method, limits), `data/entities/dem_validation.json` |
 

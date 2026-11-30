@@ -3,6 +3,17 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  rel["route"="hiking"](area.a);
+  way(r);
+  out tags;
+  ```
+  Segments of the hiking routes, with their tags (surface, smoothness, sac_scale, incline). Tags only: the geometry is in the route relations of `trails.json`, joined by way id.
+
+
 * **Geographical Scope**: General set of paths, tracks and roads of Trentino used for hiking, as OSM `way` objects.
 
 

@@ -3,6 +3,16 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:600][maxsize:2147483648];
+  area["ISO3166-2"="IT-TN"]->.a;
+  nwr["amenity"~"^(restaurant|cafe|bar|pub|fast_food)$"](area.a);
+  out center;
+  ```
+  Places to eat and drink.
+
+
 * **Geographical Scope**: Restaurants, bars, cafes, fast food and pubs (`amenity=*`) across Trentino.
 
 
