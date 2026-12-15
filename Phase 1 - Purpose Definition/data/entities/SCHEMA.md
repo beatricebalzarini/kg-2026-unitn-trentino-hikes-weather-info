@@ -8,7 +8,7 @@ Every row of a file has the same fields in the same order; `null` = not applicab
 
 | File | EType | Entities | Fields | Built from (`data/clean/`) |
 |---|---|---|---|---|
-| `routes.json` | Route | 1757 | 48 | trails, mtb, foot_routes, via_ferrata |
+| `routes.json` | Route | 1757 | 46 | trails, mtb, foot_routes, via_ferrata |
 | `segments.json` | Segment | 26047 | 14 | ways |
 | `landmarks.json` | Landmark | 9523 | 16 | landmarks, lakes, glaciers, cultural_landmarks |
 | `hospitality.json` | Hospitality | 5698 | 19 | huts (alpine and wilderness huts), accommodations, food_drink |
@@ -68,8 +68,6 @@ A path that can be followed from start to end. Built from: trails, mtb, foot_rou
 | `mtb_scale` | int | 0% | `3` 3, `2` 3, `1` 2 | MTB difficulty 0–6 |
 | `cai_scale_mtb` | string | 1% | `MC` 21, `OC` 2 | CAI MTB difficulty (MC, OC, ...) |
 | `sac_scale_max` | int | 1% | `5` 9, `6` 6, `3` 2, `4` 1 | highest SAC difficulty of the segments (via ferrata, 0–6) |
-| `distance_km` | float | 67% | 0.14 – 1850.0 | declared length (OSM tag) |
-| `distance_source` | string | 67% | `distance` 1182, `length` 2 | `distance` or `length` tag |
 | `length_km` | float | 100% | 0.055 – 376.21 | length computed from the geometry |
 | `duration_forward_min` | int | 91% | 1 – 8391 | walking time, forward (OSM tag, else estimated for `trail` and `foot`) |
 | `duration_forward_source` | string | 91% | `tag` 1135, `estimated` 462 | `tag` or `estimated` (D10 in `decisions.md`) |

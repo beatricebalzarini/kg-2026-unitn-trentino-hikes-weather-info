@@ -59,8 +59,7 @@ Identifying attributes (they uniquely identify an instance) are marked **(id)**.
 | via_ferrata_scale, ferrata_grade | string | #14 |
 | mtb_scale, cai_scale_mtb | int (0–6), string | #9, MTB persona |
 | sac_scale_max | int (0–6) | difficulty |
-| distance_km | float (declared) | #13 |
-| length_km | float (computed from geometry) | #13 |
+| length_km | float (computed from the geometry of the segments) | #13 |
 | duration_forward_min, duration_backward_min | int; estimated where missing on `trail` and `foot` (D10) | #7, student persona |
 | duration_forward_source, duration_backward_source | string (`tag` / `estimated`) | #7 |
 | ascent_m, descent_m | int (tag, else DEM) | #1 |
@@ -236,7 +235,7 @@ Numbering of the final list of 19 CQs (project report).
 | 10 | reachable by public transport | Route –startsAt→ Trailhead –near→ Transport (in the data; `startsNear` was removed, D14) |
 | 11 | wheelchair | Route.wheelchair_suitable *(derived, D9)* |
 | 12 | near me | Trailhead location, else Route.start / end (distance at query time) |
-| 13 | length X | Route.length_km / distance_km |
+| 13 | length X | Route.length_km (computed; the declared `distance_km` was removed in Phase 2, L3) |
 | 14 | equipped | Route.category = via_ferrata, or via_ferrata_scale set, or cai_scale = EEA |
 | 15 | loop | Route.roundtrip |
 | 16 | passes by landmark X / number of landmarks | Route –passesBy→ Landmark |

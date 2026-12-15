@@ -78,7 +78,7 @@ def uniform(rows, order):
 # =============================== ROUTE ===============================
 ROUTE_ORDER = ["id", "name", "name_source", "name_osm", "category", "ref", "reg_ref", "from", "to",
                "operator", "cai_scale", "ferrata_grade", "via_ferrata_scale", "via_ferrata_scale_source",
-               "mtb_scale", "cai_scale_mtb", "sac_scale_max", "distance_km", "distance_source", "length_km",
+               "mtb_scale", "cai_scale_mtb", "sac_scale_max", "length_km",
                "duration_forward_min", "duration_backward_min", "ascent_m", "descent_m", "ele_from_m", "ele_to_m",
                "ele_max_m", "ele_min_m", "ele_source", "roundtrip", "roundtrip_source", "start", "end",
                "segment_ids", "province_rule", "wikidata", "source_dataset"]
@@ -89,7 +89,6 @@ for file, cat in [("trails", "trail"), ("mtb", None), ("foot_routes", "foot"), (
         has_ele = any(r.get(k) is not None for k in ("ele_from_m", "ele_to_m", "ele_max_m", "ele_min_m"))
         x.update({
             "id": r.get("osm_id") or r["id"], **name_fields(r), "category": cat or r["kind"],
-            "distance_source": r.get("distance_source") or ("distance" if r.get("distance_km") is not None else None),
             "length_km": r["length_km_computed"], "ele_source": "tag" if has_ele else None,
             "segment_ids": r["main_way_ids"],
             **common_tail(r, file),

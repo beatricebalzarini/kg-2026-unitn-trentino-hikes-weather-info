@@ -56,7 +56,6 @@ DOCS = {
         "via_ferrata_scale": "via ferrata difficulty (0–6, with +/-)", "via_ferrata_scale_source": "`relation` or `ways_max`",
         "mtb_scale": "MTB difficulty 0–6", "cai_scale_mtb": "CAI MTB difficulty (MC, OC, ...)",
         "sac_scale_max": "highest SAC difficulty of the segments (via ferrata, 0–6)",
-        "distance_km": "declared length (OSM tag)", "distance_source": "`distance` or `length` tag",
         "length_km": "length computed from the geometry",
         "duration_forward_min": "walking time, forward (OSM tag, else estimated for `trail` and `foot`)",
         "duration_backward_min": "walking time, backward (OSM tag, else estimated for `trail` and `foot`)",

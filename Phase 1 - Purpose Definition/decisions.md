@@ -229,6 +229,8 @@ If an observation or a flag is missing and the other municipalities do not settl
 ### Effect of D7-D11
 `routes.json` goes from 41 to 48 fields: `paved_pct`, `paved_tagged_pct`, `stroller_suitable`, `wheelchair_suitable`, `duration_forward_source`, `duration_backward_source`, `municipalities_istat`. Values already filled are unchanged (checked against the previous file); `duration_*_min` was filled only where it was `null`. The files in `data/clean/` are unchanged.
 
+*Update 2026-12-10 (Phase 2, decision L3 in `../Phase 2 - Language Definition/decisions.md`):* `distance_km` and `distance_source` were removed from `routes.json` (48 -> 46 fields): `length_km`, computed on the geometry and present for every route, is the only length.
+
 ## D12. Relationship `hasStation` removed (2026-11-30)
 User decision. `hasStation` (Transport lift line -> Transport station) is removed from the ER model and from the report.
 
