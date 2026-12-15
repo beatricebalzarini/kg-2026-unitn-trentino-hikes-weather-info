@@ -3,7 +3,19 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
-* **Query**: the text of the Overpass query was not saved; to be recovered.
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:300][maxsize:1073741824];
+  area["ISO3166-2"="IT-TN"]->.a;
+  (
+    nwr["tourism"~"^(alpine_hut|wilderness_hut|viewpoint)$"](area.a);
+    nwr["amenity"="shelter"](area.a);
+    nwr["natural"~"^(peak|saddle|cave_entrance)$"](area.a);
+    nwr["waterway"="waterfall"](area.a);
+  );
+  out center;
+  ```
+  Huts, shelters, viewpoints, peaks, saddles, caves and waterfalls.
 
 
 * **Geographical Scope**: Mountain huts, shelters and natural/cultural landmarks of Trentino.

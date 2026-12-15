@@ -3,7 +3,19 @@
 * **Generator and Version**: Overpass API 0.7.62.4, OSM API version 0.6. The JSON root has `version`, `generator`, `osm3s` and `elements`; only `elements` holds data.
 
 
-* **Query**: the text of the Overpass query was not saved; to be recovered.
+* **Query** (Overpass Turbo):
+  ```
+  [out:json][timeout:300][maxsize:1073741824];
+  area["ISO3166-2"="IT-TN"]->.a;
+  (
+    nwr["historic"](area.a);
+    nwr["amenity"="drinking_water"](area.a);
+    nwr["leisure"="picnic_site"](area.a);
+    nwr["tourism"~"^(attraction|information)$"](area.a);
+  );
+  out center;
+  ```
+  Services and points of interest along the trails: historic objects, drinking water, picnic sites, attractions, information points (guideposts, boards, offices).
 
 
 * **Geographical Scope**: Points of interest along trails in Trentino: signposts, information boards, drinking water, shrines, memorials, military remains, mines and caves.
