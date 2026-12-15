@@ -66,7 +66,7 @@ The rest (7 relations, 86 ways) describes via ferrata that are **not part of any
 | `length_km_computed` | geodesic length of the ways | CQ13 |
 | `roundtrip`, `roundtrip_source` | geometry only (see Method) | CQ15 |
 | `province_rule` | `endpoint` (all 26) | provenance |
-| `start`, `end` | endpoints of the line | CQ10, CQ12 |
+| `start`, `end` | endpoints of the line | CQ10 |
 | `main_way_ids` | `"way/{id}"` of the ways of the group → join with `ways.json` | segments |
 
 ### Removed

@@ -42,7 +42,7 @@ Same schema as `trails.json` and `mtb.json`, without the fields that no foot rou
 | `length_km_computed` | geodesic length of the main ways | CQ13 |
 | `roundtrip`, `roundtrip_source` | tag first, else geometry only if the ways merge into one line (50 m tolerance), else `null` | CQ15 |
 | `province_rule` | `endpoint` | provenance |
-| `start`, `end` | endpoints of the main line | CQ10, CQ12 |
+| `start`, `end` | endpoints of the main line | CQ10 |
 | `main_way_ids` | `"way/{id}"` of the ways with role `""`, `forward`, `backward` → join with `ways.json` | segments |
 | `guidepost_node_ids` | `"node/{id}"` of the `guidepost`/`board` node members | join with `guideposts.json` |
 

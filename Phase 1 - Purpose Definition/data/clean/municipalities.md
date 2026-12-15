@@ -24,7 +24,7 @@ Correction to `data/raw/municipalities.md`: the largest municipality has 119,953
 | `province_istat` | constant `"022"` | relation `Municipality partOf Province` |
 | `postal_code` | `tags.admin_centre:postal_code` | to find a "zone X" by postal code |
 | `wikidata` | `tags.wikidata` | external linking in the later phases |
-| `centre` | `admin_centre` member (lat, lon) | reference point for weather and "near me" queries |
+| `centre` | `admin_centre` member (lat, lon) | reference point for weather |
 | `centre_source` | `admin_centre` or `polygon_centroid` | provenance of `centre` |
 | `bounds` | `bounds` | fast bounding-box pre-filter |
 

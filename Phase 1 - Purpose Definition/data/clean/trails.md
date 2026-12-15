@@ -51,7 +51,7 @@ The rule that kept each trail is stored in `province_rule` (`endpoint` or `lengt
 | `roundtrip` | `roundtrip` tag; if missing, computed from geometry (see below) | CQ15 |
 | `roundtrip_source` | `tag`, `geometry` or `null` | provenance |
 | `province_rule` | `endpoint` or `length_50`: which province rule kept the trail | provenance |
-| `start`, `end` | lat/lon of the two endpoints of the main line | CQ10, CQ12 |
+| `start`, `end` | lat/lon of the two endpoints of the main line | CQ10 |
 | `main_way_ids` | `"way/{id}"` of the main ways (roles `""`, `forward`, `backward`), in member order, deduplicated | join with `ways.json` |
 | `guidepost_node_ids` | `"node/{id}"` of the node members with role `guidepost` or `board` | join with `guideposts.json` |
 

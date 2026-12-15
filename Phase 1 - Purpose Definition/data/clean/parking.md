@@ -6,7 +6,7 @@
 - **Decision**: `../../decisions.md`, D13 (it closes issue #8)
 
 ## Why
-The car parks are used to place the **trailheads** (`build_trailheads.py`): a route endpoint with a public car park within 300 m is a place where a hike can start (CQ12, personas with a car).
+The car parks are used to place the **trailheads** (`build_trailheads.py`): a route endpoint with a public car park within 300 m is a place where a hike can start (personas with a car).
 
 ## Rules
 | Rule | Dropped | Why |

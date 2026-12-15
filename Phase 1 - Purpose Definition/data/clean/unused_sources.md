@@ -36,7 +36,7 @@ None of them coincides with the endpoint of a kept route, and 3 points are not e
 **The trailheads were built anyway, from the routes.** The first decision (option C below: no trailhead entity) was later changed to option B: a `Trailhead` entity derived from the start and end points of the routes, kept only near a car park, a stop, a hut or a village centre (`../../decisions.md`, D13; `cleaning/build_trailheads.py`). The first two nodes above are merged into it (within 200 m); the third, 1.1 km from any route, is not used.
 
 ### Analysis made for the first decision
-A trailhead entity (`Trail startsAt Trailhead nearStop TransportStop`) would help CQ10 (reachable by public transport), CQ12 (trails near me) and the elderly and student personas.
+A trailhead entity (`Trail startsAt Trailhead nearStop TransportStop`) would help CQ10 (reachable by public transport), CQ12 (trails near me; withdrawn later, Phase 2, L4) and the elderly and student personas.
 
 The cleaned routes carry `start` and `end` coordinates: 3514 endpoints, 3240 inside Trentino. Clustering them gives almost no reduction:
 

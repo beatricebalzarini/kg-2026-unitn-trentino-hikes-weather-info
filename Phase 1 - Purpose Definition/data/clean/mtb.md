@@ -35,7 +35,7 @@ Kept by rule 1 (`endpoint`): 130. Kept by rule 2 (`length_50`): 4.
 | `ascent_m`, `descent_m` | → integer (8 and 5 routes only) | CQ1 |
 | `roundtrip`, `roundtrip_source` | same rule as the trails: tag first, else geometry only if the ways merge into one line (50 m tolerance), else `null` | CQ15 |
 | `province_rule` | `endpoint` or `length_50` | provenance |
-| `start`, `end` | endpoints of the main line | CQ10, CQ12 |
+| `start`, `end` | endpoints of the main line | CQ10 |
 | `main_way_ids` | `"way/{id}"` of the ways with role `""`, `forward`, `backward` → join with `ways.json` | segments |
 | `guidepost_node_ids` | `"node/{id}"` of the `guidepost`/`board` node members (49) | join with `guideposts.json` |
 

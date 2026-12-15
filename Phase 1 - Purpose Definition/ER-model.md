@@ -1,6 +1,6 @@
 # ER model — Trentino hikes KG (Phase 1, Purpose Definition)
 
-First (graphical) version of the KG structure: entity types (ETypes), their attributes and the relationships between them, derived from the personas, scenarios and competency questions in the project report (final list of 19 CQs) and aligned with the data in `data/entities/` (2026-11-30).
+First (graphical) version of the KG structure: entity types (ETypes), their attributes and the relationships between them, derived from the personas, scenarios and competency questions in the project report (final list: 19 CQs, 18 after CQ12 was withdrawn in Phase 2, L4) and aligned with the data in `data/entities/` (2026-11-30).
 
 **Diagram:** [`ER-diagram.mmd`](ER-diagram.mmd) (Mermaid). It is the only copy of the diagram code.
 
@@ -11,6 +11,8 @@ First (graphical) version of the KG structure: entity types (ETypes), their attr
 | red | Contextual | Segment, Facility, Trailhead, WeatherPoint |
 
 The colours show the **focus** of an EType, as in the example of the course slides; the legend is drawn in the diagram. Keys, notes and provenance fields (`*_source`, `paved_tagged_pct`) are not written in the diagram, to keep it compact: all the attributes are listed below.
+
+**Field names.** This document uses the names of Phase 1 (snake_case). In Phase 2 the fields were renamed as the terms of the vocabulary (camelCase) and some were removed: see `../Phase 2 - Language Definition/field_mapping.csv`.
 
 Scope of this version:
 - **weather** is in as two entity types, `WeatherPoint` and `WeatherObservation` (Open-Meteo, one point per municipality; see `data/entities/weather.md`);
@@ -65,7 +67,7 @@ Identifying attributes (they uniquely identify an instance) are marked **(id)**.
 | ascent_m, descent_m | int (tag, else DEM) | #1 |
 | ele_max_m, ele_min_m, ele_from_m, ele_to_m | int | #8, alpinist persona |
 | roundtrip | boolean | #15, alpinist persona |
-| start, end | point (lat, lon) | #10, #12, elderly persona |
+| start, end | point (lat, lon) | #10, elderly persona |
 | max_incline_pct *(derived)* | float | #2, MTB persona |
 | paved_pct *(derived, D7)* | float | #6, couple persona |
 | paved_tagged_pct *(derived, D7)* | float: share of the length with a tagged surface | #6 |
@@ -147,12 +149,12 @@ Segments are the input of the derived Route attributes (`paved_pct`, `stroller_s
 |---|---|---|
 | **id (id)** | string (`trailhead/{lat}_{lon}`) | – |
 | name | string (from an OSM trailhead or the nearest named stop, hut or car park, else generated) | label |
-| route_ids | string list (→ Route) | #10, #12 |
+| route_ids | string list (→ Route) | #10 |
 | parking_ids, stop_ids, hut_ids | string lists (→ Facility, Transport, Hospitality; within 300 m) | #10, student and elderly personas |
 | near_municipality_centre | boolean (within 500 m) | – |
 | osm_trailhead_ids | string list (OSM `highway=trailhead` nodes merged) | – |
 | ele_m | int (DEM) | – |
-| location | point (lat, lon) | #12 |
+| location | point (lat, lon) | – |
 
 ### Municipality
 | Attribute | Type |
@@ -207,7 +209,7 @@ Rules and thresholds of the derived flags: `cleaning/weather_rules.py`, describe
 | passesBy | Route → Landmark | N : M | spatial join (to compute) | #8, #16, student persona (≥ 3 landmarks), couple persona |
 | passesBy | Route → Facility | N : M | spatial join (to compute) | water points / rest areas along the way |
 | nearTo | Route → Hospitality | N : M | spatial join (to compute) | #4, #5, alpinist persona (bivouacs) |
-| startsAt | Route → Trailhead | N : M (a route has 0, 1 or 2 trailheads) | in the data (`trailheads.route_ids`, D13) | #10, #12 |
+| startsAt | Route → Trailhead | N : M (a route has 0, 1 or 2 trailheads) | in the data (`trailheads.route_ids`, D13) | #10 |
 | near | Trailhead → Facility (car park), Transport (stop), Hospitality (hut) | N : M | in the data (`parking_ids`, `stop_ids`, `hut_ids`, within 300 m, D13) | #10, student and elderly personas |
 | locatedIn | Trailhead → Municipality | N : 1 | in the data (`municipality_istat`) | zone queries |
 | crosses | Route → Municipality | N : M (≥ 1) | in the data (`routes.municipalities_istat`, D11) | #17, #18, zone queries |
@@ -219,7 +221,7 @@ Rules and thresholds of the derived flags: `cleaning/weather_rules.py`, describe
 | hasWeather | Route → WeatherObservation | N : M | via the municipalities the route crosses and the date; to build (Phase 4) | #17, #18 |
 
 ## CQ coverage
-Numbering of the final list of 19 CQs (project report).
+Numbering of the CQs of the project report (CQ12 was withdrawn in Phase 2, L4: 18 CQs, ids unchanged).
 
 | # | CQ | Path in the model |
 |---|---|---|
@@ -234,7 +236,7 @@ Numbering of the final list of 19 CQs (project report).
 | 9 | by bike | Route.category ∈ {mtb, bicycle}; Segment.bicycle_allowed |
 | 10 | reachable by public transport | Route –startsAt→ Trailhead –near→ Transport (in the data; `startsNear` was removed, D14) |
 | 11 | wheelchair | Route.wheelchair_suitable *(derived, D9)* |
-| 12 | near me | Trailhead location, else Route.start / end (distance at query time) |
+| 12 | *(withdrawn in Phase 2, L4)* | no relation of the vocabulary supports it; the distance from the position of the user is computed at query time |
 | 13 | length X | Route.length_km (computed; the declared `distance_km` was removed in Phase 2, L3) |
 | 14 | equipped | Route.category = via_ferrata, or via_ferrata_scale set, or cai_scale = EEA |
 | 15 | loop | Route.roundtrip |

@@ -2,7 +2,7 @@
 
 Record of the decisions taken in Phase 1 (Purpose Definition, information gathering) on the data: the problems solved while gathering the data, which attributes the entity files keep (field review, D1-D6), how the derived attributes are computed (D7-D11) and the changes to the model (D12, D13). Each decision was taken by the team, with the options considered and the reason. Questions still open are in `OPEN_ISSUES.md`.
 
-The criterion is the list of the 19 competency questions of the project report and the ER model (`ER-model.md`). The field review (D1-D6, 2026-11-19) was made on an earlier draft of the questions; its CQ numbers were converted to the final numbering.
+The criterion is the list of the competency questions of the project report (18 after the withdrawal of CQ12 in Phase 2, L4) and the ER model (`ER-model.md`). The field review (D1-D6, 2026-11-19) was made on an earlier draft of the questions; its CQ numbers were converted to the final numbering.
 
 ## Data gathering issues (solved)
 Issue numbers as in the first version of `OPEN_ISSUES.md`.
@@ -246,7 +246,7 @@ The lines and the stations stay in `transport.json`. If the link is needed later
 ## D13. Trailheads and car parks (2026-11-30)
 User decision; it closes issues #6 and #8. It implements option B of the trailhead analysis (`data/clean/unused_sources.md`), chosen earlier instead of the first decision C (no trailhead entity).
 
-**Why.** Many routes start or end at a junction in the woods, not at a place one can reach. A trailhead tells where a route can actually be started, and what is there: a car park, a stop, a hut. It supports CQ10 (reachable by public transport) and CQ12 (routes starting near me), and the personas without a car (student, wheelchair user).
+**Why.** Many routes start or end at a junction in the woods, not at a place one can reach. A trailhead tells where a route can actually be started, and what is there: a car park, a stop, a hut. It supports CQ10 (reachable by public transport) and CQ12 (routes starting near me; CQ12 was withdrawn later, in Phase 2, decision L4), and the personas without a car (student, wheelchair user).
 
 **Rule** (`cleaning/build_trailheads.py`, distances in metres in UTM 32N):
 1. the `start` and `end` points of the routes inside the province (3240) are merged when linked by distances up to **100 m**; the trailhead is at the mean position;
@@ -271,7 +271,7 @@ User decision; it closes issues #6 and #8. It implements option B of the trailhe
 
 **Limits.**
 - The radii are project choices (arbitrary, not from a convention); 300 m is a short walk, not a measured access path (a stop across a river or a motorway still counts).
-- 624 routes have no trailhead: they start and end at junctions far from any service. They keep `start` and `end`, so CQ12 still works on them.
+- 624 routes have no trailhead: they start and end at junctions far from any service. They keep `start` and `end`, so CQ12 would still have worked on them (CQ12 withdrawn later, Phase 2, L4).
 - Car parks with `access` not stated are taken as public; seasonal or paid access is not checked (`fee` is not kept).
 - The centre of a municipality is the administrative centre: smaller villages are not considered.
 

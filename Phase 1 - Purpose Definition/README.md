@@ -4,7 +4,7 @@ Guide to this folder: from the raw exports to the entity files of the KG.
 
 This document explains, step by step, how the data of the Trentino hikes KG went from the raw OpenStreetMap (OSM) exports to the files we have now. It is meant for the project team: after reading it you should know what each file is, why it looks the way it does, which decisions were taken and where to find the details.
 
-Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the elevation model (section 6) and the weather data (Open-Meteo, section 7b). Personas, scenarios and the 19 competency questions (CQs) are in the project report.
+Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the elevation model (section 6) and the weather data (Open-Meteo, section 7b). Personas, scenarios and the competency questions (CQs; 19, 18 after CQ12 was withdrawn in Phase 2, L4) are in the project report.
 
 **Where things are** (all paths inside this folder):
 
@@ -23,7 +23,7 @@ Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the e
 
 ## 1. The goal and the starting point
 
-The purpose of the KG: help people choose a hike in Trentino (families with strollers, mountaineers, MTB riders, people in wheelchairs, ...). The project report lists 7 personas and 19 CQs, for example *which trails are stroller-friendly? have food points? are reachable by public transport? have a given height difference? pass by landmark X?*
+The purpose of the KG: help people choose a hike in Trentino (families with strollers, mountaineers, MTB riders, people in wheelchairs, ...). The project report lists 7 personas and 19 CQs (18 after CQ12 was withdrawn in Phase 2, L4), for example *which trails are stroller-friendly? have food points? are reachable by public transport? have a given height difference? pass by landmark X?*
 
 The data comes from OpenStreetMap, downloaded with **Overpass Turbo** queries, one query per theme. The result is a set of JSON files, all with the same envelope (`version`, `generator`, `osm3s`, `elements`), where `elements` is a list of OSM objects:
 
