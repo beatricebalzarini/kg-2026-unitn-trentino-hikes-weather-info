@@ -1,0 +1,196 @@
+file,old_name,new_name,action,note
+routes,id,id,keep,vocabulary term
+routes,name,name,keep,vocabulary term
+routes,name_source,name_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,name_osm,name_osm,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,category,category,keep,vocabulary term
+routes,ref,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,reg_ref,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,from,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,to,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,operator,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,cai_scale,caiScale,rename,vocabulary term
+routes,ferrata_grade,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,via_ferrata_scale,viaFerrataScale,rename,vocabulary term
+routes,via_ferrata_scale_source,via_ferrata_scale_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,mtb_scale,mtbScale,rename,vocabulary term
+routes,cai_scale_mtb,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,sac_scale_max,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,length_km,lengthKm,rename,vocabulary term
+routes,duration_forward_min,forwardDurationMin,rename,vocabulary term
+routes,duration_forward_source,duration_forward_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,duration_backward_min,backwardDurationMin,rename,vocabulary term
+routes,duration_backward_source,duration_backward_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,ascent_m,elevationGainM,rename,vocabulary term
+routes,descent_m,elevationLossM,rename,vocabulary term
+routes,ascent_source,ascent_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,descent_source,descent_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,ele_from_m,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,ele_to_m,,drop,not a term of the vocabulary (L6) / no relation (D5)
+routes,ele_max_m,maximumElevationM,rename,vocabulary term
+routes,ele_min_m,minimumElevationM,rename,vocabulary term
+routes,ele_source,ele_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,max_incline_pct,slope95thPercentilePercent,rename,vocabulary term
+routes,max_incline_source,max_incline_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,paved_pct,pavedSurfacePct,rename,vocabulary term
+routes,paved_tagged_pct,paved_tagged_pct,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,stroller_suitable,strollerSuitable,rename,vocabulary term
+routes,wheelchair_suitable,wheelchairSuitable,rename,vocabulary term
+routes,roundtrip,isLoop,rename,vocabulary term
+routes,roundtrip_source,roundtrip_source,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,start,startPoint,rename,vocabulary term
+routes,end,endPoint,rename,vocabulary term
+routes,segment_ids,segmentIds,rename,"reference field (relation in the graph, D5)"
+routes,province_rule,province_rule,pending-D4,"provenance field, name not final (D4 on hold)"
+routes,municipalities_istat,municipalitiesIstat,rename,"reference field (relation in the graph, D5)"
+routes,wikidata,wikidataId,rename,term added by L6
+routes,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+segments,id,id,keep,vocabulary term
+segments,highway,highwayType,rename,vocabulary term
+segments,length_m,lengthM,rename,vocabulary term
+segments,surface,surface,keep,vocabulary term
+segments,surface_class,surfaceClass,rename,vocabulary term
+segments,surface_source,surface_source,pending-D4,"provenance field, name not final (D4 on hold)"
+segments,smoothness,smoothness,keep,vocabulary term
+segments,width_m,widthM,rename,vocabulary term
+segments,sac_scale,sacScale,rename,vocabulary term
+segments,mtb_scale,mtbScale,rename,vocabulary term
+segments,bicycle_allowed,bicycleAllowed,rename,vocabulary term
+segments,wheelchair,wheelchairAccessStatus,rename,vocabulary term
+segments,via_ferrata_scale,viaFerrataScale,rename,vocabulary term
+segments,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+landmarks,id,id,keep,vocabulary term
+landmarks,name,name,keep,vocabulary term
+landmarks,name_source,name_source,pending-D4,"provenance field, name not final (D4 on hold)"
+landmarks,name_osm,name_osm,pending-D4,"provenance field, name not final (D4 on hold)"
+landmarks,category,category,keep,vocabulary term
+landmarks,landmark_type,landmarkType,rename,vocabulary term
+landmarks,mountain_pass,,drop,not a term of the vocabulary (L6) / no relation (D5)
+landmarks,area_km2,areaKm2,rename,vocabulary term
+landmarks,area_inside_pct,,drop,not a term of the vocabulary (L6) / no relation (D5)
+landmarks,ele_m,elevationM,rename,vocabulary term
+landmarks,ele_source,ele_source,pending-D4,"provenance field, name not final (D4 on hold)"
+landmarks,lat,latitude,rename,vocabulary term
+landmarks,lon,longitude,rename,vocabulary term
+landmarks,municipalities_istat,municipalitiesIstat,rename,"reference field (relation in the graph, D5)"
+landmarks,wikidata,wikidataId,rename,term added by L6
+landmarks,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+hospitality,id,id,keep,vocabulary term
+hospitality,name,name,keep,vocabulary term
+hospitality,name_source,name_source,pending-D4,"provenance field, name not final (D4 on hold)"
+hospitality,name_osm,name_osm,pending-D4,"provenance field, name not final (D4 on hold)"
+hospitality,category,category,keep,vocabulary term
+hospitality,overnight,offersOvernightStay,rename,vocabulary term
+hospitality,food_service,offersFoodService,rename,vocabulary term
+hospitality,food_service_source,food_service_source,pending-D4,"provenance field, name not final (D4 on hold)"
+hospitality,cuisine,cuisine,keep,term added by L6
+hospitality,phone,phone,keep,term added by L6
+hospitality,email,email,keep,term added by L6
+hospitality,website,website,keep,term added by L6
+hospitality,ele_m,elevationM,rename,vocabulary term
+hospitality,ele_source,ele_source,pending-D4,"provenance field, name not final (D4 on hold)"
+hospitality,lat,latitude,rename,vocabulary term
+hospitality,lon,longitude,rename,vocabulary term
+hospitality,municipality_istat,municipalityIstat,rename,"reference field (relation in the graph, D5)"
+hospitality,wikidata,wikidataId,rename,term added by L6
+hospitality,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+facilities,id,id,keep,vocabulary term
+facilities,name,name,keep,vocabulary term
+facilities,name_source,name_source,pending-D4,"provenance field, name not final (D4 on hold)"
+facilities,name_osm,name_osm,pending-D4,"provenance field, name not final (D4 on hold)"
+facilities,category,category,keep,vocabulary term
+facilities,subtype,,drop,not a term of the vocabulary (L6) / no relation (D5)
+facilities,drinking,providesDrinkingWater,rename,vocabulary term
+facilities,on_kept_route,,drop,not a term of the vocabulary (L6) / no relation (D5)
+facilities,ele_m,elevationM,rename,vocabulary term
+facilities,ele_source,ele_source,pending-D4,"provenance field, name not final (D4 on hold)"
+facilities,lat,latitude,rename,vocabulary term
+facilities,lon,longitude,rename,vocabulary term
+facilities,municipality_istat,municipalityIstat,rename,"reference field (relation in the graph, D5)"
+facilities,wikidata,wikidataId,rename,term added by L6
+facilities,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+transport,id,id,keep,vocabulary term
+transport,name,name,keep,vocabulary term
+transport,name_source,name_source,pending-D4,"provenance field, name not final (D4 on hold)"
+transport,name_osm,name_osm,pending-D4,"provenance field, name not final (D4 on hold)"
+transport,category,category,keep,vocabulary term
+transport,mode,transportMode,rename,vocabulary term
+transport,has_shelter,hasShelter,rename,vocabulary term
+transport,has_shelter_source,has_shelter_source,pending-D4,"provenance field, name not final (D4 on hold)"
+transport,wheelchair,wheelchairAccessStatus,rename,vocabulary term
+transport,duration_min,,drop,not a term of the vocabulary (L6) / no relation (D5)
+transport,ele_m,elevationM,rename,vocabulary term
+transport,ele_source,ele_source,pending-D4,"provenance field, name not final (D4 on hold)"
+transport,lat,latitude,rename,vocabulary term
+transport,lon,longitude,rename,vocabulary term
+transport,municipality_istat,municipalityIstat,rename,"reference field (relation in the graph, D5)"
+transport,wikidata,wikidataId,rename,term added by L6
+transport,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+trailheads,id,id,keep,vocabulary term
+trailheads,name,name,keep,vocabulary term
+trailheads,name_source,name_source,pending-D4,"provenance field, name not final (D4 on hold)"
+trailheads,category,category,keep,vocabulary term
+trailheads,route_ids,routeIds,rename,"reference field (relation in the graph, D5)"
+trailheads,parking_ids,parkingIds,rename,"reference field (relation in the graph, D5)"
+trailheads,stop_ids,stopIds,rename,"reference field (relation in the graph, D5)"
+trailheads,hut_ids,hutIds,rename,"reference field (relation in the graph, D5)"
+trailheads,near_municipality_centre,nearMunicipalityCentre,rename,vocabulary term
+trailheads,osm_trailhead_ids,,drop,not a term of the vocabulary (L6) / no relation (D5)
+trailheads,ele_m,elevationM,rename,vocabulary term
+trailheads,ele_source,ele_source,pending-D4,"provenance field, name not final (D4 on hold)"
+trailheads,lat,latitude,rename,vocabulary term
+trailheads,lon,longitude,rename,vocabulary term
+trailheads,municipality_istat,municipalityIstat,rename,"reference field (relation in the graph, D5)"
+trailheads,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+municipalities,id,id,keep,vocabulary term
+municipalities,name,name,keep,vocabulary term
+municipalities,name_source,name_source,pending-D4,"provenance field, name not final (D4 on hold)"
+municipalities,name_osm,name_osm,pending-D4,"provenance field, name not final (D4 on hold)"
+municipalities,osm_id,osmId,rename,term added by L6
+municipalities,province_id,provinceId,rename,"reference field (relation in the graph, D5)"
+municipalities,postal_code,postalCode,rename,vocabulary term
+municipalities,lat,latitude,rename,vocabulary term
+municipalities,lon,longitude,rename,vocabulary term
+municipalities,centre_source,centre_source,pending-D4,"provenance field, name not final (D4 on hold)"
+municipalities,bounds,,drop,not a term of the vocabulary (L6) / no relation (D5)
+municipalities,wikidata,wikidataId,rename,term added by L6
+municipalities,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+province,id,id,keep,vocabulary term
+province,name,name,keep,vocabulary term
+province,name_source,name_source,pending-D4,"provenance field, name not final (D4 on hold)"
+province,name_osm,name_osm,pending-D4,"provenance field, name not final (D4 on hold)"
+province,osm_id,osmId,rename,term added by L6
+province,iso3166_2,iso3166SubdivisionCode,rename,vocabulary term
+province,lat,latitude,rename,vocabulary term
+province,lon,longitude,rename,vocabulary term
+province,admin_centre_osm_id,,drop,not a term of the vocabulary (L6) / no relation (D5)
+province,municipality_ids,,drop,not a term of the vocabulary (L6) / no relation (D5)
+province,bounds,,drop,not a term of the vocabulary (L6) / no relation (D5)
+province,wikidata,wikidataId,rename,term added by L6
+province,source_dataset,source_dataset,pending-D4,"provenance field, name not final (D4 on hold)"
+weather_points,id,id,keep,vocabulary term
+weather_points,name,name,keep,vocabulary term
+weather_points,category,category,keep,vocabulary term
+weather_points,municipality_istat,municipalityIstat,rename,"reference field (relation in the graph, D5)"
+weather_points,lat,latitude,rename,vocabulary term
+weather_points,lon,longitude,rename,vocabulary term
+weather_points,ele_m,elevationM,rename,vocabulary term
+weather_observations,id,id,keep,vocabulary term
+weather_observations,name,name,keep,vocabulary term
+weather_observations,category,category,keep,vocabulary term
+weather_observations,weather_point_id,weatherPointId,rename,"reference field (relation in the graph, D5)"
+weather_observations,municipality_istat,municipalityIstat,rename,"reference field (relation in the graph, D5)"
+weather_observations,date,observationDate,rename,vocabulary term
+weather_observations,weather_code,,drop,not a term of the vocabulary (L6) / no relation (D5)
+weather_observations,temp_max_c,maxTemperatureC,rename,vocabulary term
+weather_observations,temp_min_c,minTemperatureC,rename,vocabulary term
+weather_observations,precipitation_mm,dailyPrecipitationMm,rename,vocabulary term
+weather_observations,snowfall_cm,snowfallCm,rename,vocabulary term
+weather_observations,sunshine_h,,drop,not a term of the vocabulary (L6) / no relation (D5)
+weather_observations,sunshine_ratio,,drop,not a term of the vocabulary (L6) / no relation (D5)
+weather_observations,snow_depth_max_m,maxSnowDepthM,rename,vocabulary term
+weather_observations,precip_prev3_mm,previousThreeDaysPrecipitationMm,rename,vocabulary term
+weather_observations,dry,isDryDay,rename,vocabulary term
+weather_observations,good_weather,,drop,not a term of the vocabulary (L6) / no relation (D5)
+weather_observations,snow,hasSnow,rename,vocabulary term
+weather_observations,frost,,drop,not a term of the vocabulary (L6) / no relation (D5)

@@ -43,6 +43,7 @@ STEPS = [  # (script, what it needs)
     ("build_trailheads.py", "routes, facilities (parking), transport, hospitality (trailheads, decisions.md D13)"),
     ("fetch_weather.py", "municipalities + DEM; Open-Meteo daily weather 2024-11-01 -> today (cached in data/weather, incremental)"),
     ("build_weather.py", "data/weather cache -> data/entities/weather_points, weather_observations, weather_manifest"),
+    ("rename_fields.py", "data/entities + Phase 2 field_mapping.csv (drops and renames the fields: vocabulary of Language Definition, must be the last step that changes data/entities)"),
     ("schema_report.py", "data/entities -> data/entities/SCHEMA.md"),
 ]
 

@@ -3,1494 +3,1494 @@
   "id": "weather_point/022001",
   "name": "Weather point – Ala",
   "category": "municipality_point",
-  "municipality_istat": "022001",
-  "lat": 45.7579008,
-  "lon": 11.0018179,
-  "ele_m": 955
+  "municipalityIstat": "022001",
+  "latitude": 45.7579008,
+  "longitude": 11.0018179,
+  "elevationM": 955
  },
  {
   "id": "weather_point/022002",
   "name": "Weather point – Albiano",
   "category": "municipality_point",
-  "municipality_istat": "022002",
-  "lat": 46.144906,
-  "lon": 11.193479,
-  "ele_m": 726
+  "municipalityIstat": "022002",
+  "latitude": 46.144906,
+  "longitude": 11.193479,
+  "elevationM": 726
  },
  {
   "id": "weather_point/022003",
   "name": "Weather point – Aldeno",
   "category": "municipality_point",
-  "municipality_istat": "022003",
-  "lat": 45.9767795,
-  "lon": 11.0908573,
-  "ele_m": 188
+  "municipalityIstat": "022003",
+  "latitude": 45.9767795,
+  "longitude": 11.0908573,
+  "elevationM": 188
  },
  {
   "id": "weather_point/022005",
   "name": "Weather point – Andalo",
   "category": "municipality_point",
-  "municipality_istat": "022005",
-  "lat": 46.1661363,
-  "lon": 11.003402,
-  "ele_m": 1174
+  "municipalityIstat": "022005",
+  "latitude": 46.1661363,
+  "longitude": 11.003402,
+  "elevationM": 1174
  },
  {
   "id": "weather_point/022006",
   "name": "Weather point – Arco",
   "category": "municipality_point",
-  "municipality_istat": "022006",
-  "lat": 45.9181327,
-  "lon": 10.8860953,
-  "ele_m": 622
+  "municipalityIstat": "022006",
+  "latitude": 45.9181327,
+  "longitude": 10.8860953,
+  "elevationM": 622
  },
  {
   "id": "weather_point/022007",
   "name": "Weather point – Avio",
   "category": "municipality_point",
-  "municipality_istat": "022007",
-  "lat": 45.733793,
-  "lon": 10.937181,
-  "ele_m": 919
+  "municipalityIstat": "022007",
+  "latitude": 45.733793,
+  "longitude": 10.937181,
+  "elevationM": 919
  },
  {
   "id": "weather_point/022009",
   "name": "Weather point – Baselga di Piné",
   "category": "municipality_point",
-  "municipality_istat": "022009",
-  "lat": 46.133108,
-  "lon": 11.2460028,
-  "ele_m": 1158
+  "municipalityIstat": "022009",
+  "latitude": 46.133108,
+  "longitude": 11.2460028,
+  "elevationM": 1158
  },
  {
   "id": "weather_point/022011",
   "name": "Weather point – Bedollo",
   "category": "municipality_point",
-  "municipality_istat": "022011",
-  "lat": 46.1676984,
-  "lon": 11.3015887,
-  "ele_m": 1398
+  "municipalityIstat": "022011",
+  "latitude": 46.1676984,
+  "longitude": 11.3015887,
+  "elevationM": 1398
  },
  {
   "id": "weather_point/022013",
   "name": "Weather point – Besenello",
   "category": "municipality_point",
-  "municipality_istat": "022013",
-  "lat": 45.9419216,
-  "lon": 11.1095435,
-  "ele_m": 1118
+  "municipalityIstat": "022013",
+  "latitude": 45.9419216,
+  "longitude": 11.1095435,
+  "elevationM": 1118
  },
  {
   "id": "weather_point/022015",
   "name": "Weather point – Bieno",
   "category": "municipality_point",
-  "municipality_istat": "022015",
-  "lat": 46.0806791,
-  "lon": 11.5540415,
-  "ele_m": 1599
+  "municipalityIstat": "022015",
+  "latitude": 46.0806791,
+  "longitude": 11.5540415,
+  "elevationM": 1599
  },
  {
   "id": "weather_point/022017",
   "name": "Weather point – Bleggio Superiore",
   "category": "municipality_point",
-  "municipality_istat": "022017",
-  "lat": 46.0252962,
-  "lon": 10.8388732,
-  "ele_m": 1183
+  "municipalityIstat": "022017",
+  "latitude": 46.0252962,
+  "longitude": 10.8388732,
+  "elevationM": 1183
  },
  {
   "id": "weather_point/022018",
   "name": "Weather point – Bocenago",
   "category": "municipality_point",
-  "municipality_istat": "022018",
-  "lat": 46.1191034,
-  "lon": 10.7588619,
-  "ele_m": 1242
+  "municipalityIstat": "022018",
+  "latitude": 46.1191034,
+  "longitude": 10.7588619,
+  "elevationM": 1242
  },
  {
   "id": "weather_point/022021",
   "name": "Weather point – Bondone",
   "category": "municipality_point",
-  "municipality_istat": "022021",
-  "lat": 45.8062305,
-  "lon": 10.5515367,
-  "ele_m": 1165
+  "municipalityIstat": "022021",
+  "latitude": 45.8062305,
+  "longitude": 10.5515367,
+  "elevationM": 1165
  },
  {
   "id": "weather_point/022022",
   "name": "Weather point – Borgo Valsugana",
   "category": "municipality_point",
-  "municipality_istat": "022022",
-  "lat": 46.0533463,
-  "lon": 11.4566004,
-  "ele_m": 1021
+  "municipalityIstat": "022022",
+  "latitude": 46.0533463,
+  "longitude": 11.4566004,
+  "elevationM": 1021
  },
  {
   "id": "weather_point/022025",
   "name": "Weather point – Brentonico",
   "category": "municipality_point",
-  "municipality_istat": "022025",
-  "lat": 45.8187739,
-  "lon": 10.9560131,
-  "ele_m": 1081
+  "municipalityIstat": "022025",
+  "latitude": 45.8187739,
+  "longitude": 10.9560131,
+  "elevationM": 1081
  },
  {
   "id": "weather_point/022026",
   "name": "Weather point – Bresimo",
   "category": "municipality_point",
-  "municipality_istat": "022026",
-  "lat": 46.4118147,
-  "lon": 10.9708987,
-  "ele_m": 1925
+  "municipalityIstat": "022026",
+  "latitude": 46.4118147,
+  "longitude": 10.9708987,
+  "elevationM": 1925
  },
  {
   "id": "weather_point/022029",
   "name": "Weather point – Caderzone Terme",
   "category": "municipality_point",
-  "municipality_istat": "022029",
-  "lat": 46.130202,
-  "lon": 10.75747,
-  "ele_m": 1585
+  "municipalityIstat": "022029",
+  "latitude": 46.130202,
+  "longitude": 10.75747,
+  "elevationM": 1585
  },
  {
   "id": "weather_point/022032",
   "name": "Weather point – Calceranica al Lago",
   "category": "municipality_point",
-  "municipality_istat": "022032",
-  "lat": 46.004241,
-  "lon": 11.242883,
-  "ele_m": 544
+  "municipalityIstat": "022032",
+  "latitude": 46.004241,
+  "longitude": 11.242883,
+  "elevationM": 544
  },
  {
   "id": "weather_point/022033",
   "name": "Weather point – Caldes",
   "category": "municipality_point",
-  "municipality_istat": "022033",
-  "lat": 46.365389,
-  "lon": 10.9425799,
-  "ele_m": 1132
+  "municipalityIstat": "022033",
+  "latitude": 46.365389,
+  "longitude": 10.9425799,
+  "elevationM": 1132
  },
  {
   "id": "weather_point/022034",
   "name": "Weather point – Caldonazzo",
   "category": "municipality_point",
-  "municipality_istat": "022034",
-  "lat": 45.9915227,
-  "lon": 11.2621326,
-  "ele_m": 597
+  "municipalityIstat": "022034",
+  "latitude": 45.9915227,
+  "longitude": 11.2621326,
+  "elevationM": 597
  },
  {
   "id": "weather_point/022035",
   "name": "Weather point – Calliano",
   "category": "municipality_point",
-  "municipality_istat": "022035",
-  "lat": 45.9342109,
-  "lon": 11.0943149,
-  "ele_m": 636
+  "municipalityIstat": "022035",
+  "latitude": 45.9342109,
+  "longitude": 11.0943149,
+  "elevationM": 636
  },
  {
   "id": "weather_point/022036",
   "name": "Weather point – Campitello di Fassa",
   "category": "municipality_point",
-  "municipality_istat": "022036",
-  "lat": 46.4761678,
-  "lon": 11.7415253,
-  "ele_m": 2057
+  "municipalityIstat": "022036",
+  "latitude": 46.4761678,
+  "longitude": 11.7415253,
+  "elevationM": 2057
  },
  {
   "id": "weather_point/022037",
   "name": "Weather point – Campodenno",
   "category": "municipality_point",
-  "municipality_istat": "022037",
-  "lat": 46.2578266,
-  "lon": 11.0331998,
-  "ele_m": 1108
+  "municipalityIstat": "022037",
+  "latitude": 46.2578266,
+  "longitude": 11.0331998,
+  "elevationM": 1108
  },
  {
   "id": "weather_point/022038",
   "name": "Weather point – Canal San Bovo",
   "category": "municipality_point",
-  "municipality_istat": "022038",
-  "lat": 46.154846,
-  "lon": 11.7329554,
-  "ele_m": 1581
+  "municipalityIstat": "022038",
+  "latitude": 46.154846,
+  "longitude": 11.7329554,
+  "elevationM": 1581
  },
  {
   "id": "weather_point/022039",
   "name": "Weather point – Canazei",
   "category": "municipality_point",
-  "municipality_istat": "022039",
-  "lat": 46.4768809,
-  "lon": 11.7710748,
-  "ele_m": 2147
+  "municipalityIstat": "022039",
+  "latitude": 46.4768809,
+  "longitude": 11.7710748,
+  "elevationM": 2147
  },
  {
   "id": "weather_point/022040",
   "name": "Weather point – Capriana",
   "category": "municipality_point",
-  "municipality_istat": "022040",
-  "lat": 46.2624689,
-  "lon": 11.3379292,
-  "ele_m": 1285
+  "municipalityIstat": "022040",
+  "latitude": 46.2624689,
+  "longitude": 11.3379292,
+  "elevationM": 1285
  },
  {
   "id": "weather_point/022042",
   "name": "Weather point – Carisolo",
   "category": "municipality_point",
-  "municipality_istat": "022042",
-  "lat": 46.1687756,
-  "lon": 10.7591591,
-  "ele_m": 2075
+  "municipalityIstat": "022042",
+  "latitude": 46.1687756,
+  "longitude": 10.7591591,
+  "elevationM": 2075
  },
  {
   "id": "weather_point/022043",
   "name": "Weather point – Carzano",
   "category": "municipality_point",
-  "municipality_istat": "022043",
-  "lat": 46.0703249,
-  "lon": 11.4933434,
-  "ele_m": 451
+  "municipalityIstat": "022043",
+  "latitude": 46.0703249,
+  "longitude": 11.4933434,
+  "elevationM": 451
  },
  {
   "id": "weather_point/022045",
   "name": "Weather point – Castel Condino",
   "category": "municipality_point",
-  "municipality_istat": "022045",
-  "lat": 45.914395,
-  "lon": 10.60277,
-  "ele_m": 1291
+  "municipalityIstat": "022045",
+  "latitude": 45.914395,
+  "longitude": 10.60277,
+  "elevationM": 1291
  },
  {
   "id": "weather_point/022047",
   "name": "Weather point – Castello-Molina di Fiemme",
   "category": "municipality_point",
-  "municipality_istat": "022047",
-  "lat": 46.2811245,
-  "lon": 11.4351252,
-  "ele_m": 1531
+  "municipalityIstat": "022047",
+  "latitude": 46.2811245,
+  "longitude": 11.4351252,
+  "elevationM": 1531
  },
  {
   "id": "weather_point/022048",
   "name": "Weather point – Castello Tesino",
   "category": "municipality_point",
-  "municipality_istat": "022048",
-  "lat": 46.0641754,
-  "lon": 11.6321708,
-  "ele_m": 1577
+  "municipalityIstat": "022048",
+  "latitude": 46.0641754,
+  "longitude": 11.6321708,
+  "elevationM": 1577
  },
  {
   "id": "weather_point/022049",
   "name": "Weather point – Castelnuovo",
   "category": "municipality_point",
-  "municipality_istat": "022049",
-  "lat": 46.0528587,
-  "lon": 11.4932817,
-  "ele_m": 690
+  "municipalityIstat": "022049",
+  "latitude": 46.0528587,
+  "longitude": 11.4932817,
+  "elevationM": 690
  },
  {
   "id": "weather_point/022050",
   "name": "Weather point – Cavalese",
   "category": "municipality_point",
-  "municipality_istat": "022050",
-  "lat": 46.291187,
-  "lon": 11.4604681,
-  "ele_m": 1707
+  "municipalityIstat": "022050",
+  "latitude": 46.291187,
+  "longitude": 11.4604681,
+  "elevationM": 1707
  },
  {
   "id": "weather_point/022051",
   "name": "Weather point – Cavareno",
   "category": "municipality_point",
-  "municipality_istat": "022051",
-  "lat": 46.408412,
-  "lon": 11.138073,
-  "ele_m": 1228
+  "municipalityIstat": "022051",
+  "latitude": 46.408412,
+  "longitude": 11.138073,
+  "elevationM": 1228
  },
  {
   "id": "weather_point/022052",
   "name": "Weather point – Cavedago",
   "category": "municipality_point",
-  "municipality_istat": "022052",
-  "lat": 46.1846982,
-  "lon": 11.0314163,
-  "ele_m": 1037
+  "municipalityIstat": "022052",
+  "latitude": 46.1846982,
+  "longitude": 11.0314163,
+  "elevationM": 1037
  },
  {
   "id": "weather_point/022053",
   "name": "Weather point – Cavedine",
   "category": "municipality_point",
-  "municipality_istat": "022053",
-  "lat": 45.9952,
-  "lon": 10.973577,
-  "ele_m": 811
+  "municipalityIstat": "022053",
+  "latitude": 45.9952,
+  "longitude": 10.973577,
+  "elevationM": 811
  },
  {
   "id": "weather_point/022054",
   "name": "Weather point – Cavizzana",
   "category": "municipality_point",
-  "municipality_istat": "022054",
-  "lat": 46.3675013,
-  "lon": 10.957923,
-  "ele_m": 1006
+  "municipalityIstat": "022054",
+  "latitude": 46.3675013,
+  "longitude": 10.957923,
+  "elevationM": 1006
  },
  {
   "id": "weather_point/022058",
   "name": "Weather point – Cimone",
   "category": "municipality_point",
-  "municipality_istat": "022058",
-  "lat": 45.9785328,
-  "lon": 11.0698033,
-  "ele_m": 933
+  "municipalityIstat": "022058",
+  "latitude": 45.9785328,
+  "longitude": 11.0698033,
+  "elevationM": 933
  },
  {
   "id": "weather_point/022059",
   "name": "Weather point – Cinte Tesino",
   "category": "municipality_point",
-  "municipality_istat": "022059",
-  "lat": 46.056768,
-  "lon": 11.6148685,
-  "ele_m": 1299
+  "municipalityIstat": "022059",
+  "latitude": 46.056768,
+  "longitude": 11.6148685,
+  "elevationM": 1299
  },
  {
   "id": "weather_point/022060",
   "name": "Weather point – Cis",
   "category": "municipality_point",
-  "municipality_istat": "022060",
-  "lat": 46.399187,
-  "lon": 11.0029605,
-  "ele_m": 891
+  "municipalityIstat": "022060",
+  "latitude": 46.399187,
+  "longitude": 11.0029605,
+  "elevationM": 891
  },
  {
   "id": "weather_point/022061",
   "name": "Weather point – Civezzano",
   "category": "municipality_point",
-  "municipality_istat": "022061",
-  "lat": 46.089367,
-  "lon": 11.180026,
-  "ele_m": 692
+  "municipalityIstat": "022061",
+  "latitude": 46.089367,
+  "longitude": 11.180026,
+  "elevationM": 692
  },
  {
   "id": "weather_point/022062",
   "name": "Weather point – Cles",
   "category": "municipality_point",
-  "municipality_istat": "022062",
-  "lat": 46.3652616,
-  "lon": 11.0332447,
-  "ele_m": 1213
+  "municipalityIstat": "022062",
+  "latitude": 46.3652616,
+  "longitude": 11.0332447,
+  "elevationM": 1213
  },
  {
   "id": "weather_point/022064",
   "name": "Weather point – Commezzadura",
   "category": "municipality_point",
-  "municipality_istat": "022064",
-  "lat": 46.3220056,
-  "lon": 10.8395473,
-  "ele_m": 1371
+  "municipalityIstat": "022064",
+  "latitude": 46.3220056,
+  "longitude": 10.8395473,
+  "elevationM": 1371
  },
  {
   "id": "weather_point/022068",
   "name": "Weather point – Croviana",
   "category": "municipality_point",
-  "municipality_istat": "022068",
-  "lat": 46.3447786,
-  "lon": 10.9034227,
-  "ele_m": 1241
+  "municipalityIstat": "022068",
+  "latitude": 46.3447786,
+  "longitude": 10.9034227,
+  "elevationM": 1241
  },
  {
   "id": "weather_point/022071",
   "name": "Weather point – Dambel",
   "category": "municipality_point",
-  "municipality_istat": "022071",
-  "lat": 46.404712,
-  "lon": 11.093072,
-  "ele_m": 767
+  "municipalityIstat": "022071",
+  "latitude": 46.404712,
+  "longitude": 11.093072,
+  "elevationM": 767
  },
  {
   "id": "weather_point/022074",
   "name": "Weather point – Denno",
   "category": "municipality_point",
-  "municipality_istat": "022074",
-  "lat": 46.275008,
-  "lon": 11.049074,
-  "ele_m": 976
+  "municipalityIstat": "022074",
+  "latitude": 46.275008,
+  "longitude": 11.049074,
+  "elevationM": 976
  },
  {
   "id": "weather_point/022078",
   "name": "Weather point – Drena",
   "category": "municipality_point",
-  "municipality_istat": "022078",
-  "lat": 45.969299,
-  "lon": 10.944477,
-  "ele_m": 756
+  "municipalityIstat": "022078",
+  "latitude": 45.969299,
+  "longitude": 10.944477,
+  "elevationM": 756
  },
  {
   "id": "weather_point/022079",
   "name": "Weather point – Dro",
   "category": "municipality_point",
-  "municipality_istat": "022079",
-  "lat": 45.961471,
-  "lon": 10.9111105,
-  "ele_m": 283
+  "municipalityIstat": "022079",
+  "latitude": 45.961471,
+  "longitude": 10.9111105,
+  "elevationM": 283
  },
  {
   "id": "weather_point/022081",
   "name": "Weather point – Fai della Paganella",
   "category": "municipality_point",
-  "municipality_istat": "022081",
-  "lat": 46.1793313,
-  "lon": 11.0689304,
-  "ele_m": 1173
+  "municipalityIstat": "022081",
+  "latitude": 46.1793313,
+  "longitude": 11.0689304,
+  "elevationM": 1173
  },
  {
   "id": "weather_point/022083",
   "name": "Weather point – Fiavé",
   "category": "municipality_point",
-  "municipality_istat": "022083",
-  "lat": 46.0045798,
-  "lon": 10.8420518,
-  "ele_m": 899
+  "municipalityIstat": "022083",
+  "latitude": 46.0045798,
+  "longitude": 10.8420518,
+  "elevationM": 899
  },
  {
   "id": "weather_point/022085",
   "name": "Weather point – Fierozzo - Vlarotz",
   "category": "municipality_point",
-  "municipality_istat": "022085",
-  "lat": 46.1122415,
-  "lon": 11.3189022,
-  "ele_m": 1635
+  "municipalityIstat": "022085",
+  "latitude": 46.1122415,
+  "longitude": 11.3189022,
+  "elevationM": 1635
  },
  {
   "id": "weather_point/022087",
   "name": "Weather point – Folgaria",
   "category": "municipality_point",
-  "municipality_istat": "022087",
-  "lat": 45.9149727,
-  "lon": 11.173015,
-  "ele_m": 1344
+  "municipalityIstat": "022087",
+  "latitude": 45.9149727,
+  "longitude": 11.173015,
+  "elevationM": 1344
  },
  {
   "id": "weather_point/022089",
   "name": "Weather point – Fornace",
   "category": "municipality_point",
-  "municipality_istat": "022089",
-  "lat": 46.1181956,
-  "lon": 11.2065014,
-  "ele_m": 820
+  "municipalityIstat": "022089",
+  "latitude": 46.1181956,
+  "longitude": 11.2065014,
+  "elevationM": 820
  },
  {
   "id": "weather_point/022090",
   "name": "Weather point – Frassilongo - Garait",
   "category": "municipality_point",
-  "municipality_istat": "022090",
-  "lat": 46.0840576,
-  "lon": 11.291395,
-  "ele_m": 1422
+  "municipalityIstat": "022090",
+  "latitude": 46.0840576,
+  "longitude": 11.291395,
+  "elevationM": 1422
  },
  {
   "id": "weather_point/022091",
   "name": "Weather point – Garniga Terme",
   "category": "municipality_point",
-  "municipality_istat": "022091",
-  "lat": 46.0026491,
-  "lon": 11.0870545,
-  "ele_m": 1106
+  "municipalityIstat": "022091",
+  "latitude": 46.0026491,
+  "longitude": 11.0870545,
+  "elevationM": 1106
  },
  {
   "id": "weather_point/022092",
   "name": "Weather point – Giovo",
   "category": "municipality_point",
-  "municipality_istat": "022092",
-  "lat": 46.1563433,
-  "lon": 11.1525627,
-  "ele_m": 742
+  "municipalityIstat": "022092",
+  "latitude": 46.1563433,
+  "longitude": 11.1525627,
+  "elevationM": 742
  },
  {
   "id": "weather_point/022093",
   "name": "Weather point – Giustino",
   "category": "municipality_point",
-  "municipality_istat": "022093",
-  "lat": 46.1484401,
-  "lon": 10.7694794,
-  "ele_m": 2195
+  "municipalityIstat": "022093",
+  "latitude": 46.1484401,
+  "longitude": 10.7694794,
+  "elevationM": 2195
  },
  {
   "id": "weather_point/022095",
   "name": "Weather point – Grigno",
   "category": "municipality_point",
-  "municipality_istat": "022095",
-  "lat": 46.0170354,
-  "lon": 11.6359415,
-  "ele_m": 1001
+  "municipalityIstat": "022095",
+  "latitude": 46.0170354,
+  "longitude": 11.6359415,
+  "elevationM": 1001
  },
  {
   "id": "weather_point/022097",
   "name": "Weather point – Imer",
   "category": "municipality_point",
-  "municipality_istat": "022097",
-  "lat": 46.1510601,
-  "lon": 11.7963031,
-  "ele_m": 1324
+  "municipalityIstat": "022097",
+  "latitude": 46.1510601,
+  "longitude": 11.7963031,
+  "elevationM": 1324
  },
  {
   "id": "weather_point/022098",
   "name": "Weather point – Isera",
   "category": "municipality_point",
-  "municipality_istat": "022098",
-  "lat": 45.8852695,
-  "lon": 11.0093106,
-  "ele_m": 652
+  "municipalityIstat": "022098",
+  "latitude": 45.8852695,
+  "longitude": 11.0093106,
+  "elevationM": 652
  },
  {
   "id": "weather_point/022102",
   "name": "Weather point – Lavarone",
   "category": "municipality_point",
-  "municipality_istat": "022102",
-  "lat": 45.9397228,
-  "lon": 11.2691526,
-  "ele_m": 1248
+  "municipalityIstat": "022102",
+  "latitude": 45.9397228,
+  "longitude": 11.2691526,
+  "elevationM": 1248
  },
  {
   "id": "weather_point/022103",
   "name": "Weather point – Lavis",
   "category": "municipality_point",
-  "municipality_istat": "022103",
-  "lat": 46.1397416,
-  "lon": 11.1102267,
-  "ele_m": 218
+  "municipalityIstat": "022103",
+  "latitude": 46.1397416,
+  "longitude": 11.1102267,
+  "elevationM": 218
  },
  {
   "id": "weather_point/022104",
   "name": "Weather point – Levico Terme",
   "category": "municipality_point",
-  "municipality_istat": "022104",
-  "lat": 46.0091259,
-  "lon": 11.3017774,
-  "ele_m": 1104
+  "municipalityIstat": "022104",
+  "latitude": 46.0091259,
+  "longitude": 11.3017774,
+  "elevationM": 1104
  },
  {
   "id": "weather_point/022106",
   "name": "Weather point – Livo",
   "category": "municipality_point",
-  "municipality_istat": "022106",
-  "lat": 46.404711,
-  "lon": 11.019271,
-  "ele_m": 1043
+  "municipalityIstat": "022106",
+  "latitude": 46.404711,
+  "longitude": 11.019271,
+  "elevationM": 1043
  },
  {
   "id": "weather_point/022108",
   "name": "Weather point – Lona-Lases",
   "category": "municipality_point",
-  "municipality_istat": "022108",
-  "lat": 46.144206,
-  "lon": 11.21958,
-  "ele_m": 904
+  "municipalityIstat": "022108",
+  "latitude": 46.144206,
+  "longitude": 11.21958,
+  "elevationM": 904
  },
  {
   "id": "weather_point/022109",
   "name": "Weather point – Lusérn - Luserna",
   "category": "municipality_point",
-  "municipality_istat": "022109",
-  "lat": 45.921417,
-  "lon": 11.3245207,
-  "ele_m": 1449
+  "municipalityIstat": "022109",
+  "latitude": 45.921417,
+  "longitude": 11.3245207,
+  "elevationM": 1449
  },
  {
   "id": "weather_point/022110",
   "name": "Weather point – Malé",
   "category": "municipality_point",
-  "municipality_istat": "022110",
-  "lat": 46.3516068,
-  "lon": 10.9128757,
-  "ele_m": 1473
+  "municipalityIstat": "022110",
+  "latitude": 46.3516068,
+  "longitude": 10.9128757,
+  "elevationM": 1473
  },
  {
   "id": "weather_point/022112",
   "name": "Weather point – Massimeno",
   "category": "municipality_point",
-  "municipality_istat": "022112",
-  "lat": 46.1417556,
-  "lon": 10.773134,
-  "ele_m": 2303
+  "municipalityIstat": "022112",
+  "latitude": 46.1417556,
+  "longitude": 10.773134,
+  "elevationM": 2303
  },
  {
   "id": "weather_point/022113",
   "name": "Weather point – Mazzin",
   "category": "municipality_point",
-  "municipality_istat": "022113",
-  "lat": 46.4698782,
-  "lon": 11.7273247,
-  "ele_m": 2059
+  "municipalityIstat": "022113",
+  "latitude": 46.4698782,
+  "longitude": 11.7273247,
+  "elevationM": 2059
  },
  {
   "id": "weather_point/022114",
   "name": "Weather point – Mezzana",
   "category": "municipality_point",
-  "municipality_istat": "022114",
-  "lat": 46.3173162,
-  "lon": 10.8010074,
-  "ele_m": 1813
+  "municipalityIstat": "022114",
+  "latitude": 46.3173162,
+  "longitude": 10.8010074,
+  "elevationM": 1813
  },
  {
   "id": "weather_point/022115",
   "name": "Weather point – Mezzano",
   "category": "municipality_point",
-  "municipality_istat": "022115",
-  "lat": 46.154712,
-  "lon": 11.807993,
-  "ele_m": 1389
+  "municipalityIstat": "022115",
+  "latitude": 46.154712,
+  "longitude": 11.807993,
+  "elevationM": 1389
  },
  {
   "id": "weather_point/022116",
   "name": "Weather point – Mezzocorona",
   "category": "municipality_point",
-  "municipality_istat": "022116",
-  "lat": 46.2154357,
-  "lon": 11.1207858,
-  "ele_m": 543
+  "municipalityIstat": "022116",
+  "latitude": 46.2154357,
+  "longitude": 11.1207858,
+  "elevationM": 543
  },
  {
   "id": "weather_point/022117",
   "name": "Weather point – Mezzolombardo",
   "category": "municipality_point",
-  "municipality_istat": "022117",
-  "lat": 46.2120936,
-  "lon": 11.0935086,
-  "ele_m": 233
+  "municipalityIstat": "022117",
+  "latitude": 46.2120936,
+  "longitude": 11.0935086,
+  "elevationM": 233
  },
  {
   "id": "weather_point/022118",
   "name": "Weather point – Moena",
   "category": "municipality_point",
-  "municipality_istat": "022118",
-  "lat": 46.3769434,
-  "lon": 11.6592663,
-  "ele_m": 1965
+  "municipalityIstat": "022118",
+  "latitude": 46.3769434,
+  "longitude": 11.6592663,
+  "elevationM": 1965
  },
  {
   "id": "weather_point/022120",
   "name": "Weather point – Molveno",
   "category": "municipality_point",
-  "municipality_istat": "022120",
-  "lat": 46.1423294,
-  "lon": 10.9637861,
-  "ele_m": 1486
+  "municipalityIstat": "022120",
+  "latitude": 46.1423294,
+  "longitude": 10.9637861,
+  "elevationM": 1486
  },
  {
   "id": "weather_point/022123",
   "name": "Weather point – Mori",
   "category": "municipality_point",
-  "municipality_istat": "022123",
-  "lat": 45.856413,
-  "lon": 10.951497,
-  "ele_m": 562
+  "municipalityIstat": "022123",
+  "latitude": 45.856413,
+  "longitude": 10.951497,
+  "elevationM": 562
  },
  {
   "id": "weather_point/022124",
   "name": "Weather point – Nago-Torbole",
   "category": "municipality_point",
-  "municipality_istat": "022124",
-  "lat": 45.8693034,
-  "lon": 10.876398,
-  "ele_m": 395
+  "municipalityIstat": "022124",
+  "latitude": 45.8693034,
+  "longitude": 10.876398,
+  "elevationM": 395
  },
  {
   "id": "weather_point/022127",
   "name": "Weather point – Nogaredo",
   "category": "municipality_point",
-  "municipality_istat": "022127",
-  "lat": 45.9120887,
-  "lon": 11.0230464,
-  "ele_m": 282
+  "municipalityIstat": "022127",
+  "latitude": 45.9120887,
+  "longitude": 11.0230464,
+  "elevationM": 282
  },
  {
   "id": "weather_point/022128",
   "name": "Weather point – Nomi",
   "category": "municipality_point",
-  "municipality_istat": "022128",
-  "lat": 45.928599,
-  "lon": 11.071881,
-  "ele_m": 281
+  "municipalityIstat": "022128",
+  "latitude": 45.928599,
+  "longitude": 11.071881,
+  "elevationM": 281
  },
  {
   "id": "weather_point/022129",
   "name": "Weather point – Novaledo",
   "category": "municipality_point",
-  "municipality_istat": "022129",
-  "lat": 46.0228177,
-  "lon": 11.3664341,
-  "ele_m": 659
+  "municipalityIstat": "022129",
+  "latitude": 46.0228177,
+  "longitude": 11.3664341,
+  "elevationM": 659
  },
  {
   "id": "weather_point/022130",
   "name": "Weather point – Ospedaletto",
   "category": "municipality_point",
-  "municipality_istat": "022130",
-  "lat": 46.0435692,
-  "lon": 11.5529585,
-  "ele_m": 613
+  "municipalityIstat": "022130",
+  "latitude": 46.0435692,
+  "longitude": 11.5529585,
+  "elevationM": 613
  },
  {
   "id": "weather_point/022131",
   "name": "Weather point – Ossana",
   "category": "municipality_point",
-  "municipality_istat": "022131",
-  "lat": 46.3064533,
-  "lon": 10.7377007,
-  "ele_m": 1882
+  "municipalityIstat": "022131",
+  "latitude": 46.3064533,
+  "longitude": 10.7377007,
+  "elevationM": 1882
  },
  {
   "id": "weather_point/022133",
   "name": "Weather point – Palù del Fersina - Palai en Bersntol",
   "category": "municipality_point",
-  "municipality_istat": "022133",
-  "lat": 46.1296038,
-  "lon": 11.3524912,
-  "ele_m": 1882
+  "municipalityIstat": "022133",
+  "latitude": 46.1296038,
+  "longitude": 11.3524912,
+  "elevationM": 1882
  },
  {
   "id": "weather_point/022134",
   "name": "Weather point – Panchià",
   "category": "municipality_point",
-  "municipality_istat": "022134",
-  "lat": 46.2856525,
-  "lon": 11.5425874,
-  "ele_m": 1811
+  "municipalityIstat": "022134",
+  "latitude": 46.2856525,
+  "longitude": 11.5425874,
+  "elevationM": 1811
  },
  {
   "id": "weather_point/022135",
   "name": "Weather point – Ronzo-Chienis",
   "category": "municipality_point",
-  "municipality_istat": "022135",
-  "lat": 45.8897478,
-  "lon": 10.9502051,
-  "ele_m": 1234
+  "municipalityIstat": "022135",
+  "latitude": 45.8897478,
+  "longitude": 10.9502051,
+  "elevationM": 1234
  },
  {
   "id": "weather_point/022136",
   "name": "Weather point – Peio",
   "category": "municipality_point",
-  "municipality_istat": "022136",
-  "lat": 46.3532179,
-  "lon": 10.6920678,
-  "ele_m": 2426
+  "municipalityIstat": "022136",
+  "latitude": 46.3532179,
+  "longitude": 10.6920678,
+  "elevationM": 2426
  },
  {
   "id": "weather_point/022137",
   "name": "Weather point – Pellizzano",
   "category": "municipality_point",
-  "municipality_istat": "022137",
-  "lat": 46.309824,
-  "lon": 10.7604512,
-  "ele_m": 2068
+  "municipalityIstat": "022137",
+  "latitude": 46.309824,
+  "longitude": 10.7604512,
+  "elevationM": 2068
  },
  {
   "id": "weather_point/022138",
   "name": "Weather point – Pelugo",
   "category": "municipality_point",
-  "municipality_istat": "022138",
-  "lat": 46.0885,
-  "lon": 10.72387,
-  "ele_m": 2152
+  "municipalityIstat": "022138",
+  "latitude": 46.0885,
+  "longitude": 10.72387,
+  "elevationM": 2152
  },
  {
   "id": "weather_point/022139",
   "name": "Weather point – Pergine Valsugana",
   "category": "municipality_point",
-  "municipality_istat": "022139",
-  "lat": 46.0605291,
-  "lon": 11.2406747,
-  "ele_m": 611
+  "municipalityIstat": "022139",
+  "latitude": 46.0605291,
+  "longitude": 11.2406747,
+  "elevationM": 611
  },
  {
   "id": "weather_point/022142",
   "name": "Weather point – Pieve Tesino",
   "category": "municipality_point",
-  "municipality_istat": "022142",
-  "lat": 46.0693085,
-  "lon": 11.608091,
-  "ele_m": 1735
+  "municipalityIstat": "022142",
+  "latitude": 46.0693085,
+  "longitude": 11.608091,
+  "elevationM": 1735
  },
  {
   "id": "weather_point/022143",
   "name": "Weather point – Pinzolo",
   "category": "municipality_point",
-  "municipality_istat": "022143",
-  "lat": 46.1617322,
-  "lon": 10.7650043,
-  "ele_m": 1801
+  "municipalityIstat": "022143",
+  "latitude": 46.1617322,
+  "longitude": 10.7650043,
+  "elevationM": 1801
  },
  {
   "id": "weather_point/022144",
   "name": "Weather point – Pomarolo",
   "category": "municipality_point",
-  "municipality_istat": "022144",
-  "lat": 45.928099,
-  "lon": 11.04308,
-  "ele_m": 630
+  "municipalityIstat": "022144",
+  "latitude": 45.928099,
+  "longitude": 11.04308,
+  "elevationM": 630
  },
  {
   "id": "weather_point/022147",
   "name": "Weather point – Predazzo",
   "category": "municipality_point",
-  "municipality_istat": "022147",
-  "lat": 46.3123614,
-  "lon": 11.6026938,
-  "ele_m": 1744
+  "municipalityIstat": "022147",
+  "latitude": 46.3123614,
+  "longitude": 11.6026938,
+  "elevationM": 1744
  },
  {
   "id": "weather_point/022150",
   "name": "Weather point – Rabbi",
   "category": "municipality_point",
-  "municipality_istat": "022150",
-  "lat": 46.3998778,
-  "lon": 10.846975,
-  "ele_m": 2231
+  "municipalityIstat": "022150",
+  "latitude": 46.3998778,
+  "longitude": 10.846975,
+  "elevationM": 2231
  },
  {
   "id": "weather_point/022153",
   "name": "Weather point – Riva del Garda",
   "category": "municipality_point",
-  "municipality_istat": "022153",
-  "lat": 45.8847708,
-  "lon": 10.8396942,
-  "ele_m": 485
+  "municipalityIstat": "022153",
+  "latitude": 45.8847708,
+  "longitude": 10.8396942,
+  "elevationM": 485
  },
  {
   "id": "weather_point/022155",
   "name": "Weather point – Romeno",
   "category": "municipality_point",
-  "municipality_istat": "022155",
-  "lat": 46.3939973,
-  "lon": 11.1202732,
-  "ele_m": 929
+  "municipalityIstat": "022155",
+  "latitude": 46.3939973,
+  "longitude": 11.1202732,
+  "elevationM": 929
  },
  {
   "id": "weather_point/022156",
   "name": "Weather point – Roncegno Terme",
   "category": "municipality_point",
-  "municipality_istat": "022156",
-  "lat": 46.0516232,
-  "lon": 11.4103025,
-  "ele_m": 1174
+  "municipalityIstat": "022156",
+  "latitude": 46.0516232,
+  "longitude": 11.4103025,
+  "elevationM": 1174
  },
  {
   "id": "weather_point/022157",
   "name": "Weather point – Ronchi Valsugana",
   "category": "municipality_point",
-  "municipality_istat": "022157",
-  "lat": 46.068406,
-  "lon": 11.435186,
-  "ele_m": 1437
+  "municipalityIstat": "022157",
+  "latitude": 46.068406,
+  "longitude": 11.435186,
+  "elevationM": 1437
  },
  {
   "id": "weather_point/022159",
   "name": "Weather point – Ronzone",
   "category": "municipality_point",
-  "municipality_istat": "022159",
-  "lat": 46.423073,
-  "lon": 11.1488994,
-  "ele_m": 1454
+  "municipalityIstat": "022159",
+  "latitude": 46.423073,
+  "longitude": 11.1488994,
+  "elevationM": 1454
  },
  {
   "id": "weather_point/022160",
   "name": "Weather point – Roveré della Luna",
   "category": "municipality_point",
-  "municipality_istat": "022160",
-  "lat": 46.2499881,
-  "lon": 11.1693479,
-  "ele_m": 652
+  "municipalityIstat": "022160",
+  "latitude": 46.2499881,
+  "longitude": 11.1693479,
+  "elevationM": 652
  },
  {
   "id": "weather_point/022161",
   "name": "Weather point – Rovereto",
   "category": "municipality_point",
-  "municipality_istat": "022161",
-  "lat": 45.886548,
-  "lon": 11.0452369,
-  "ele_m": 443
+  "municipalityIstat": "022161",
+  "latitude": 45.886548,
+  "longitude": 11.0452369,
+  "elevationM": 443
  },
  {
   "id": "weather_point/022162",
   "name": "Weather point – Ruffré-Mendola",
   "category": "municipality_point",
-  "municipality_istat": "022162",
-  "lat": 46.414813,
-  "lon": 11.177774,
-  "ele_m": 1410
+  "municipalityIstat": "022162",
+  "latitude": 46.414813,
+  "longitude": 11.177774,
+  "elevationM": 1410
  },
  {
   "id": "weather_point/022163",
   "name": "Weather point – Rumo",
   "category": "municipality_point",
-  "municipality_istat": "022163",
-  "lat": 46.4426498,
-  "lon": 11.0165571,
-  "ele_m": 1699
+  "municipalityIstat": "022163",
+  "latitude": 46.4426498,
+  "longitude": 11.0165571,
+  "elevationM": 1699
  },
  {
   "id": "weather_point/022164",
   "name": "Weather point – Sagron Mis",
   "category": "municipality_point",
-  "municipality_istat": "022164",
-  "lat": 46.1946455,
-  "lon": 11.9430584,
-  "ele_m": 1296
+  "municipalityIstat": "022164",
+  "latitude": 46.1946455,
+  "longitude": 11.9430584,
+  "elevationM": 1296
  },
  {
   "id": "weather_point/022165",
   "name": "Weather point – Samone",
   "category": "municipality_point",
-  "municipality_istat": "022165",
-  "lat": 46.081607,
-  "lon": 11.522588,
-  "ele_m": 1051
+  "municipalityIstat": "022165",
+  "latitude": 46.081607,
+  "longitude": 11.522588,
+  "elevationM": 1051
  },
  {
   "id": "weather_point/022167",
   "name": "Weather point – San Michele all'Adige",
   "category": "municipality_point",
-  "municipality_istat": "022167",
-  "lat": 46.192907,
-  "lon": 11.133577,
-  "ele_m": 394
+  "municipalityIstat": "022167",
+  "latitude": 46.192907,
+  "longitude": 11.133577,
+  "elevationM": 394
  },
  {
   "id": "weather_point/022168",
   "name": "Weather point – Sant'Orsola Terme",
   "category": "municipality_point",
-  "municipality_istat": "022168",
-  "lat": 46.1081377,
-  "lon": 11.3027058,
-  "ele_m": 1202
+  "municipalityIstat": "022168",
+  "latitude": 46.1081377,
+  "longitude": 11.3027058,
+  "elevationM": 1202
  },
  {
   "id": "weather_point/022169",
   "name": "Weather point – Sanzeno",
   "category": "municipality_point",
-  "municipality_istat": "022169",
-  "lat": 46.3743057,
-  "lon": 11.0686564,
-  "ele_m": 636
+  "municipalityIstat": "022169",
+  "latitude": 46.3743057,
+  "longitude": 11.0686564,
+  "elevationM": 636
  },
  {
   "id": "weather_point/022170",
   "name": "Weather point – Sarnonico",
   "category": "municipality_point",
-  "municipality_istat": "022170",
-  "lat": 46.4187281,
-  "lon": 11.1407924,
-  "ele_m": 1264
+  "municipalityIstat": "022170",
+  "latitude": 46.4187281,
+  "longitude": 11.1407924,
+  "elevationM": 1264
  },
  {
   "id": "weather_point/022171",
   "name": "Weather point – Scurelle",
   "category": "municipality_point",
-  "municipality_istat": "022171",
-  "lat": 46.0644655,
-  "lon": 11.5059309,
-  "ele_m": 1760
+  "municipalityIstat": "022171",
+  "latitude": 46.0644655,
+  "longitude": 11.5059309,
+  "elevationM": 1760
  },
  {
   "id": "weather_point/022172",
   "name": "Weather point – Segonzano",
   "category": "municipality_point",
-  "municipality_istat": "022172",
-  "lat": 46.1882985,
-  "lon": 11.2590021,
-  "ele_m": 929
+  "municipalityIstat": "022172",
+  "latitude": 46.1882985,
+  "longitude": 11.2590021,
+  "elevationM": 929
  },
  {
   "id": "weather_point/022173",
   "name": "Weather point – Sfruz",
   "category": "municipality_point",
-  "municipality_istat": "022173",
-  "lat": 46.3371552,
-  "lon": 11.1157568,
-  "ele_m": 1204
+  "municipalityIstat": "022173",
+  "latitude": 46.3371552,
+  "longitude": 11.1157568,
+  "elevationM": 1204
  },
  {
   "id": "weather_point/022176",
   "name": "Weather point – Soraga di Fassa",
   "category": "municipality_point",
-  "municipality_istat": "022176",
-  "lat": 46.3946069,
-  "lon": 11.6661676,
-  "ele_m": 1931
+  "municipalityIstat": "022176",
+  "latitude": 46.3946069,
+  "longitude": 11.6661676,
+  "elevationM": 1931
  },
  {
   "id": "weather_point/022177",
   "name": "Weather point – Sover",
   "category": "municipality_point",
-  "municipality_istat": "022177",
-  "lat": 46.221709,
-  "lon": 11.315681,
-  "ele_m": 1203
+  "municipalityIstat": "022177",
+  "latitude": 46.221709,
+  "longitude": 11.315681,
+  "elevationM": 1203
  },
  {
   "id": "weather_point/022179",
   "name": "Weather point – Spiazzo",
   "category": "municipality_point",
-  "municipality_istat": "022179",
-  "lat": 46.103601,
-  "lon": 10.73937,
-  "ele_m": 2104
+  "municipalityIstat": "022179",
+  "latitude": 46.103601,
+  "longitude": 10.73937,
+  "elevationM": 2104
  },
  {
   "id": "weather_point/022180",
   "name": "Weather point – Spormaggiore",
   "category": "municipality_point",
-  "municipality_istat": "022180",
-  "lat": 46.2177519,
-  "lon": 11.0482682,
-  "ele_m": 1219
+  "municipalityIstat": "022180",
+  "latitude": 46.2177519,
+  "longitude": 11.0482682,
+  "elevationM": 1219
  },
  {
   "id": "weather_point/022181",
   "name": "Weather point – Sporminore",
   "category": "municipality_point",
-  "municipality_istat": "022181",
-  "lat": 46.236807,
-  "lon": 11.030274,
-  "ele_m": 1215
+  "municipalityIstat": "022181",
+  "latitude": 46.236807,
+  "longitude": 11.030274,
+  "elevationM": 1215
  },
  {
   "id": "weather_point/022182",
   "name": "Weather point – Stenico",
   "category": "municipality_point",
-  "municipality_istat": "022182",
-  "lat": 46.052168,
-  "lon": 10.8540886,
-  "ele_m": 1479
+  "municipalityIstat": "022182",
+  "latitude": 46.052168,
+  "longitude": 10.8540886,
+  "elevationM": 1479
  },
  {
   "id": "weather_point/022183",
   "name": "Weather point – Storo",
   "category": "municipality_point",
-  "municipality_istat": "022183",
-  "lat": 45.8490749,
-  "lon": 10.5799139,
-  "ele_m": 1094
+  "municipalityIstat": "022183",
+  "latitude": 45.8490749,
+  "longitude": 10.5799139,
+  "elevationM": 1094
  },
  {
   "id": "weather_point/022184",
   "name": "Weather point – Strembo",
   "category": "municipality_point",
-  "municipality_istat": "022184",
-  "lat": 46.119912,
-  "lon": 10.7514518,
-  "ele_m": 2134
+  "municipalityIstat": "022184",
+  "latitude": 46.119912,
+  "longitude": 10.7514518,
+  "elevationM": 2134
  },
  {
   "id": "weather_point/022188",
   "name": "Weather point – Telve",
   "category": "municipality_point",
-  "municipality_istat": "022188",
-  "lat": 46.0713276,
-  "lon": 11.4795917,
-  "ele_m": 1723
+  "municipalityIstat": "022188",
+  "latitude": 46.0713276,
+  "longitude": 11.4795917,
+  "elevationM": 1723
  },
  {
   "id": "weather_point/022189",
   "name": "Weather point – Telve di Sopra",
   "category": "municipality_point",
-  "municipality_istat": "022189",
-  "lat": 46.071352,
-  "lon": 11.4716722,
-  "ele_m": 1662
+  "municipalityIstat": "022189",
+  "latitude": 46.071352,
+  "longitude": 11.4716722,
+  "elevationM": 1662
  },
  {
   "id": "weather_point/022190",
   "name": "Weather point – Tenna",
   "category": "municipality_point",
-  "municipality_istat": "022190",
-  "lat": 46.015703,
-  "lon": 11.264283,
-  "ele_m": 579
+  "municipalityIstat": "022190",
+  "latitude": 46.015703,
+  "longitude": 11.264283,
+  "elevationM": 579
  },
  {
   "id": "weather_point/022191",
   "name": "Weather point – Tenno",
   "category": "municipality_point",
-  "municipality_istat": "022191",
-  "lat": 45.918797,
-  "lon": 10.832775,
-  "ele_m": 930
+  "municipalityIstat": "022191",
+  "latitude": 45.918797,
+  "longitude": 10.832775,
+  "elevationM": 930
  },
  {
   "id": "weather_point/022193",
   "name": "Weather point – Terragnolo",
   "category": "municipality_point",
-  "municipality_istat": "022193",
-  "lat": 45.8790891,
-  "lon": 11.1520583,
-  "ele_m": 1158
+  "municipalityIstat": "022193",
+  "latitude": 45.8790891,
+  "longitude": 11.1520583,
+  "elevationM": 1158
  },
  {
   "id": "weather_point/022195",
   "name": "Weather point – Terzolas",
   "category": "municipality_point",
-  "municipality_istat": "022195",
-  "lat": 46.3616048,
-  "lon": 10.9260882,
-  "ele_m": 1041
+  "municipalityIstat": "022195",
+  "latitude": 46.3616048,
+  "longitude": 10.9260882,
+  "elevationM": 1041
  },
  {
   "id": "weather_point/022196",
   "name": "Weather point – Tesero",
   "category": "municipality_point",
-  "municipality_istat": "022196",
-  "lat": 46.290416,
-  "lon": 11.511977,
-  "ele_m": 1704
+  "municipalityIstat": "022196",
+  "latitude": 46.290416,
+  "longitude": 11.511977,
+  "elevationM": 1704
  },
  {
   "id": "weather_point/022199",
   "name": "Weather point – Tione di Trento",
   "category": "municipality_point",
-  "municipality_istat": "022199",
-  "lat": 46.0363045,
-  "lon": 10.7269092,
-  "ele_m": 1313
+  "municipalityIstat": "022199",
+  "latitude": 46.0363045,
+  "longitude": 10.7269092,
+  "elevationM": 1313
  },
  {
   "id": "weather_point/022200",
   "name": "Weather point – Ton",
   "category": "municipality_point",
-  "municipality_istat": "022200",
-  "lat": 46.2654118,
-  "lon": 11.0868217,
-  "ele_m": 822
+  "municipalityIstat": "022200",
+  "latitude": 46.2654118,
+  "longitude": 11.0868217,
+  "elevationM": 822
  },
  {
   "id": "weather_point/022202",
   "name": "Weather point – Torcegno",
   "category": "municipality_point",
-  "municipality_istat": "022202",
-  "lat": 46.074307,
-  "lon": 11.449787,
-  "ele_m": 1663
+  "municipalityIstat": "022202",
+  "latitude": 46.074307,
+  "longitude": 11.449787,
+  "elevationM": 1663
  },
  {
   "id": "weather_point/022203",
   "name": "Weather point – Trambileno",
   "category": "municipality_point",
-  "municipality_istat": "022203",
-  "lat": 45.869925,
-  "lon": 11.0735338,
-  "ele_m": 1656
+  "municipalityIstat": "022203",
+  "latitude": 45.869925,
+  "longitude": 11.0735338,
+  "elevationM": 1656
  },
  {
   "id": "weather_point/022205",
   "name": "Weather point – Trento",
   "category": "municipality_point",
-  "municipality_istat": "022205",
-  "lat": 46.0664228,
-  "lon": 11.1257601,
-  "ele_m": 552
+  "municipalityIstat": "022205",
+  "latitude": 46.0664228,
+  "longitude": 11.1257601,
+  "elevationM": 552
  },
  {
   "id": "weather_point/022209",
   "name": "Weather point – Valfloriana",
   "category": "municipality_point",
-  "municipality_istat": "022209",
-  "lat": 46.2498461,
-  "lon": 11.3431769,
-  "ele_m": 1668
+  "municipalityIstat": "022209",
+  "latitude": 46.2498461,
+  "longitude": 11.3431769,
+  "elevationM": 1668
  },
  {
   "id": "weather_point/022210",
   "name": "Weather point – Vallarsa",
   "category": "municipality_point",
-  "municipality_istat": "022210",
-  "lat": 45.782675,
-  "lon": 11.1186786,
-  "ele_m": 1125
+  "municipalityIstat": "022210",
+  "latitude": 45.782675,
+  "longitude": 11.1186786,
+  "elevationM": 1125
  },
  {
   "id": "weather_point/022213",
   "name": "Weather point – Vermiglio",
   "category": "municipality_point",
-  "municipality_istat": "022213",
-  "lat": 46.296905,
-  "lon": 10.691365,
-  "ele_m": 2106
+  "municipalityIstat": "022213",
+  "latitude": 46.296905,
+  "longitude": 10.691365,
+  "elevationM": 2106
  },
  {
   "id": "weather_point/022216",
   "name": "Weather point – Vignola Falesina",
   "category": "municipality_point",
-  "municipality_istat": "022216",
-  "lat": 46.0444545,
-  "lon": 11.2776917,
-  "ele_m": 1201
+  "municipalityIstat": "022216",
+  "latitude": 46.0444545,
+  "longitude": 11.2776917,
+  "elevationM": 1201
  },
  {
   "id": "weather_point/022222",
   "name": "Weather point – Villa Lagarina",
   "category": "municipality_point",
-  "municipality_istat": "022222",
-  "lat": 45.9149896,
-  "lon": 11.0330024,
-  "ele_m": 956
+  "municipalityIstat": "022222",
+  "latitude": 45.9149896,
+  "longitude": 11.0330024,
+  "elevationM": 956
  },
  {
   "id": "weather_point/022224",
   "name": "Weather point – Volano",
   "category": "municipality_point",
-  "municipality_istat": "022224",
-  "lat": 45.9171787,
-  "lon": 11.0608033,
-  "ele_m": 303
+  "municipalityIstat": "022224",
+  "latitude": 45.9171787,
+  "longitude": 11.0608033,
+  "elevationM": 303
  },
  {
   "id": "weather_point/022226",
   "name": "Weather point – Ziano di Fiemme",
   "category": "municipality_point",
-  "municipality_istat": "022226",
-  "lat": 46.2865173,
-  "lon": 11.5659762,
-  "ele_m": 1727
+  "municipalityIstat": "022226",
+  "latitude": 46.2865173,
+  "longitude": 11.5659762,
+  "elevationM": 1727
  },
  {
   "id": "weather_point/022228",
   "name": "Weather point – Comano Terme",
   "category": "municipality_point",
-  "municipality_istat": "022228",
-  "lat": 46.0366992,
-  "lon": 10.8713344,
-  "ele_m": 1002
+  "municipalityIstat": "022228",
+  "latitude": 46.0366992,
+  "longitude": 10.8713344,
+  "elevationM": 1002
  },
  {
   "id": "weather_point/022229",
   "name": "Weather point – Ledro",
   "category": "municipality_point",
-  "municipality_istat": "022229",
-  "lat": 45.8901489,
-  "lon": 10.7319906,
-  "ele_m": 1183
+  "municipalityIstat": "022229",
+  "latitude": 45.8901489,
+  "longitude": 10.7319906,
+  "elevationM": 1183
  },
  {
   "id": "weather_point/022230",
   "name": "Weather point – Predaia",
   "category": "municipality_point",
-  "municipality_istat": "022230",
-  "lat": 46.3205899,
-  "lon": 11.0668144,
-  "ele_m": 949
+  "municipalityIstat": "022230",
+  "latitude": 46.3205899,
+  "longitude": 11.0668144,
+  "elevationM": 949
  },
  {
   "id": "weather_point/022231",
   "name": "Weather point – San Lorenzo Dorsino",
   "category": "municipality_point",
-  "municipality_istat": "022231",
-  "lat": 46.076602,
-  "lon": 10.908474,
-  "ele_m": 1589
+  "municipalityIstat": "022231",
+  "latitude": 46.076602,
+  "longitude": 10.908474,
+  "elevationM": 1589
  },
  {
   "id": "weather_point/022232",
   "name": "Weather point – Valdaone",
   "category": "municipality_point",
-  "municipality_istat": "022232",
-  "lat": 45.9471215,
-  "lon": 10.6210857,
-  "ele_m": 2037
+  "municipalityIstat": "022232",
+  "latitude": 45.9471215,
+  "longitude": 10.6210857,
+  "elevationM": 2037
  },
  {
   "id": "weather_point/022233",
   "name": "Weather point – Dimaro Folgarida",
   "category": "municipality_point",
-  "municipality_istat": "022233",
-  "lat": 46.3263191,
-  "lon": 10.8746528,
-  "ele_m": 1497
+  "municipalityIstat": "022233",
+  "latitude": 46.3263191,
+  "longitude": 10.8746528,
+  "elevationM": 1497
  },
  {
   "id": "weather_point/022234",
   "name": "Weather point – Pieve di Bono-Prezzo",
   "category": "municipality_point",
-  "municipality_istat": "022234",
-  "lat": 45.9397779,
-  "lon": 10.6391894,
-  "ele_m": 1188
+  "municipalityIstat": "022234",
+  "latitude": 45.9397779,
+  "longitude": 10.6391894,
+  "elevationM": 1188
  },
  {
   "id": "weather_point/022235",
   "name": "Weather point – Altavalle",
   "category": "municipality_point",
-  "municipality_istat": "022235",
-  "lat": 46.181307,
-  "lon": 11.23728,
-  "ele_m": 1150
+  "municipalityIstat": "022235",
+  "latitude": 46.181307,
+  "longitude": 11.23728,
+  "elevationM": 1150
  },
  {
   "id": "weather_point/022236",
   "name": "Weather point – Altopiano della Vigolana",
   "category": "municipality_point",
-  "municipality_istat": "022236",
-  "lat": 46.0048443,
-  "lon": 11.1983809,
-  "ele_m": 993
+  "municipalityIstat": "022236",
+  "latitude": 46.0048443,
+  "longitude": 11.1983809,
+  "elevationM": 993
  },
  {
   "id": "weather_point/022237",
   "name": "Weather point – Amblar-Don",
   "category": "municipality_point",
-  "municipality_istat": "022237",
-  "lat": 46.3896623,
-  "lon": 11.136607,
-  "ele_m": 1406
+  "municipalityIstat": "022237",
+  "latitude": 46.3896623,
+  "longitude": 11.136607,
+  "elevationM": 1406
  },
  {
   "id": "weather_point/022238",
   "name": "Weather point – Borgo Chiese",
   "category": "municipality_point",
-  "municipality_istat": "022238",
-  "lat": 45.8892835,
-  "lon": 10.6008367,
-  "ele_m": 1407
+  "municipalityIstat": "022238",
+  "latitude": 45.8892835,
+  "longitude": 10.6008367,
+  "elevationM": 1407
  },
  {
   "id": "weather_point/022239",
   "name": "Weather point – Borgo Lares",
   "category": "municipality_point",
-  "municipality_istat": "022239",
-  "lat": 46.0346974,
-  "lon": 10.7511452,
-  "ele_m": 1303
+  "municipalityIstat": "022239",
+  "latitude": 46.0346974,
+  "longitude": 10.7511452,
+  "elevationM": 1303
  },
  {
   "id": "weather_point/022240",
   "name": "Weather point – Castel Ivano",
   "category": "municipality_point",
-  "municipality_istat": "022240",
-  "lat": 46.066304,
-  "lon": 11.5230655,
-  "ele_m": 1008
+  "municipalityIstat": "022240",
+  "latitude": 46.066304,
+  "longitude": 11.5230655,
+  "elevationM": 1008
  },
  {
   "id": "weather_point/022241",
   "name": "Weather point – Cembra Lisignago",
   "category": "municipality_point",
-  "municipality_istat": "022241",
-  "lat": 46.174424,
-  "lon": 11.2205744,
-  "ele_m": 973
+  "municipalityIstat": "022241",
+  "latitude": 46.174424,
+  "longitude": 11.2205744,
+  "elevationM": 973
  },
  {
   "id": "weather_point/022242",
   "name": "Weather point – Contà",
   "category": "municipality_point",
-  "municipality_istat": "022242",
-  "lat": 46.3093118,
-  "lon": 11.0223784,
-  "ele_m": 721
+  "municipalityIstat": "022242",
+  "latitude": 46.3093118,
+  "longitude": 11.0223784,
+  "elevationM": 721
  },
  {
   "id": "weather_point/022243",
   "name": "Weather point – Madruzzo",
   "category": "municipality_point",
-  "municipality_istat": "022243",
-  "lat": 46.025101,
-  "lon": 10.983077,
-  "ele_m": 501
+  "municipalityIstat": "022243",
+  "latitude": 46.025101,
+  "longitude": 10.983077,
+  "elevationM": 501
  },
  {
   "id": "weather_point/022244",
   "name": "Weather point – Porte di Rendena",
   "category": "municipality_point",
-  "municipality_istat": "022244",
-  "lat": 46.0617,
-  "lon": 10.71107,
-  "ele_m": 1643
+  "municipalityIstat": "022244",
+  "latitude": 46.0617,
+  "longitude": 10.71107,
+  "elevationM": 1643
  },
  {
   "id": "weather_point/022245",
   "name": "Weather point – Primiero San Martino di Castrozza",
   "category": "municipality_point",
-  "municipality_istat": "022245",
-  "lat": 46.1770769,
-  "lon": 11.829606,
-  "ele_m": 1773
+  "municipalityIstat": "022245",
+  "latitude": 46.1770769,
+  "longitude": 11.829606,
+  "elevationM": 1773
  },
  {
   "id": "weather_point/022246",
   "name": "Weather point – Sella Giudicarie",
   "category": "municipality_point",
-  "municipality_istat": "022246",
-  "lat": 45.9836589,
-  "lon": 10.6708823,
-  "ele_m": 1662
+  "municipalityIstat": "022246",
+  "latitude": 45.9836589,
+  "longitude": 10.6708823,
+  "elevationM": 1662
  },
  {
   "id": "weather_point/022247",
   "name": "Weather point – Tre Ville",
   "category": "municipality_point",
-  "municipality_istat": "022247",
-  "lat": 46.0536,
-  "lon": 10.777272,
-  "ele_m": 1720
+  "municipalityIstat": "022247",
+  "latitude": 46.0536,
+  "longitude": 10.777272,
+  "elevationM": 1720
  },
  {
   "id": "weather_point/022248",
   "name": "Weather point – Vallelaghi",
   "category": "municipality_point",
-  "municipality_istat": "022248",
-  "lat": 46.0787914,
-  "lon": 10.9994069,
-  "ele_m": 924
+  "municipalityIstat": "022248",
+  "latitude": 46.0787914,
+  "longitude": 10.9994069,
+  "elevationM": 924
  },
  {
   "id": "weather_point/022249",
   "name": "Weather point – Ville d'Anaunia",
   "category": "municipality_point",
-  "municipality_istat": "022249",
-  "lat": 46.328909,
-  "lon": 11.022972,
-  "ele_m": 1627
+  "municipalityIstat": "022249",
+  "latitude": 46.328909,
+  "longitude": 11.022972,
+  "elevationM": 1627
  },
  {
   "id": "weather_point/022250",
   "name": "Weather point – San Giovanni di Fassa - Sèn Jan",
   "category": "municipality_point",
-  "municipality_istat": "022250",
-  "lat": 46.4302623,
-  "lon": 11.6867947,
-  "ele_m": 2039
+  "municipalityIstat": "022250",
+  "latitude": 46.4302623,
+  "longitude": 11.6867947,
+  "elevationM": 2039
  },
  {
   "id": "weather_point/022251",
   "name": "Weather point – Terre d'Adige",
   "category": "municipality_point",
-  "municipality_istat": "022251",
-  "lat": 46.1514234,
-  "lon": 11.0969815,
-  "ele_m": 447
+  "municipalityIstat": "022251",
+  "latitude": 46.1514234,
+  "longitude": 11.0969815,
+  "elevationM": 447
  },
  {
   "id": "weather_point/022252",
   "name": "Weather point – Borgo d'Anaunia",
   "category": "municipality_point",
-  "municipality_istat": "022252",
-  "lat": 46.4400592,
-  "lon": 11.1364982,
-  "ele_m": 1385
+  "municipalityIstat": "022252",
+  "latitude": 46.4400592,
+  "longitude": 11.1364982,
+  "elevationM": 1385
  },
  {
   "id": "weather_point/022253",
   "name": "Weather point – Novella",
   "category": "municipality_point",
-  "municipality_istat": "022253",
-  "lat": 46.391811,
-  "lon": 11.059672,
-  "ele_m": 1039
+  "municipalityIstat": "022253",
+  "latitude": 46.391811,
+  "longitude": 11.059672,
+  "elevationM": 1039
  },
  {
   "id": "weather_point/022254",
   "name": "Weather point – Ville di Fiemme",
   "category": "municipality_point",
-  "municipality_istat": "022254",
-  "lat": 46.3009636,
-  "lon": 11.4474653,
-  "ele_m": 1450
+  "municipalityIstat": "022254",
+  "latitude": 46.3009636,
+  "longitude": 11.4474653,
+  "elevationM": 1450
  }
 ]
