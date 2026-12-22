@@ -65,13 +65,13 @@ The descriptive fields of the datasets that are not terms of the vocabulary are 
 | Bounding boxes | `bounds` (municipality, province) 100% | removed | the geometry is in the GeoJSON files |
 | Weather | `weather_code`, `sunshine_h`, `sunshine_ratio`, **and** the flags `good_weather`, `frost` | removed (D3b, option A) | no CQ (the CQ on good weather was removed in Phase 1); same rule as D1-D6 of Phase 1. The two flags were already in the vocabulary: `hasGoodWeather` and `hasFrost` come out |
 
-**Applied 2026-12-15** (status: done). The vocabulary of the chapter has **57 data properties**: 53 of the diagram, minus `hasGoodWeather` and `hasFrost`, plus 6 new terms (`cuisine`, `phone`, `email`, `website`, `wikidataId`, `osmId`). The datasets go from 107 to **83 distinct fields**: 24 removed, the others renamed or kept (details in `field_mapping.csv`). `paved_tagged_pct` and the provenance fields are not touched until D4. The Schema.org alignment of the 6 new terms (`schema:servesCuisine`, `schema:telephone`, `schema:email`, `schema:url`) is not verified yet: it belongs to the alignment, nothing is claimed in the chapter.
+**Applied 2026-12-15** (status: done). The vocabulary of the chapter has **57 data properties**: 53 of the diagram, minus `hasGoodWeather` and `hasFrost`, plus 6 new terms (`cuisine`, `phone`, `email`, `website`, `wikidataId`, `osmId`). The datasets go from 107 to **83 distinct fields**: 24 removed, the others renamed or kept (details in `field_mapping.csv`). `paved_tagged_pct` and the provenance fields were not touched until D4 (done in L11). The Schema.org alignment of the 6 new terms (`schema:servesCuisine`, `schema:telephone`, `schema:email`, `schema:url`) is not verified yet: it belongs to the alignment, nothing is claimed in the chapter.
 
 ### L7. Where the camelCase rename is applied (D6, option A)
 The rename is made **in the files of `data/entities/`**, by the script `cleaning/rename_fields.py`, the **last step of `run_all.py` that changes the data** (before `schema_report.py`). The earlier steps (cleaning, `build_entities.py`, DEM, derived attributes, trailheads, weather) keep the snake_case names, so nothing else had to change. Reason: the Data Layer of this phase asks for field labels that match the vocabulary, and the mapping to RDF in Entity Definition then reads the final names.
 
 **Applied 2026-12-15** (status: done):
-- `Phase 2 - Language Definition/field_mapping.csv`: the **only source of truth**, one row per file and field (195 rows): `keep` (35), `rename` (92), `drop` (25), `pending-D4` (43: provenance fields and `paved_tagged_pct`, same name until D4). Every field of the files is in it (checked).
+- `Phase 2 - Language Definition/field_mapping.csv`: the **only source of truth**, one row per file and field (195 rows): `keep` (35), `rename` (92), `drop` (25), `pending-D4` (43: provenance fields and `paved_tagged_pct`, same name until D4; **resolved by L11**). Every field of the files is in it (checked).
 - `rename_fields.py` can be run again (a field already renamed or dropped is skipped); it also renames `lat`/`lon` inside `start` / `end` of the routes (`latitude`, `longitude`).
 - **Check:** values compared field by field with a copy made before the change: 0 differences; entities per file unchanged (186,128 in total); no field with an old name left; every term of the table of the chapter is in the data, and every field of the data is a term, a reference field or a pending provenance field.
 - Reference fields renamed in camelCase without claiming a direction (`segmentIds`, `municipalitiesIstat`, `municipalityIstat`, `routeIds`, `parkingIds`, `stopIds`, `hutIds`, `weatherPointId`, `provinceId`): `routeIds` is the inverse of `startsAt`.
@@ -91,16 +91,47 @@ User decision. The reference fields map to the relations as in the table of D5; 
 
 **Applied** in `PHASE2DOCS.tex` (bullet on `near`, row of `nearTo`, evaluation table) and in `field_mapping.csv`.
 
+### L9. Project identifiers: format `THW-xx` for every term (D7, option B, 2026-12-22)
+Team decision (meeting of the user with the teammate). One format for all the project terms: `THW-xx`, a progressive number, for etypes, object properties and data properties (about 62 ids for the properties, plus those of the etypes without a match). It replaces the two formats found in the chapter (`THW-ET-01` in the text, `THW-01` in the etype table). Rejected: A (`THW-ET-xx` for the etypes, IRI for the properties) and C (`THW-ET/OP/DP-xx`). **Not yet applied** to `PHASE2DOCS.tex` (the example in the text and the id column of the tables): to be done after D4, because D4 changes the number of terms.
+
+### L10. A route always has at least one segment (checked 2026-12-22)
+Question of the user: can a route exist without segments? Answer: **no, in the current data and in the model.** Checked on `data/entities/`: 1757 routes, 26047 segments; every route has a non-empty `segment_ids` (min 1; 163 routes have exactly 1 segment, the others 2 or more); every id exists in `segments.json`; no segment is without a route (26047 of 26047 are used). A segment can belong to more than one route (7040 of 26047 do: 4595 to 2 routes, up to 7). Consequence for the vocabulary: `hasSegment` Route -> Segment has cardinality **1..N** from the route, and **1..N** from the segment (at least one route, possibly several). Reason: length, surface, climb and geometry of a route are computed on its segments, so a route without segments would have none of them.
+
+### L11. Provenance fields: only 4 kept, with values `tag` / `estimated` (D4, 2026-12-22)
+User decision (after discussing with the teammate).
+
+**Principle.** The graph answers the competency questions with the value it has: an estimated value is not discarded (the estimates are the result of our work and are justified: the duration formula was validated on the declared durations, Phase 1 D10). The provenance is kept **only where the value is a model of ours and can carry an error**, so that an answer can say "estimated, indicative" next to the value. Where the value is read from OSM or from the DEM (a measure) there is no caveat to give. Reason given by the user: the answer must be complete but not wrong: a route must not be presented as without asphalt when its surface is only inferred.
+
+**Kept (4 new terms, `THW-xx` ids to be assigned, L9; data properties 57 -> 61):**
+
+| Term | Entity | Values | Source field | CQ |
+|---|---|---|---|---|
+| `forwardDurationSource` | Route | `tag` 1135, `estimated` 462 | `duration_forward_source` (renamed) | CQ7 |
+| `backwardDurationSource` | Route | `tag` 1092, `estimated` 505 | `duration_backward_source` (renamed) | CQ7 |
+| `pavedSurfaceSource` | Route | `tag` 281, `estimated` 1472 (null 4) | **derived** from `paved_tagged_pct` | CQ6 |
+| `surfaceSource` | Segment | `tag` 16297, `estimated` 9671 (null 79) | `surface_source` (renamed) | CQ6 |
+
+- `pavedSurfaceSource` = `tag` **only if the whole surface of the route is written in OSM** (`paved_tagged_pct` = 100), otherwise `estimated`; null where `pavedSurfacePct` is null. **Threshold 100%, chosen on purpose** (the alternative 50% was proposed: 878 tag / 879 estimated): with 100% the signal is on for 84% of the routes, but a route is never presented as certain when even a part of its surface is inferred. The share is no longer in the data: the exact figure (`paved_tagged_pct`) stays documented in Phase 1 D7.
+- `surfaceSource`: the two values `inferred_highway` (6888) and `inferred_tracktype` (2783) are merged into `estimated`, for coherence with the other three fields (the distinction stays in `data/clean/` and in Phase 1).
+- All four have the same meaning: `tag` = value declared in OSM; `estimated` = value computed or inferred by us.
+
+**Removed (13 distinct fields, 39 columns in the files):** `name_source`, `name_osm`, `source_dataset`, `province_rule`, `centre_source` (trace of how the entity was built, no CQ); `ele_source`, `ascent_source`, `descent_source`, `max_incline_source` (`tag` or `dem`: both are measures; `max_incline_source` is always `dem`); `roundtrip_source`, `via_ferrata_scale_source` (do not change how CQ15, CQ14 are read); `food_service_source` (`category` 2957, `tag` 166, `duplicate_food_drink` 41: the category is the definition, not an estimate); `has_shelter_source` (`tag` 1717, `pending_bus_shelter` 41: only 41 cases, no CQ). They stay in `data/clean/` and in the Phase 1 documents.
+
+**Option C rejected** (keep in the data outside the vocabulary): against the filtering rule of L6.
+
+**Phase 1 is not changed.** `derive_routes.py` and the Phase 1 documents keep `paved_tagged_pct`, `surface_source` and the other fields as built; the threshold and the merge of the values are applied in Phase 2, by `rename_fields.py` (action `derive` and value map `surfaceSource`). In the report these are Phase 2 choices: "we thought about this and decided these changes for these reasons".
+
+**Applied 2026-12-22:**
+- `field_mapping.csv`: the 43 `pending-D4` rows are now 3 `rename`, 1 `derive` (`paved_tagged_pct` -> `pavedSurfaceSource`) and 39 `drop` (no more `pending-D4`).
+- `rename_fields.py`: action `derive`, value map of `surfaceSource`; still idempotent. `schema_report.py`: descriptions of the 4 fields.
+- **Check:** all values of the other fields compared with a copy made before the change: 0 differences; entities per file unchanged; distinct fields in `data/entities/` **83 -> 70**; `SCHEMA.md` regenerated, "fields without a description: none".
+- The full pipeline was **not rerun** (see L7).
+- Not yet applied: `PHASE2DOCS.tex` (table of the data properties 57 -> 61, Data Layer 83 -> 70 fields, the row "value and its source" of the missing values table in the recap, evaluation table 57 -> 61), and the ids `THW-xx` of the 4 terms.
+
 ## Open decisions (2026-12-15)
 
-### D4. The 16 provenance fields (on hold, 2026-12-15)
-These fields do not describe the hike: they say **where a value comes from**. Example (route *Mesotrekking*, `relation/144769`): `duration_forward_min` = 1174 with `duration_forward_source` = `estimated` (computed by our formula, not written in OSM); `ele_max_m` = 2072 with `ele_source` = `dem` (from the elevation model); a name not in OSM has `name_source` = `generated`. The 16: `name_source`, `name_osm`, `source_dataset`, `province_rule`, `centre_source`, `ele_source`, `ascent_source`, `descent_source`, `max_incline_source`, `duration_forward_source`, `duration_backward_source`, `surface_source`, `roundtrip_source`, `has_shelter_source`, `food_service_source`, `via_ferrata_scale_source`.
-
-| Option | What happens | For | Against |
-|---|---|---|---|
-| **A (proposed)** | the 12 that qualify a value become terms of the vocabulary (e.g. `elevationSource`), together with `paved_tagged_pct`; the 4 that only trace the OSM object (`name_osm`, `source_dataset`, `province_rule`, `centre_source`) are removed | in the graph one can tell an estimated duration (462 routes) from a declared one (1135); consistent with the missing values table ("value and its source") | +13 terms to define and gloss |
-| B | all removed from `data/entities/` | simpler vocabulary | the graph no longer says what is estimated or inferred; the missing values table of the recap must be rewritten |
-| C | kept in the data, not terms of the vocabulary | no new terms | data that the vocabulary does not define, against the filtering rule of the phase |
+### D4. The 16 provenance fields (closed: see L11)
+Options considered: A keep the 12 that qualify a value (+ `paved_tagged_pct`); B remove all; C keep in the data but not in the vocabulary. Closed with a selective variant of A: L11.
 
 ### D5. The 12 reference fields (closed: see L8)
 These fields are the lists of ids that link one entity to another; in the graph they become **relations** (object properties). Example: a route has `segment_ids` = `["way/1095387671", "way/40484478", ...]`, which becomes the relation `hasSegment` (Route -> Segment). Proposed mapping:
@@ -123,8 +154,8 @@ The real choice: the trailheads have links to car parks (729 of 1043 trailheads)
 
 **Proposal of the team on `nearTo` and `passesBy` (2026-12-15), to be confirmed.** The rule is by the **subject** of the relation: when the subject is a **route** (a line), `passesBy`: Route -> Landmark, Facility, Hospitality (any point of the route goes by a POI); when the subject is a **point** (a trailhead), `nearTo`: Trailhead -> Transport, Facility (car park), Hospitality (hut). This is what the chapter already says for `passesBy`; the only change is the range of `nearTo`, which grows from Transport to Transport, Facility and Hospitality. In Phase 1 the CQ4 and CQ5 used `nearTo` Route -> Hospitality: with this rule they use `passesBy` (the evaluation table of the chapter records it). The domain of `nearTo` stays Trailhead: nothing in the data links two other POIs, and no CQ needs it. The proximity distances (what "passes by" means for a landmark, a facility, a hospitality place) are to be defined in Entity Definition. Not applied yet to `PHASE2DOCS.tex` (the bullet on `near`, the row of `nearTo` in the object property table, the row of the evaluation table). Data today: 1918 of the 5556 car parks and 193 huts are linked to at least one trailhead (`parking_ids`, `hut_ids`); without a relation the 5556 car parks would have only `locatedIn`.
 
-### D7. Project identifiers (open, put on hold by the team)
-Format of the project ids: `THW-ET-01` (example in the text) vs `THW-01` (table of the etypes), and whether the properties get a numeric id or the IRI of the namespace is enough (e.g. `thw:caiScale`). Options: A `THW-ET-xx` for the etypes and the IRI for the properties; B `THW-xx` for everything (about 62 ids); C `THW-ET/OP/DP-xx`. To be decided with the alignment.
+### D7. Project identifiers (closed: see L9)
+Options considered: A `THW-ET-xx` for the etypes and the IRI for the properties; B `THW-xx` for everything; C `THW-ET/OP/DP-xx`. B chosen (L9).
 
 ## Report (`PHASE2DOCS.tex`)
 

@@ -162,7 +162,7 @@ import re
 MAPPING = HERE.parent.parent / "Phase 2 - Language Definition" / "field_mapping.csv"
 RENAMED, FIELDMAP = {}, {}
 for r in csv.DictReader(open(MAPPING, encoding="utf-8", newline="")):
-    FIELDMAP.setdefault(r["file"], {})[r["old_name"]] = r["new_name"] if r["action"] == "rename" else r["old_name"]
+    FIELDMAP.setdefault(r["file"], {})[r["old_name"]] = r["new_name"] if r["action"] in ("rename", "derive") else r["old_name"]
     if r["action"] == "rename":
         RENAMED[r["old_name"]] = r["new_name"]
 
@@ -173,6 +173,13 @@ def _text(t):
 
 COMMON = {RENAMED.get(k, k): _text(v) for k, v in COMMON.items()}
 DOCS = {f: {FIELDMAP.get(f, {}).get(k, k): _text(v) for k, v in d.items()} for f, d in DOCS.items()}
+# provenance fields kept in Phase 2 (decision D4, L11): values simplified to `tag` / `estimated`
+DOCS["routes"].update({
+    "forwardDurationSource": "`tag` (declared in OSM) or `estimated` (our formula, D10 in Phase 1 `decisions.md`)",
+    "backwardDurationSource": "`tag` or `estimated`",
+    "pavedSurfaceSource": "`tag` if the surface of the whole route is written in OSM (`pavedTaggedPct` was 100), else `estimated` (D4, L11 in Phase 2 `decisions.md`)",
+})
+DOCS["segments"]["surfaceSource"] = "`tag` (surface written in OSM) or `estimated` (inferred from the highway type or the tracktype)"
 REFERENCES = [tuple(re.sub(r"\b([a-z]+_[a-z_0-9]+)\b", lambda m: RENAMED.get(m.group(1), m.group(1)), x) for x in ref) for ref in REFERENCES]
 
 GEOMETRY = {
@@ -209,7 +216,7 @@ lines = ["# Entity files — schema", "",
          "`cleaning/run_all.py`). One file per entity type of `Phase 1 - Purpose Definition/ER-model.md`. "
          "OSM data © OpenStreetMap contributors, ODbL.", "",
          "The field names are the camelCase terms of the vocabulary of Language Definition (Phase 2); the fields that no term defines were removed. "
-         "Mapping old name → new name → action: `Phase 2 - Language Definition/field_mapping.csv`. The provenance fields (`*_source`, ...) keep their name until decision D4.", "",
+         "Mapping old name → new name → action: `Phase 2 - Language Definition/field_mapping.csv`. Of the provenance fields only four are kept (`forwardDurationSource`, `backwardDurationSource`, `pavedSurfaceSource`, `surfaceSource`, values `tag` / `estimated`): decision D4, L11.", "",
          "Every row of a file has the same fields in the same order; `null` = not applicable or not known "
          "(an inferred or estimated value is declared by a `*_source` field or by the description of the field). The derived Route "
          "attributes follow the rules D7-D11 of `Phase 1 - Purpose Definition/decisions.md` (`derive_routes.py`, check in "

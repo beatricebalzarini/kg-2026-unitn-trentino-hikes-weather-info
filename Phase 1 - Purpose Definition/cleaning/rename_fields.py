@@ -1,12 +1,16 @@
 """Language Definition (Phase 2): filter and rename the fields of data/entities/ so that they match the vocabulary.
 
 Reads the mapping `Phase 2 - Language Definition/field_mapping.csv` (the only source of truth: one row per file and
-field, with the action `keep`, `rename`, `drop` or `pending-D4`, see `Phase 2 - Language Definition/decisions.md`
-L6, L7, D5) and rewrites every entity file:
+field, with the action `keep`, `rename`, `drop` or `derive`, see `Phase 2 - Language Definition/decisions.md`
+L6, L7, L8, L11) and rewrites every entity file:
   - `drop`: the field is removed from the entity file (it stays in `data/clean/`);
   - `rename`: the field gets the camelCase name of the vocabulary; the keys `lat`/`lon` inside the objects
     `start` / `end` of the routes are renamed too;
-  - `keep`, `pending-D4`: unchanged (the provenance fields keep their name until decision D4).
+  - `derive` (decision D4, L11): `routes.paved_tagged_pct` becomes `pavedSurfaceSource`: `tag` if 100 (the whole
+    surface of the route is written in OSM), else `estimated`; `null` where `pavedSurfacePct` is `null`;
+  - `keep`: unchanged.
+The values of `segments.surface_source` are simplified in the same step: `inferred_highway` and
+`inferred_tracktype` become `estimated` (the field is renamed `surfaceSource`, values `tag` / `estimated`).
 The order of the fields does not change. The script can be run again: a field already renamed or dropped is skipped.
 
 It must be the LAST step that touches data/entities/ (run_all.py runs it after build_weather.py and before
@@ -22,6 +26,14 @@ ENT = HERE.parent / "data" / "entities"
 MAPPING = HERE.parent.parent / "Phase 2 - Language Definition" / "field_mapping.csv"
 NESTED = {"lat": "latitude", "lon": "longitude"}      # inside the objects start / end of the routes
 NESTED_FIELDS = ("start", "end")
+SURFACE_VALUES = {"inferred_highway": "estimated", "inferred_tracktype": "estimated"}   # D4, L11
+
+
+def derive_paved_source(row, v):
+    """paved_tagged_pct -> pavedSurfaceSource: `tag` only if the whole surface of the route is tagged (threshold 100)."""
+    if row.get("pavedSurfacePct", row.get("paved_pct")) is None or v is None:
+        return None
+    return "tag" if v >= 100 else "estimated"
 
 
 def load_mapping():
@@ -40,7 +52,11 @@ def convert(row, mapping):
             continue
         if k in NESTED_FIELDS and isinstance(v, dict):
             v = {NESTED.get(a, a): b for a, b in v.items()}
-        out[new if action == "rename" else k] = v
+        if action == "derive":
+            v = derive_paved_source(row, v)
+        elif new == "surfaceSource":
+            v = SURFACE_VALUES.get(v, v)
+        out[new if action in ("rename", "derive") else k] = v
     return out
 
 

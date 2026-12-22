@@ -2,2325 +2,1661 @@
  {
   "id": "022001",
   "name": "Ala",
-  "name_source": "name",
-  "name_osm": "Ala",
   "osmId": "relation/45795",
   "provinceId": "022",
   "postalCode": "38061",
   "latitude": 45.7579008,
   "longitude": 11.0018179,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q243644",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q243644"
  },
  {
   "id": "022002",
   "name": "Albiano",
-  "name_source": "name",
-  "name_osm": "Albiano",
   "osmId": "relation/46902",
   "provinceId": "022",
   "postalCode": "38041",
   "latitude": 46.144906,
   "longitude": 11.193479,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q243678",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q243678"
  },
  {
   "id": "022003",
   "name": "Aldeno",
-  "name_source": "name",
-  "name_osm": "Aldeno",
   "osmId": "relation/46620",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.9767795,
   "longitude": 11.0908573,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q243711",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q243711"
  },
  {
   "id": "022005",
   "name": "Andalo",
-  "name_source": "name",
-  "name_osm": "Andalo",
   "osmId": "relation/46918",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.1661363,
   "longitude": 11.003402,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q243857",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q243857"
  },
  {
   "id": "022006",
   "name": "Arco",
-  "name_source": "name",
-  "name_osm": "Arco",
   "osmId": "relation/46423",
   "provinceId": "022",
   "postalCode": "38062",
   "latitude": 45.9181327,
   "longitude": 10.8860953,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q138473",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q138473"
  },
  {
   "id": "022007",
   "name": "Avio",
-  "name_source": "name",
-  "name_osm": "Avio",
   "osmId": "relation/45755",
   "provinceId": "022",
   "postalCode": "38063",
   "latitude": 45.733793,
   "longitude": 10.937181,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q243944",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q243944"
  },
  {
   "id": "022009",
   "name": "Baselga di Piné",
-  "name_source": "name",
-  "name_osm": "Baselga di Piné",
   "osmId": "relation/46869",
   "provinceId": "022",
   "postalCode": "38042",
   "latitude": 46.133108,
   "longitude": 11.2460028,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q244005",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q244005"
  },
  {
   "id": "022011",
   "name": "Bedollo",
-  "name_source": "name",
-  "name_osm": "Bedollo",
   "osmId": "relation/46917",
   "provinceId": "022",
   "postalCode": "38043",
   "latitude": 46.1676984,
   "longitude": 11.3015887,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q244037",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q244037"
  },
  {
   "id": "022013",
   "name": "Besenello",
-  "name_source": "name",
-  "name_osm": "Besenello",
   "osmId": "relation/46570",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.9419216,
   "longitude": 11.1095435,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q244085",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q244085"
  },
  {
   "id": "022015",
   "name": "Bieno",
-  "name_source": "name",
-  "name_osm": "Bieno",
   "osmId": "relation/46900",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0806791,
   "longitude": 11.5540415,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q244141",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q244141"
  },
  {
   "id": "022017",
   "name": "Bleggio Superiore",
-  "name_source": "name",
-  "name_osm": "Bleggio Superiore",
   "osmId": "relation/46628",
   "provinceId": "022",
   "postalCode": "38071",
   "latitude": 46.0252962,
   "longitude": 10.8388732,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q244220",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q244220"
  },
  {
   "id": "022018",
   "name": "Bocenago",
-  "name_source": "name",
-  "name_osm": "Bocenago",
   "osmId": "relation/46873",
   "provinceId": "022",
   "postalCode": "38080",
   "latitude": 46.1191034,
   "longitude": 10.7588619,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q244235",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q244235"
  },
  {
   "id": "022021",
   "name": "Bondone",
-  "name_source": "name",
-  "name_osm": "Bondone",
   "osmId": "relation/46166",
   "provinceId": "022",
   "postalCode": "38080",
   "latitude": 45.8062305,
   "longitude": 10.5515367,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q246478",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q246478"
  },
  {
   "id": "022022",
   "name": "Borgo Valsugana",
-  "name_source": "name",
-  "name_osm": "Borgo Valsugana",
   "osmId": "relation/46701",
   "provinceId": "022",
   "postalCode": "38051",
   "latitude": 46.0533463,
   "longitude": 11.4566004,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q246524",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q246524"
  },
  {
   "id": "022025",
   "name": "Brentonico",
-  "name_source": "name",
-  "name_osm": "Brentonico",
   "osmId": "relation/46105",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.8187739,
   "longitude": 10.9560131,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q246705",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q246705"
  },
  {
   "id": "022026",
   "name": "Bresimo",
-  "name_source": "name",
-  "name_osm": "Bresimo",
   "osmId": "relation/47179",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.4118147,
   "longitude": 10.9708987,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q246777",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q246777"
  },
  {
   "id": "022029",
   "name": "Caderzone Terme",
-  "name_source": "name",
-  "name_osm": "Caderzone Terme",
   "osmId": "relation/46909",
   "provinceId": "022",
   "postalCode": "38080",
   "latitude": 46.130202,
   "longitude": 10.75747,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q256818",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q256818"
  },
  {
   "id": "022032",
   "name": "Calceranica al Lago",
-  "name_source": "name",
-  "name_osm": "Calceranica al Lago",
   "osmId": "relation/46667",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.004241,
   "longitude": 11.242883,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q257081",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q257081"
  },
  {
   "id": "022033",
   "name": "Caldes",
-  "name_source": "name",
-  "name_osm": "Caldes",
   "osmId": "relation/47144",
   "provinceId": "022",
   "postalCode": "38022",
   "latitude": 46.365389,
   "longitude": 10.9425799,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q257221",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q257221"
  },
  {
   "id": "022034",
   "name": "Caldonazzo",
-  "name_source": "name",
-  "name_osm": "Caldonazzo",
   "osmId": "relation/46598",
   "provinceId": "022",
   "postalCode": "38052",
   "latitude": 45.9915227,
   "longitude": 11.2621326,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q257357",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q257357"
  },
  {
   "id": "022035",
   "name": "Calliano",
-  "name_source": "name",
-  "name_osm": "Calliano",
   "osmId": "relation/303945",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.9342109,
   "longitude": 11.0943149,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q257694",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q257694"
  },
  {
   "id": "022036",
   "name": "Campitello di Fassa",
-  "name_source": "name",
-  "name_osm": "Campitello di Fassa",
   "osmId": "relation/47229",
   "provinceId": "022",
   "postalCode": "38031",
   "latitude": 46.4761678,
   "longitude": 11.7415253,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q257783",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q257783"
  },
  {
   "id": "022037",
   "name": "Campodenno",
-  "name_source": "name",
-  "name_osm": "Campodenno",
   "osmId": "relation/47036",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.2578266,
   "longitude": 11.0331998,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q257880",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q257880"
  },
  {
   "id": "022038",
   "name": "Canal San Bovo",
-  "name_source": "name",
-  "name_osm": "Canal San Bovo",
   "osmId": "relation/46871",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.154846,
   "longitude": 11.7329554,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q257947",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q257947"
  },
  {
   "id": "022039",
   "name": "Canazei",
-  "name_source": "name",
-  "name_osm": "Canazei",
   "osmId": "relation/47202",
   "provinceId": "022",
   "postalCode": "38032",
   "latitude": 46.4768809,
   "longitude": 11.7710748,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q258031",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q258031"
  },
  {
   "id": "022040",
   "name": "Capriana",
-  "name_source": "name",
-  "name_osm": "Capriana",
   "osmId": "relation/47064",
   "provinceId": "022",
   "postalCode": "38030",
   "latitude": 46.2624689,
   "longitude": 11.3379292,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q258135",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q258135"
  },
  {
   "id": "022042",
   "name": "Carisolo",
-  "name_source": "name",
-  "name_osm": "Carisolo",
   "osmId": "relation/46972",
   "provinceId": "022",
   "postalCode": "38080",
   "latitude": 46.1687756,
   "longitude": 10.7591591,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q260905",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q260905"
  },
  {
   "id": "022043",
   "name": "Carzano",
-  "name_source": "name",
-  "name_osm": "Carzano",
   "osmId": "relation/46805",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0703249,
   "longitude": 11.4933434,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q264716",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q264716"
  },
  {
   "id": "022045",
   "name": "Castel Condino",
-  "name_source": "name",
-  "name_osm": "Castel Condino",
   "osmId": "relation/46496",
   "provinceId": "022",
   "postalCode": "38082",
   "latitude": 45.914395,
   "longitude": 10.60277,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q264747",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q264747"
  },
  {
   "id": "022047",
   "name": "Castello-Molina di Fiemme",
-  "name_source": "name",
-  "name_osm": "Castello-Molina di Fiemme",
   "osmId": "relation/46995",
   "provinceId": "022",
   "postalCode": "38030",
   "latitude": 46.2811245,
   "longitude": 11.4351252,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q177170",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q177170"
  },
  {
   "id": "022048",
   "name": "Castello Tesino",
-  "name_source": "name",
-  "name_osm": "Castello Tesino",
   "osmId": "relation/46727",
   "provinceId": "022",
   "postalCode": "38053",
   "latitude": 46.0641754,
   "longitude": 11.6321708,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q264885",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q264885"
  },
  {
   "id": "022049",
   "name": "Castelnuovo",
-  "name_source": "name",
-  "name_osm": "Castelnuovo",
   "osmId": "relation/46713",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0528587,
   "longitude": 11.4932817,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q265003",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q265003"
  },
  {
   "id": "022050",
   "name": "Cavalese",
-  "name_source": "name",
-  "name_osm": "Cavalese",
   "osmId": "relation/47014",
   "provinceId": "022",
   "postalCode": "38033",
   "latitude": 46.291187,
   "longitude": 11.4604681,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q265227",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q265227"
  },
  {
   "id": "022051",
   "name": "Cavareno",
-  "name_source": "name",
-  "name_osm": "Cavareno",
   "osmId": "relation/47183",
   "provinceId": "022",
   "postalCode": "38011",
   "latitude": 46.408412,
   "longitude": 11.138073,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q265097",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q265097"
  },
  {
   "id": "022052",
   "name": "Cavedago",
-  "name_source": "name",
-  "name_osm": "Cavedago",
   "osmId": "relation/46983",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.1846982,
   "longitude": 11.0314163,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q265159",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q265159"
  },
  {
   "id": "022053",
   "name": "Cavedine",
-  "name_source": "name",
-  "name_osm": "Cavedine",
   "osmId": "relation/46646",
   "provinceId": "022",
   "postalCode": "38073",
   "latitude": 45.9952,
   "longitude": 10.973577,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q265651",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q265651"
  },
  {
   "id": "022054",
   "name": "Cavizzana",
-  "name_source": "name",
-  "name_osm": "Cavizzana",
   "osmId": "relation/47156",
   "provinceId": "022",
   "postalCode": "38022",
   "latitude": 46.3675013,
   "longitude": 10.957923,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q266420",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q266420"
  },
  {
   "id": "022058",
   "name": "Cimone",
-  "name_source": "name",
-  "name_osm": "Cimone",
   "osmId": "relation/46619",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.9785328,
   "longitude": 11.0698033,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q267843",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q267843"
  },
  {
   "id": "022059",
   "name": "Cinte Tesino",
-  "name_source": "name",
-  "name_osm": "Cinte Tesino",
   "osmId": "relation/46753",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.056768,
   "longitude": 11.6148685,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q268071",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q268071"
  },
  {
   "id": "022060",
   "name": "Cis",
-  "name_source": "name",
-  "name_osm": "Cis",
   "osmId": "relation/47177",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.399187,
   "longitude": 11.0029605,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q268240",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q268240"
  },
  {
   "id": "022061",
   "name": "Civezzano",
-  "name_source": "name",
-  "name_osm": "Civezzano",
   "osmId": "relation/46877",
   "provinceId": "022",
   "postalCode": "38045",
   "latitude": 46.089367,
   "longitude": 11.180026,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q268345",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q268345"
  },
  {
   "id": "022062",
   "name": "Cles",
-  "name_source": "name",
-  "name_osm": "Cles",
   "osmId": "relation/47105",
   "provinceId": "022",
   "postalCode": "38023",
   "latitude": 46.3652616,
   "longitude": 11.0332447,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q268459",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q268459"
  },
  {
   "id": "022064",
   "name": "Commezzadura",
-  "name_source": "name",
-  "name_osm": "Commezzadura",
   "osmId": "relation/47088",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.3220056,
   "longitude": 10.8395473,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q269023",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q269023"
  },
  {
   "id": "022068",
   "name": "Croviana",
-  "name_source": "name",
-  "name_osm": "Croviana",
   "osmId": "relation/47123",
   "provinceId": "022",
   "postalCode": "38027",
   "latitude": 46.3447786,
   "longitude": 10.9034227,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q269923",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q269923"
  },
  {
   "id": "022071",
   "name": "Dambel",
-  "name_source": "name",
-  "name_osm": "Dambel",
   "osmId": "relation/47176",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.404712,
   "longitude": 11.093072,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q124417",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q124417"
  },
  {
   "id": "022074",
   "name": "Denno",
-  "name_source": "name",
-  "name_osm": "Denno",
   "osmId": "relation/47081",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.275008,
   "longitude": 11.049074,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q270602",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q270602"
  },
  {
   "id": "022078",
   "name": "Drena",
-  "name_source": "name",
-  "name_osm": "Drena",
   "osmId": "relation/46565",
   "provinceId": "022",
   "postalCode": "38074",
   "latitude": 45.969299,
   "longitude": 10.944477,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q271150",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q271150"
  },
  {
   "id": "022079",
   "name": "Dro",
-  "name_source": "name",
-  "name_osm": "Dro",
   "osmId": "relation/46645",
   "provinceId": "022",
   "postalCode": "38074",
   "latitude": 45.961471,
   "longitude": 10.9111105,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q286424",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q286424"
  },
  {
   "id": "022081",
   "name": "Fai della Paganella",
-  "name_source": "name",
-  "name_osm": "Fai della Paganella",
   "osmId": "relation/46925",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.1793313,
   "longitude": 11.0689304,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q286597",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q286597"
  },
  {
   "id": "022083",
   "name": "Fiavé",
-  "name_source": "name",
-  "name_osm": "Fiavé",
   "osmId": "relation/46611",
   "provinceId": "022",
   "postalCode": "38075",
   "latitude": 46.0045798,
   "longitude": 10.8420518,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q286808",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q286808"
  },
  {
   "id": "022085",
   "name": "Fierozzo - Vlarotz",
-  "name_source": "name",
-  "name_osm": "Fierozzo - Vlarotz",
   "osmId": "relation/46861",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.1122415,
   "longitude": 11.3189022,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q286931",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q286931"
  },
  {
   "id": "022087",
   "name": "Folgaria",
-  "name_source": "name",
-  "name_osm": "Folgaria",
   "osmId": "relation/46399",
   "provinceId": "022",
   "postalCode": "38064",
   "latitude": 45.9149727,
   "longitude": 11.173015,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q287093",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q287093"
  },
  {
   "id": "022089",
   "name": "Fornace",
-  "name_source": "name",
-  "name_osm": "Fornace",
   "osmId": "relation/46879",
   "provinceId": "022",
   "postalCode": "38040",
   "latitude": 46.1181956,
   "longitude": 11.2065014,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q288151",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q288151"
  },
  {
   "id": "022090",
   "name": "Frassilongo - Garait",
-  "name_source": "name",
-  "name_osm": "Frassilongo - Garait",
   "osmId": "relation/46800",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0840576,
   "longitude": 11.291395,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q288314",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q288314"
  },
  {
   "id": "022091",
   "name": "Garniga Terme",
-  "name_source": "name",
-  "name_osm": "Garniga Terme",
   "osmId": "relation/46681",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 46.0026491,
   "longitude": 11.0870545,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q288262",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q288262"
  },
  {
   "id": "022092",
   "name": "Giovo",
-  "name_source": "name",
-  "name_osm": "Giovo",
   "osmId": "relation/46939",
   "provinceId": "022",
   "postalCode": "38030",
   "latitude": 46.1563433,
   "longitude": 11.1525627,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q288775",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q288775"
  },
  {
   "id": "022093",
   "name": "Giustino",
-  "name_source": "name",
-  "name_osm": "Giustino",
   "osmId": "relation/46924",
   "provinceId": "022",
   "postalCode": "38086",
   "latitude": 46.1484401,
   "longitude": 10.7694794,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q289675",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q289675"
  },
  {
   "id": "022095",
   "name": "Grigno",
-  "name_source": "name",
-  "name_osm": "Grigno",
   "osmId": "relation/46625",
   "provinceId": "022",
   "postalCode": "38055",
   "latitude": 46.0170354,
   "longitude": 11.6359415,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q290077",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q290077"
  },
  {
   "id": "022097",
   "name": "Imer",
-  "name_source": "name",
-  "name_osm": "Imer",
   "osmId": "relation/46876",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.1510601,
   "longitude": 11.7963031,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q290510",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q290510"
  },
  {
   "id": "022098",
   "name": "Isera",
-  "name_source": "name",
-  "name_osm": "Isera",
   "osmId": "relation/46447",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.8852695,
   "longitude": 11.0093106,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q290754",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q290754"
  },
  {
   "id": "022102",
   "name": "Lavarone",
-  "name_source": "name",
-  "name_osm": "Lavarone",
   "osmId": "relation/46505",
   "provinceId": "022",
   "postalCode": "38046",
   "latitude": 45.9397228,
   "longitude": 11.2691526,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q247734",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q247734"
  },
  {
   "id": "022103",
   "name": "Lavis",
-  "name_source": "name",
-  "name_osm": "Lavis",
   "osmId": "relation/46912",
   "provinceId": "022",
   "postalCode": "38015",
   "latitude": 46.1397416,
   "longitude": 11.1102267,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q291902",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q291902"
  },
  {
   "id": "022104",
   "name": "Levico Terme",
-  "name_source": "name",
-  "name_osm": "Levico Terme",
   "osmId": "relation/46583",
   "provinceId": "022",
   "postalCode": "38056",
   "latitude": 46.0091259,
   "longitude": 11.3017774,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q294678",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q294678"
  },
  {
   "id": "022106",
   "name": "Livo",
-  "name_source": "name",
-  "name_osm": "Livo",
   "osmId": "relation/300905",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.404711,
   "longitude": 11.019271,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q294810",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q294810"
  },
  {
   "id": "022108",
   "name": "Lona-Lases",
-  "name_source": "name",
-  "name_osm": "Lona-Lases",
   "osmId": "relation/46922",
   "provinceId": "022",
   "postalCode": "38040",
   "latitude": 46.144206,
   "longitude": 11.21958,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q200925",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q200925"
  },
  {
   "id": "022109",
   "name": "Lusérn - Luserna",
-  "name_source": "name",
-  "name_osm": "Lusérn - Luserna",
   "osmId": "relation/46530",
   "provinceId": "022",
   "postalCode": "38040",
   "latitude": 45.921417,
   "longitude": 11.3245207,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q120272",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q120272"
  },
  {
   "id": "022110",
   "name": "Malé",
-  "name_source": "name",
-  "name_osm": "Malé",
   "osmId": "relation/47133",
   "provinceId": "022",
   "postalCode": "38027",
   "latitude": 46.3516068,
   "longitude": 10.9128757,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q295126",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q295126"
  },
  {
   "id": "022112",
   "name": "Massimeno",
-  "name_source": "name",
-  "name_osm": "Massimeno",
   "osmId": "relation/46903",
   "provinceId": "022",
   "postalCode": "38086",
   "latitude": 46.1417556,
   "longitude": 10.773134,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q3498",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q3498"
  },
  {
   "id": "022113",
   "name": "Mazzin",
-  "name_source": "name",
-  "name_osm": "Mazzin",
   "osmId": "relation/47217",
   "provinceId": "022",
   "postalCode": "38030",
   "latitude": 46.4698782,
   "longitude": 11.7273247,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q295297",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q295297"
  },
  {
   "id": "022114",
   "name": "Mezzana",
-  "name_source": "name",
-  "name_osm": "Mezzana",
   "osmId": "relation/47086",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.3173162,
   "longitude": 10.8010074,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q295374",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q295374"
  },
  {
   "id": "022115",
   "name": "Mezzano",
-  "name_source": "name",
-  "name_osm": "Mezzano",
   "osmId": "relation/46881",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.154712,
   "longitude": 11.807993,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q295486",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q295486"
  },
  {
   "id": "022116",
   "name": "Mezzocorona",
-  "name_source": "name",
-  "name_osm": "Mezzocorona",
   "osmId": "relation/47018",
   "provinceId": "022",
   "postalCode": "38016",
   "latitude": 46.2154357,
   "longitude": 11.1207858,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q295562",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q295562"
  },
  {
   "id": "022117",
   "name": "Mezzolombardo",
-  "name_source": "name",
-  "name_osm": "Mezzolombardo",
   "osmId": "relation/46989",
   "provinceId": "022",
   "postalCode": "38017",
   "latitude": 46.2120936,
   "longitude": 11.0935086,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q295602",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q295602"
  },
  {
   "id": "022118",
   "name": "Moena",
-  "name_source": "name",
-  "name_osm": "Moena",
   "osmId": "relation/47136",
   "provinceId": "022",
   "postalCode": "38035",
   "latitude": 46.3769434,
   "longitude": 11.6592663,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q60050",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q60050"
  },
  {
   "id": "022120",
   "name": "Molveno",
-  "name_source": "name",
-  "name_osm": "Molveno",
   "osmId": "relation/46911",
   "provinceId": "022",
   "postalCode": "38018",
   "latitude": 46.1423294,
   "longitude": 10.9637861,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q295782",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q295782"
  },
  {
   "id": "022123",
   "name": "Mori",
-  "name_source": "name",
-  "name_osm": "Mori",
   "osmId": "relation/46259",
   "provinceId": "022",
   "postalCode": "38065",
   "latitude": 45.856413,
   "longitude": 10.951497,
-  "centre_source": "polygon_centroid",
-  "wikidataId": "Q296217",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q296217"
  },
  {
   "id": "022124",
   "name": "Nago-Torbole",
-  "name_source": "name",
-  "name_osm": "Nago-Torbole",
   "osmId": "relation/46250",
   "provinceId": "022",
   "postalCode": "38069",
   "latitude": 45.8693034,
   "longitude": 10.876398,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q296262",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q296262"
  },
  {
   "id": "022127",
   "name": "Nogaredo",
-  "name_source": "name",
-  "name_osm": "Nogaredo",
   "osmId": "relation/46473",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.9120887,
   "longitude": 11.0230464,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q175406",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q175406"
  },
  {
   "id": "022128",
   "name": "Nomi",
-  "name_source": "name",
-  "name_osm": "Nomi",
   "osmId": "relation/46529",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.928599,
   "longitude": 11.071881,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q296869",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q296869"
  },
  {
   "id": "022129",
   "name": "Novaledo",
-  "name_source": "name",
-  "name_osm": "Novaledo",
   "osmId": "relation/46720",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0228177,
   "longitude": 11.3664341,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q296977",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q296977"
  },
  {
   "id": "022130",
   "name": "Ospedaletto",
-  "name_source": "name",
-  "name_osm": "Ospedaletto",
   "osmId": "relation/46709",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0435692,
   "longitude": 11.5529585,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q296995",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q296995"
  },
  {
   "id": "022131",
   "name": "Ossana",
-  "name_source": "name",
-  "name_osm": "Ossana",
   "osmId": "relation/47056",
   "provinceId": "022",
   "postalCode": "38026",
   "latitude": 46.3064533,
   "longitude": 10.7377007,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q297133",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q297133"
  },
  {
   "id": "022133",
   "name": "Palù del Fersina - Palai en Bersntol",
-  "name_source": "name",
-  "name_osm": "Palù del Fersina - Palai en Bersntol",
   "osmId": "relation/46899",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.1296038,
   "longitude": 11.3524912,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q297290",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q297290"
  },
  {
   "id": "022134",
   "name": "Panchià",
-  "name_source": "name",
-  "name_osm": "Panchià",
   "osmId": "relation/47044",
   "provinceId": "022",
   "postalCode": "38030",
   "latitude": 46.2856525,
   "longitude": 11.5425874,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q297577",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q297577"
  },
  {
   "id": "022135",
   "name": "Ronzo-Chienis",
-  "name_source": "name",
-  "name_osm": "Ronzo-Chienis",
   "osmId": "relation/46449",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.8897478,
   "longitude": 10.9502051,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q301043",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q301043"
  },
  {
   "id": "022136",
   "name": "Peio",
-  "name_source": "name",
-  "name_osm": "Peio",
   "osmId": "relation/47104",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.3532179,
   "longitude": 10.6920678,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q297851",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q297851"
  },
  {
   "id": "022137",
   "name": "Pellizzano",
-  "name_source": "name",
-  "name_osm": "Pellizzano",
   "osmId": "relation/47076",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.309824,
   "longitude": 10.7604512,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q144801",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q144801"
  },
  {
   "id": "022138",
   "name": "Pelugo",
-  "name_source": "name",
-  "name_osm": "Pelugo",
   "osmId": "relation/46837",
   "provinceId": "022",
   "postalCode": "38079",
   "latitude": 46.0885,
   "longitude": 10.72387,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q298248",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q298248"
  },
  {
   "id": "022139",
   "name": "Pergine Valsugana",
-  "name_source": "name",
-  "name_osm": "Pergine Valsugana",
   "osmId": "relation/46718",
   "provinceId": "022",
   "postalCode": "38057",
   "latitude": 46.0605291,
   "longitude": 11.2406747,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q298424",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q298424"
  },
  {
   "id": "022142",
   "name": "Pieve Tesino",
-  "name_source": "name",
-  "name_osm": "Pieve Tesino",
   "osmId": "relation/46811",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0693085,
   "longitude": 11.608091,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q298712",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q298712"
  },
  {
   "id": "022143",
   "name": "Pinzolo",
-  "name_source": "name",
-  "name_osm": "Pinzolo",
   "osmId": "relation/46962",
   "provinceId": "022",
   "postalCode": "38086",
   "latitude": 46.1617322,
   "longitude": 10.7650043,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q299141",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q299141"
  },
  {
   "id": "022144",
   "name": "Pomarolo",
-  "name_source": "name",
-  "name_osm": "Pomarolo",
   "osmId": "relation/46499",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.928099,
   "longitude": 11.04308,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q299972",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q299972"
  },
  {
   "id": "022147",
   "name": "Predazzo",
-  "name_source": "name",
-  "name_osm": "Predazzo",
   "osmId": "relation/47073",
   "provinceId": "022",
   "postalCode": "38037",
   "latitude": 46.3123614,
   "longitude": 11.6026938,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q300010",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q300010"
  },
  {
   "id": "022150",
   "name": "Rabbi",
-  "name_source": "name",
-  "name_osm": "Rabbi",
   "osmId": "relation/47143",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.3998778,
   "longitude": 10.846975,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q300313",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q300313"
  },
  {
   "id": "022153",
   "name": "Riva del Garda",
-  "name_source": "name",
-  "name_osm": "Riva del Garda",
   "osmId": "relation/46276",
   "provinceId": "022",
   "postalCode": "38066",
   "latitude": 45.8847708,
   "longitude": 10.8396942,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q194136",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q194136"
  },
  {
   "id": "022155",
   "name": "Romeno",
-  "name_source": "name",
-  "name_osm": "Romeno",
   "osmId": "relation/47161",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.3939973,
   "longitude": 11.1202732,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q300957",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q300957"
  },
  {
   "id": "022156",
   "name": "Roncegno Terme",
-  "name_source": "name",
-  "name_osm": "Roncegno Terme",
   "osmId": "relation/46792",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0516232,
   "longitude": 11.4103025,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q300962",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q300962"
  },
  {
   "id": "022157",
   "name": "Ronchi Valsugana",
-  "name_source": "name",
-  "name_osm": "Ronchi Valsugana",
   "osmId": "relation/46817",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.068406,
   "longitude": 11.435186,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q300979",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q300979"
  },
  {
   "id": "022159",
   "name": "Ronzone",
-  "name_source": "name",
-  "name_osm": "Ronzone",
   "osmId": "relation/47196",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.423073,
   "longitude": 11.1488994,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q301067",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q301067"
  },
  {
   "id": "022160",
   "name": "Roveré della Luna",
-  "name_source": "name",
-  "name_osm": "Roveré della Luna",
   "osmId": "relation/47070",
   "provinceId": "022",
   "postalCode": "38030",
   "latitude": 46.2499881,
   "longitude": 11.1693479,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q301246",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q301246"
  },
  {
   "id": "022161",
   "name": "Rovereto",
-  "name_source": "name",
-  "name_osm": "Rovereto",
   "osmId": "relation/46260",
   "provinceId": "022",
   "postalCode": "38068",
   "latitude": 45.886548,
   "longitude": 11.0452369,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q279373",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q279373"
  },
  {
   "id": "022162",
   "name": "Ruffré-Mendola",
-  "name_source": "name",
-  "name_osm": "Ruffré-Mendola",
   "osmId": "relation/47190",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.414813,
   "longitude": 11.177774,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q301386",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q301386"
  },
  {
   "id": "022163",
   "name": "Rumo",
-  "name_source": "name",
-  "name_osm": "Rumo",
   "osmId": "relation/47201",
   "provinceId": "022",
   "postalCode": "38020",
   "latitude": 46.4426498,
   "longitude": 11.0165571,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q301492",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q301492"
  },
  {
   "id": "022164",
   "name": "Sagron Mis",
-  "name_source": "name",
-  "name_osm": "Sagron Mis",
   "osmId": "relation/46981",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.1946455,
   "longitude": 11.9430584,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q3505",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q3505"
  },
  {
   "id": "022165",
   "name": "Samone",
-  "name_source": "name",
-  "name_osm": "Samone",
   "osmId": "relation/45020",
   "provinceId": "022",
   "postalCode": "38059",
   "latitude": 46.081607,
   "longitude": 11.522588,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q301724",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q301724"
  },
  {
   "id": "022167",
   "name": "San Michele all'Adige",
-  "name_source": "name",
-  "name_osm": "San Michele all'Adige",
   "osmId": "relation/46990",
   "provinceId": "022",
   "postalCode": "38098",
   "latitude": 46.192907,
   "longitude": 11.133577,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q301866",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q301866"
  },
  {
   "id": "022168",
   "name": "Sant'Orsola Terme",
-  "name_source": "name",
-  "name_osm": "Sant'Orsola Terme",
   "osmId": "relation/46858",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.1081377,
   "longitude": 11.3027058,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q301950",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q301950"
  },
  {
   "id": "022169",
   "name": "Sanzeno",
-  "name_source": "name",
-  "name_osm": "Sanzeno",
   "osmId": "relation/47147",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.3743057,
   "longitude": 11.0686564,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q303226",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q303226"
  },
  {
   "id": "022170",
   "name": "Sarnonico",
-  "name_source": "name",
-  "name_osm": "Sarnonico",
   "osmId": "relation/47184",
   "provinceId": "022",
   "postalCode": "38011",
   "latitude": 46.4187281,
   "longitude": 11.1407924,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q303743",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q303743"
  },
  {
   "id": "022171",
   "name": "Scurelle",
-  "name_source": "name",
-  "name_osm": "Scurelle",
   "osmId": "relation/46802",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0644655,
   "longitude": 11.5059309,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q303941",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q303941"
  },
  {
   "id": "022172",
   "name": "Segonzano",
-  "name_source": "name",
-  "name_osm": "Segonzano",
   "osmId": "relation/46973",
   "provinceId": "022",
   "postalCode": "38047",
   "latitude": 46.1882985,
   "longitude": 11.2590021,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q304120",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q304120"
  },
  {
   "id": "022173",
   "name": "Sfruz",
-  "name_source": "name",
-  "name_osm": "Sfruz",
   "osmId": "relation/47130",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.3371552,
   "longitude": 11.1157568,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q304382",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q304382"
  },
  {
   "id": "022176",
   "name": "Soraga di Fassa",
-  "name_source": "name",
-  "name_osm": "Soraga di Fassa",
   "osmId": "relation/47178",
   "provinceId": "022",
   "postalCode": "38030",
   "latitude": 46.3946069,
   "longitude": 11.6661676,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q305698",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q305698"
  },
  {
   "id": "022177",
   "name": "Sover",
-  "name_source": "name",
-  "name_osm": "Sover",
   "osmId": "relation/47013",
   "provinceId": "022",
   "postalCode": "38048",
   "latitude": 46.221709,
   "longitude": 11.315681,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q305780",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q305780"
  },
  {
   "id": "022179",
   "name": "Spiazzo",
-  "name_source": "name",
-  "name_osm": "Spiazzo",
   "osmId": "relation/46857",
   "provinceId": "022",
   "postalCode": "38088",
   "latitude": 46.103601,
   "longitude": 10.73937,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q306109",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q306109"
  },
  {
   "id": "022180",
   "name": "Spormaggiore",
-  "name_source": "name",
-  "name_osm": "Spormaggiore",
   "osmId": "relation/46998",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.2177519,
   "longitude": 11.0482682,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q306731",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q306731"
  },
  {
   "id": "022181",
   "name": "Sporminore",
-  "name_source": "name",
-  "name_osm": "Sporminore",
   "osmId": "relation/47052",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.236807,
   "longitude": 11.030274,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q323857",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q323857"
  },
  {
   "id": "022182",
   "name": "Stenico",
-  "name_source": "name",
-  "name_osm": "Stenico",
   "osmId": "relation/46785",
   "provinceId": "022",
   "postalCode": "38070",
   "latitude": 46.052168,
   "longitude": 10.8540886,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q323892",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q323892"
  },
  {
   "id": "022183",
   "name": "Storo",
-  "name_source": "name",
-  "name_osm": "Storo",
   "osmId": "relation/46252",
   "provinceId": "022",
   "postalCode": "38089",
   "latitude": 45.8490749,
   "longitude": 10.5799139,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q241855",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q241855"
  },
  {
   "id": "022184",
   "name": "Strembo",
-  "name_source": "name",
-  "name_osm": "Strembo",
   "osmId": "relation/46896",
   "provinceId": "022",
   "postalCode": "38080",
   "latitude": 46.119912,
   "longitude": 10.7514518,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q326753",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q326753"
  },
  {
   "id": "022188",
   "name": "Telve",
-  "name_source": "name",
-  "name_osm": "Telve",
   "osmId": "relation/46791",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.0713276,
   "longitude": 11.4795917,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q326883",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q326883"
  },
  {
   "id": "022189",
   "name": "Telve di Sopra",
-  "name_source": "name",
-  "name_osm": "Telve di Sopra",
   "osmId": "relation/46808",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.071352,
   "longitude": 11.4716722,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q326913",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q326913"
  },
  {
   "id": "022190",
   "name": "Tenna",
-  "name_source": "name",
-  "name_osm": "Tenna",
   "osmId": "relation/46719",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.015703,
   "longitude": 11.264283,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q326941",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q326941"
  },
  {
   "id": "022191",
   "name": "Tenno",
-  "name_source": "name",
-  "name_osm": "Tenno",
   "osmId": "relation/46484",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.918797,
   "longitude": 10.832775,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q326968",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q326968"
  },
  {
   "id": "022193",
   "name": "Terragnolo",
-  "name_source": "name",
-  "name_osm": "Terragnolo",
   "osmId": "relation/46277",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.8790891,
   "longitude": 11.1520583,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327034",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327034"
  },
  {
   "id": "022195",
   "name": "Terzolas",
-  "name_source": "name",
-  "name_osm": "Terzolas",
   "osmId": "relation/47134",
   "provinceId": "022",
   "postalCode": "38027",
   "latitude": 46.3616048,
   "longitude": 10.9260882,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327111",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327111"
  },
  {
   "id": "022196",
   "name": "Tesero",
-  "name_source": "name",
-  "name_osm": "Tesero",
   "osmId": "relation/47037",
   "provinceId": "022",
   "postalCode": "38038",
   "latitude": 46.290416,
   "longitude": 11.511977,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327161",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327161"
  },
  {
   "id": "022199",
   "name": "Tione di Trento",
-  "name_source": "name",
-  "name_osm": "Tione di Trento",
   "osmId": "relation/46601",
   "provinceId": "022",
   "postalCode": "38079",
   "latitude": 46.0363045,
   "longitude": 10.7269092,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327207",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327207"
  },
  {
   "id": "022200",
   "name": "Ton",
-  "name_source": "name",
-  "name_osm": "Ton",
   "osmId": "relation/47050",
   "provinceId": "022",
   "postalCode": "38010",
   "latitude": 46.2654118,
   "longitude": 11.0868217,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327236",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327236"
  },
  {
   "id": "022202",
   "name": "Torcegno",
-  "name_source": "name",
-  "name_osm": "Torcegno",
   "osmId": "relation/46818",
   "provinceId": "022",
   "postalCode": "38050",
   "latitude": 46.074307,
   "longitude": 11.449787,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327341",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327341"
  },
  {
   "id": "022203",
   "name": "Trambileno",
-  "name_source": "name",
-  "name_osm": "Trambileno",
   "osmId": "relation/46135",
   "provinceId": "022",
   "postalCode": "38068",
   "latitude": 45.869925,
   "longitude": 11.0735338,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327371",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327371"
  },
  {
   "id": "022205",
   "name": "Trento",
-  "name_source": "name",
-  "name_osm": "Trento",
   "osmId": "relation/46663",
   "provinceId": "022",
   "postalCode": "38121-38123",
   "latitude": 46.0664228,
   "longitude": 11.1257601,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q3376",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q3376"
  },
  {
   "id": "022209",
   "name": "Valfloriana",
-  "name_source": "name",
-  "name_osm": "Valfloriana",
   "osmId": "relation/46970",
   "provinceId": "022",
   "postalCode": "38040",
   "latitude": 46.2498461,
   "longitude": 11.3431769,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327609",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327609"
  },
  {
   "id": "022210",
   "name": "Vallarsa",
-  "name_source": "name",
-  "name_osm": "Vallarsa",
   "osmId": "relation/45924",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.782675,
   "longitude": 11.1186786,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327644",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327644"
  },
  {
   "id": "022213",
   "name": "Vermiglio",
-  "name_source": "name",
-  "name_osm": "Vermiglio",
   "osmId": "relation/47048",
   "provinceId": "022",
   "postalCode": "38029",
   "latitude": 46.296905,
   "longitude": 10.691365,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q327731",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q327731"
  },
  {
   "id": "022216",
   "name": "Vignola Falesina",
-  "name_source": "name",
-  "name_osm": "Vignola Falesina",
   "osmId": "relation/46773",
   "provinceId": "022",
   "postalCode": "38057",
   "latitude": 46.0444545,
   "longitude": 11.2776917,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q3501",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q3501"
  },
  {
   "id": "022222",
   "name": "Villa Lagarina",
-  "name_source": "name",
-  "name_osm": "Villa Lagarina",
   "osmId": "relation/46493",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.9149896,
   "longitude": 11.0330024,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q328037",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q328037"
  },
  {
   "id": "022224",
   "name": "Volano",
-  "name_source": "name",
-  "name_osm": "Volano",
   "osmId": "relation/46500",
   "provinceId": "022",
   "postalCode": "38060",
   "latitude": 45.9171787,
   "longitude": 11.0608033,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q328098",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q328098"
  },
  {
   "id": "022226",
   "name": "Ziano di Fiemme",
-  "name_source": "name",
-  "name_osm": "Ziano di Fiemme",
   "osmId": "relation/47051",
   "provinceId": "022",
   "postalCode": "38030",
   "latitude": 46.2865173,
   "longitude": 11.5659762,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q198320",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q198320"
  },
  {
   "id": "022228",
   "name": "Comano Terme",
-  "name_source": "name",
-  "name_osm": "Comano Terme",
   "osmId": "relation/570334",
   "provinceId": "022",
   "postalCode": "38077",
   "latitude": 46.0366992,
   "longitude": 10.8713344,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q268913",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q268913"
  },
  {
   "id": "022229",
   "name": "Ledro",
-  "name_source": "name",
-  "name_osm": "Ledro",
   "osmId": "relation/46477",
   "provinceId": "022",
   "postalCode": "38067",
   "latitude": 45.8901489,
   "longitude": 10.7319906,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q292045",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q292045"
  },
  {
   "id": "022230",
   "name": "Predaia",
-  "name_source": "name",
-  "name_osm": "Predaia",
   "osmId": "relation/47091",
   "provinceId": "022",
   "postalCode": "38012",
   "latitude": 46.3205899,
   "longitude": 11.0668144,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q18483407",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q18483407"
  },
  {
   "id": "022231",
   "name": "San Lorenzo Dorsino",
-  "name_source": "name",
-  "name_osm": "San Lorenzo Dorsino",
   "osmId": "relation/46816",
   "provinceId": "022",
   "postalCode": "38078",
   "latitude": 46.076602,
   "longitude": 10.908474,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q18601851",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q18601851"
  },
  {
   "id": "022232",
   "name": "Valdaone",
-  "name_source": "name",
-  "name_osm": "Valdaone",
   "osmId": "relation/46526",
   "provinceId": "022",
   "postalCode": "38080",
   "latitude": 45.9471215,
   "longitude": 10.6210857,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q18602863",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q18602863"
  },
  {
   "id": "022233",
   "name": "Dimaro Folgarida",
-  "name_source": "name",
-  "name_osm": "Dimaro Folgarida",
   "osmId": "relation/47069",
   "provinceId": "022",
   "postalCode": "38025",
   "latitude": 46.3263191,
   "longitude": 10.8746528,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21965022",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21965022"
  },
  {
   "id": "022234",
   "name": "Pieve di Bono-Prezzo",
-  "name_source": "name",
-  "name_osm": "Pieve di Bono-Prezzo",
   "osmId": "relation/46478",
   "provinceId": "022",
   "postalCode": "38085",
   "latitude": 45.9397779,
   "longitude": 10.6391894,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21994001",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21994001"
  },
  {
   "id": "022235",
   "name": "Altavalle",
-  "name_source": "name",
-  "name_osm": "Altavalle",
   "osmId": "relation/47012",
   "provinceId": "022",
   "postalCode": "38092",
   "latitude": 46.181307,
   "longitude": 11.23728,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21993934",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21993934"
  },
  {
   "id": "022236",
   "name": "Altopiano della Vigolana",
-  "name_source": "name",
-  "name_osm": "Altopiano della Vigolana",
   "osmId": "relation/46656",
   "provinceId": "022",
   "postalCode": "38049",
   "latitude": 46.0048443,
   "longitude": 11.1983809,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970558",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970558"
  },
  {
   "id": "022237",
   "name": "Amblar-Don",
-  "name_source": "name",
-  "name_osm": "Amblar-Don",
   "osmId": "relation/47157",
   "provinceId": "022",
   "postalCode": "38011",
   "latitude": 46.3896623,
   "longitude": 11.136607,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970561",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970561"
  },
  {
   "id": "022238",
   "name": "Borgo Chiese",
-  "name_source": "name",
-  "name_osm": "Borgo Chiese",
   "osmId": "relation/46439",
   "provinceId": "022",
   "postalCode": "38083",
   "latitude": 45.8892835,
   "longitude": 10.6008367,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970567",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970567"
  },
  {
   "id": "022239",
   "name": "Borgo Lares",
-  "name_source": "name",
-  "name_osm": "Borgo Lares",
   "osmId": "relation/46687",
   "provinceId": "022",
   "postalCode": "38079",
   "latitude": 46.0346974,
   "longitude": 10.7511452,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21994004",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21994004"
  },
  {
   "id": "022240",
   "name": "Castel Ivano",
-  "name_source": "name",
-  "name_osm": "Castel Ivano",
   "osmId": "relation/46803",
   "provinceId": "022",
   "postalCode": "38059",
   "latitude": 46.066304,
   "longitude": 11.5230655,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970572",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970572"
  },
  {
   "id": "022241",
   "name": "Cembra Lisignago",
-  "name_source": "name",
-  "name_osm": "Cembra Lisignago",
   "osmId": "relation/46947",
   "provinceId": "022",
   "postalCode": "38034",
   "latitude": 46.174424,
   "longitude": 11.2205744,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21994006",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21994006"
  },
  {
   "id": "022242",
   "name": "Contà",
-  "name_source": "name",
-  "name_osm": "Contà",
   "osmId": "relation/47092",
   "provinceId": "022",
   "postalCode": "38093",
   "latitude": 46.3093118,
   "longitude": 11.0223784,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21994003",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21994003"
  },
  {
   "id": "022243",
   "name": "Madruzzo",
-  "name_source": "name",
-  "name_osm": "Madruzzo",
   "osmId": "relation/46755",
   "provinceId": "022",
   "postalCode": "38076",
   "latitude": 46.025101,
   "longitude": 10.983077,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970583",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970583"
  },
  {
   "id": "022244",
   "name": "Porte di Rendena",
-  "name_source": "name",
-  "name_osm": "Porte di Rendena",
   "osmId": "relation/46781",
   "provinceId": "022",
   "postalCode": "38080",
   "latitude": 46.0617,
   "longitude": 10.71107,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970588",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970588"
  },
  {
   "id": "022245",
   "name": "Primiero San Martino di Castrozza",
-  "name_source": "name",
-  "name_osm": "Primiero San Martino di Castrozza",
   "osmId": "relation/5703955",
   "provinceId": "022",
   "postalCode": "38054",
   "latitude": 46.1770769,
   "longitude": 11.829606,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21913138",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21913138"
  },
  {
   "id": "022246",
   "name": "Sella Giudicarie",
-  "name_source": "name",
-  "name_osm": "Sella Giudicarie",
   "osmId": "relation/46642",
   "provinceId": "022",
   "postalCode": "38087",
   "latitude": 45.9836589,
   "longitude": 10.6708823,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21922238",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21922238"
  },
  {
   "id": "022247",
   "name": "Tre Ville",
-  "name_source": "name",
-  "name_osm": "Tre Ville",
   "osmId": "relation/46784",
   "provinceId": "022",
   "postalCode": "38095",
   "latitude": 46.0536,
   "longitude": 10.777272,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970597",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970597"
  },
  {
   "id": "022248",
   "name": "Vallelaghi",
-  "name_source": "name",
-  "name_osm": "Vallelaghi",
   "osmId": "relation/46813",
   "provinceId": "022",
   "postalCode": "38096",
   "latitude": 46.0787914,
   "longitude": 10.9994069,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970602",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970602"
  },
  {
   "id": "022249",
   "name": "Ville d'Anaunia",
-  "name_source": "name",
-  "name_osm": "Ville d'Anaunia",
   "osmId": "relation/46999",
   "provinceId": "022",
   "postalCode": "38019",
   "latitude": 46.328909,
   "longitude": 11.022972,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q21970604",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q21970604"
  },
  {
   "id": "022250",
   "name": "San Giovanni di Fassa - Sèn Jan",
-  "name_source": "name",
-  "name_osm": "San Giovanni di Fassa - Sèn Jan",
   "osmId": "relation/47181",
   "provinceId": "022",
   "postalCode": "38036",
   "latitude": 46.4302623,
   "longitude": 11.6867947,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q44834809",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q44834809"
  },
  {
   "id": "022251",
   "name": "Terre d'Adige",
-  "name_source": "name",
-  "name_osm": "Terre d'Adige",
   "osmId": "relation/9171190",
   "provinceId": "022",
   "postalCode": "38097",
   "latitude": 46.1514234,
   "longitude": 11.0969815,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q59417360",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q59417360"
  },
  {
   "id": "022252",
   "name": "Borgo d'Anaunia",
-  "name_source": "name",
-  "name_osm": "Borgo d'Anaunia",
   "osmId": "relation/10521315",
   "provinceId": "022",
   "postalCode": "38013",
   "latitude": 46.4400592,
   "longitude": 11.1364982,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q80522716",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q80522716"
  },
  {
   "id": "022253",
   "name": "Novella",
-  "name_source": "name",
-  "name_osm": "Novella",
   "osmId": "relation/10521314",
   "provinceId": "022",
   "postalCode": "38028",
   "latitude": 46.391811,
   "longitude": 11.059672,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q80522975",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q80522975"
  },
  {
   "id": "022254",
   "name": "Ville di Fiemme",
-  "name_source": "name",
-  "name_osm": "Ville di Fiemme",
   "osmId": "relation/10521316",
   "provinceId": "022",
   "postalCode": "38099",
   "latitude": 46.3009636,
   "longitude": 11.4474653,
-  "centre_source": "admin_centre",
-  "wikidataId": "Q80523200",
-  "source_dataset": "municipalities.json"
+  "wikidataId": "Q80523200"
  }
 ]
