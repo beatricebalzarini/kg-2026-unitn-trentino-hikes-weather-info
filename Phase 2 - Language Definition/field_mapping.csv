@@ -83,10 +83,10 @@ hospitality,category,category,keep,vocabulary term
 hospitality,overnight,offersOvernightStay,rename,vocabulary term
 hospitality,food_service,offersFoodService,rename,vocabulary term
 hospitality,food_service_source,,drop,"provenance field removed (D4, L11): no CQ needs it, documented in data/clean and Phase 1"
-hospitality,cuisine,cuisine,keep,term added by L6
-hospitality,phone,phone,keep,term added by L6
-hospitality,email,email,keep,term added by L6
-hospitality,website,website,keep,term added by L6
+hospitality,cuisine,,drop,"removed (L13): no CQ needs it, same rule as the provenance fields"
+hospitality,phone,,drop,"removed (L13): no CQ needs it, same rule as the provenance fields"
+hospitality,email,,drop,"removed (L13): no CQ needs it, same rule as the provenance fields"
+hospitality,website,,drop,"removed (L13): no CQ needs it, same rule as the provenance fields"
 hospitality,ele_m,elevationM,rename,vocabulary term
 hospitality,ele_source,,drop,"provenance field removed (D4, L11): no CQ needs it, documented in data/clean and Phase 1"
 hospitality,lat,latitude,rename,vocabulary term

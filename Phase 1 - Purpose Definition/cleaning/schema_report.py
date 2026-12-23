@@ -89,8 +89,8 @@ DOCS = {
     "hospitality": {
         "overnight": "one can sleep there (huts, bivouacs, accommodations)",
         "food_service": "one can eat there: true only if stated (restaurant category or a tag), else null = not verified",
-        "food_service_source": "`category`, `tag`, `duplicate_food_drink`", "cuisine": "list of cuisines",
-        "phone": "list of phone numbers (+39...)", "email": "e-mail", "website": "website",
+        "food_service_source": "`category`, `tag`, `duplicate_food_drink`", 
+        
     },
     "facilities": {
         "drinking": "drinkable water (water points)", "on_kept_route": "the guidepost belongs to a route of routes.json",

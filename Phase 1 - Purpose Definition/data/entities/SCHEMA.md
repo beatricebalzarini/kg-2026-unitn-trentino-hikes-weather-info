@@ -13,7 +13,7 @@ Every row of a file has the same fields in the same order; `null` = not applicab
 | `routes.json` | Route | 1757 | 26 | trails, mtb, foot_routes, via_ferrata |
 | `segments.json` | Segment | 26047 | 13 | ways |
 | `landmarks.json` | Landmark | 9523 | 10 | landmarks, lakes, glaciers, cultural_landmarks |
-| `hospitality.json` | Hospitality | 5698 | 14 | huts (alpine and wilderness huts), accommodations, food_drink |
+| `hospitality.json` | Hospitality | 5698 | 10 | huts (alpine and wilderness huts), accommodations, food_drink |
 | `facilities.json` | Facility | 11582 | 9 | water_points, rest_areas, guideposts, tourist_info, huts (emergency shelters), parking (public car parks) |
 | `transport.json` | Transport | 3985 | 11 | transport_stops, aerialways |
 | `trailheads.json` | Trailhead | 1043 | 12 | derived from routes, facilities, transport, hospitality (build_trailheads.py) |
@@ -128,10 +128,6 @@ A place where one can eat and/or sleep. Built from: huts (alpine and wilderness 
 | `category` | string | 100% | e.g. `alpine_hut` | the subtype of the entity (see the values) |
 | `offersOvernightStay` | boolean | 100% | `False` 2957, `True` 2741 | one can sleep there (huts, bivouacs, accommodations) |
 | `offersFoodService` | boolean | 56% | `True` 3164 | one can eat there: true only if stated (restaurant category or a tag), else null = not verified |
-| `cuisine` | list | 19% | e.g. `["regional"]` | list of cuisines |
-| `phone` | list | 34% | e.g. `["+393453094967"]` | list of phone numbers (+39...) |
-| `email` | string | 18% | e.g. `rifugiodonziopisoni@gmail.com` | e-mail |
-| `website` | string | 29% | e.g. `https://www.rifugiopetina.it` | website |
 | `elevationM` | int | 100% | 65 – 3535 | elevation in metres |
 | `latitude` | float | 100% | 45.6939465 – 46.5264306 | latitude (WGS84) of the representative point |
 | `longitude` | float | 100% | 10.5119776 – 11.9462178 | longitude (WGS84) of the representative point |

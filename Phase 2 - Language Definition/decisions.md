@@ -60,7 +60,7 @@ The descriptive fields of the datasets that are not terms of the vocabulary are 
 | Route difficulty, almost empty | `ferrata_grade` 4%, `cai_scale_mtb` 1%, `sac_scale_max` 1% | removed | no CQ; CQ14 uses `cai_scale` and `via_ferrata_scale` |
 | Route elevations | `ele_from_m`, `ele_to_m` 100% | removed | CQ8 uses the maximum (`ele_max_m`) |
 | Extras of landmark, facility, transport | `mountain_pass` 4%, `area_inside_pct` 2%, `subtype` 71%, `on_kept_route` 12%, `duration_min` 2% | removed | no CQ |
-| Hospitality contacts | `cuisine` 19%, `phone` 34%, `email` 18%, `website` 29% | **kept** (new terms) | useful to a hiker (call the hut); alignable to Schema.org |
+| Hospitality contacts | `cuisine` 19%, `phone` 34%, `email` 18%, `website` 29% | ~~kept (new terms)~~ **removed later, see L13** | useful to a hiker (call the hut); alignable to Schema.org |
 | Identifiers | `wikidata`, `osm_id` | **kept** (new terms) | Common property and secondary identifier in the Concept Identification of Phase 1 (Municipality, Province) |
 | Bounding boxes | `bounds` (municipality, province) 100% | removed | the geometry is in the GeoJSON files |
 | Weather | `weather_code`, `sunshine_h`, `sunshine_ratio`, **and** the flags `good_weather`, `frost` | removed (D3b, option A) | no CQ (the CQ on good weather was removed in Phase 1); same rule as D1-D6 of Phase 1. The two flags were already in the vocabulary: `hasGoodWeather` and `hasFrost` come out |
@@ -134,6 +134,13 @@ User decision, same rule already applied to `mtb_scale` in the cleaning (the mod
 **Why.** Simpler: the field is an ordinal number like `mtbScale` and `sacScale`, "difficulty <= 3" is a direct comparison, and the report no longer needs the "kept as text, ordered by rule" explanation. No CQ needs the modifier: CQ14 (equipped) only uses whether the scale is set. The route value (maximum over its ways) stays consistent. **Loss:** `3-`, `3`, `3+` are now the same value (routes with a modifier: 7 of 44 with a scale; segments: 39 of 181).
 
 **Applied 2026-12-23:** `rename_fields.py` (function `plain_scale`, applied to `viaFerrataScale`, idempotent) and `schema_report.py` (descriptions); `routes.json` and `segments.json` rewritten (values of all other fields unchanged); `SCHEMA.md` regenerated (type `int`). The Phase 1 documents (`data/clean/via_ferrata.md`, D-notes) keep the text values: they describe the cleaning. Not yet applied: row of the scale in `tab:scales` of `PHASE2DOCS.tex`.
+
+### L13. `cuisine`, `phone`, `email`, `website` removed (2026-12-23)
+User decision, reversing the keep decided in L6 (D3). **Why:** no CQ asks for them, and the rule applied to the provenance fields (L11) is "keep only what a CQ needs or what flags an indicative answer"; they were kept in L6 only because they are useful to a hiker and alignable to Schema.org. The identifiers `wikidata` and `osm_id` stay (they link the entities to external sources).
+
+**Effect:** `hospitality.json` 14 -> 10 fields; distinct fields of `data/entities/` 70 -> **66**; data properties of the vocabulary 61 -> **57** (54 of the ER diagram, minus `distanceKm`, `hasGoodWeather`, `hasFrost`, plus `wikidataId`, `osmId` and the 4 provenance terms of L11). The 4 fields stay in `data/clean/`. The OWL file must not get these 4 terms.
+
+**Applied 2026-12-23:** `field_mapping.csv` (4 rows `keep` -> `drop`), `rename_fields.py` run (values of all other fields unchanged), `schema_report.py` (descriptions removed), `SCHEMA.md` regenerated. `PHASE2DOCS.tex`: 4 rows removed from the data property table; Data Layer (two fields that the diagram does not show: `wikidata`, `osm_id`; `phone` added to the removed examples); evaluation table 61 -> 57; the examples of the formats table (multiple values: `segment_ids` instead of `cuisine`) and of the missing values table (a bus stop with no `has_shelter` information) rewritten. The Data Layer text of the chapter no longer states the number of fields (107 -> 70 was removed by the team), so there is no count to update there. L6 and L9 mention the "6 new terms" and the keep of the contacts: superseded by this decision.
 
 ## Open decisions (2026-12-15)
 
