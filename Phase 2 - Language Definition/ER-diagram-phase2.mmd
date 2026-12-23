@@ -1,0 +1,169 @@
+%% Final ER model of the Trentino hikes KG, after the Language Definition phase (vocabulary terms, camelCase).
+%% Differences from the Purpose Definition diagram (Phase 1 - Purpose Definition/ER-diagram.mmd), see decisions.md L3-L13:
+%%  - distanceKm, hasGoodWeather, hasFrost removed; relation `near` merged into `nearTo`; `passesBy` also for Hospitality (instead of Route nearTo Hospitality);
+%%  - new terms: wikidataId, osmId and the 4 provenance terms (forwardDurationSource, backwardDurationSource, pavedSurfaceSource, surfaceSource);
+%%  - viaFerrataScale is an integer (no +/- modifiers).
+%% The reference fields of the data (segmentIds, routeIds, ...) are the relations of the diagram and are not repeated as attributes.
+%% Colours = focus: blue = Common; green = Core; red = Contextual.
+erDiagram
+    ROUTE }o--|{ SEGMENT : hasSegment
+    ROUTE }o--o{ LANDMARK : passesBy
+    ROUTE }o--o{ FACILITY : passesBy
+    ROUTE }o--o{ HOSPITALITY : passesBy
+    ROUTE }o--o{ TRAILHEAD : startsAt
+    TRAILHEAD }o--o{ FACILITY : nearTo
+    TRAILHEAD }o--o{ TRANSPORT : nearTo
+    TRAILHEAD }o--o{ HOSPITALITY : nearTo
+    TRAILHEAD }o--|| MUNICIPALITY : locatedIn
+    ROUTE }o--|{ MUNICIPALITY : crosses
+    LANDMARK }o--|{ MUNICIPALITY : locatedIn
+    HOSPITALITY }o--|| MUNICIPALITY : locatedIn
+    FACILITY }o--|| MUNICIPALITY : locatedIn
+    TRANSPORT }o--|| MUNICIPALITY : locatedIn
+    MUNICIPALITY }|--|| PROVINCE : partOf
+    WEATHERPOINT ||--|| MUNICIPALITY : locatedIn
+    WEATHEROBSERVATION }|--|| WEATHERPOINT : observedAt
+    ROUTE }o--o{ WEATHEROBSERVATION : hasWeather
+
+    ROUTE {
+        string id
+        string name
+        string category
+        string caiScale
+        int viaFerrataScale
+        int mtbScale
+        float lengthKm
+        int forwardDurationMin
+        string forwardDurationSource
+        int backwardDurationMin
+        string backwardDurationSource
+        int elevationGainM
+        int elevationLossM
+        int maximumElevationM
+        int minimumElevationM
+        point startPoint
+        point endPoint
+        boolean isLoop
+        float slope95thPercentilePercent
+        float pavedSurfacePct
+        string pavedSurfaceSource
+        boolean strollerSuitable
+        boolean wheelchairSuitable
+        string wikidataId
+    }
+    SEGMENT {
+        string id
+        string highwayType
+        float lengthM
+        string surface
+        string surfaceClass
+        string surfaceSource
+        int smoothness
+        float widthM
+        int sacScale
+        int mtbScale
+        int viaFerrataScale
+        boolean bicycleAllowed
+        string wheelchairAccessStatus
+    }
+    LANDMARK {
+        string id
+        string name
+        string category
+        string landmarkType
+        int elevationM
+        float areaKm2
+        float latitude
+        float longitude
+        string wikidataId
+    }
+    HOSPITALITY {
+        string id
+        string name
+        string category
+        boolean offersFoodService
+        boolean offersOvernightStay
+        int elevationM
+        float latitude
+        float longitude
+        string wikidataId
+    }
+    FACILITY {
+        string id
+        string name
+        string category
+        boolean providesDrinkingWater
+        int elevationM
+        float latitude
+        float longitude
+        string wikidataId
+    }
+    TRANSPORT {
+        string id
+        string name
+        string category
+        string transportMode
+        boolean hasShelter
+        string wheelchairAccessStatus
+        int elevationM
+        float latitude
+        float longitude
+        string wikidataId
+    }
+    TRAILHEAD {
+        string id
+        string name
+        string category
+        boolean nearMunicipalityCentre
+        int elevationM
+        float latitude
+        float longitude
+    }
+    MUNICIPALITY {
+        string id
+        string name
+        string osmId
+        string postalCode
+        float latitude
+        float longitude
+        string wikidataId
+    }
+    PROVINCE {
+        string id
+        string name
+        string osmId
+        string subdivisionCode
+        float latitude
+        float longitude
+        string wikidataId
+    }
+    WEATHERPOINT {
+        string id
+        float latitude
+        float longitude
+        int elevationM
+    }
+    WEATHEROBSERVATION {
+        string id
+        date observationDate
+        float maxTemperatureC
+        float minTemperatureC
+        float dailyPrecipitationMm
+        float previousPrecipitationMm
+        float snowfallCm
+        float maxSnowDepthM
+        boolean isDryDay
+        boolean hasSnow
+    }
+
+    COMMON_LEGEND["Common Entity"]
+    CORE_LEGEND["Core Entity"]
+    CONTEXTUAL_LEGEND["Contextual Entity"]
+
+    classDef common fill:#d0ebff,stroke:#1864ab,stroke-width:2px,color:#000
+    classDef core fill:#d3f9d8,stroke:#2b8a3e,stroke-width:2px,color:#000
+    classDef contextual fill:#ffc9c9,stroke:#c92a2a,stroke-width:2px,color:#000
+
+    class LANDMARK,MUNICIPALITY,PROVINCE,COMMON_LEGEND common
+    class ROUTE,HOSPITALITY,TRANSPORT,WEATHEROBSERVATION,CORE_LEGEND core
+    class SEGMENT,FACILITY,TRAILHEAD,WEATHERPOINT,CONTEXTUAL_LEGEND contextual

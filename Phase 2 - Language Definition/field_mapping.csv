@@ -160,7 +160,8 @@ province,name,name,keep,vocabulary term
 province,name_source,,drop,"provenance field removed (D4, L11): no CQ needs it, documented in data/clean and Phase 1"
 province,name_osm,,drop,"provenance field removed (D4, L11): no CQ needs it, documented in data/clean and Phase 1"
 province,osm_id,osmId,rename,term added by L6
-province,iso3166_2,iso3166SubdivisionCode,rename,vocabulary term
+province,iso3166_2,subdivisionCode,rename,"vocabulary term (name aligned with the report, L14)"
+province,iso3166SubdivisionCode,subdivisionCode,rename,alias: name used by the data before L14 (keeps the script idempotent)
 province,lat,latitude,rename,vocabulary term
 province,lon,longitude,rename,vocabulary term
 province,admin_centre_osm_id,,drop,not a term of the vocabulary (L6) / no relation (D5)
@@ -189,7 +190,8 @@ weather_observations,snowfall_cm,snowfallCm,rename,vocabulary term
 weather_observations,sunshine_h,,drop,not a term of the vocabulary (L6) / no relation (D5)
 weather_observations,sunshine_ratio,,drop,not a term of the vocabulary (L6) / no relation (D5)
 weather_observations,snow_depth_max_m,maxSnowDepthM,rename,vocabulary term
-weather_observations,precip_prev3_mm,previousThreeDaysPrecipitationMm,rename,vocabulary term
+weather_observations,precip_prev3_mm,previousPrecipitationMm,rename,"vocabulary term (name aligned with the report, L14)"
+weather_observations,previousThreeDaysPrecipitationMm,previousPrecipitationMm,rename,alias: name used by the data before L14 (keeps the script idempotent)
 weather_observations,dry,isDryDay,rename,vocabulary term
 weather_observations,good_weather,,drop,not a term of the vocabulary (L6) / no relation (D5)
 weather_observations,snow,hasSnow,rename,vocabulary term

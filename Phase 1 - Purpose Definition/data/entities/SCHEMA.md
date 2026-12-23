@@ -211,7 +211,7 @@ The Autonomous Province of Trento. Built from: province.
 | `id` | string | 100% | `022` 1 | identifying attribute: `{osm type}/{osm id}` (e.g. `way/123`); ISTAT code for municipalities and the province; `via_ferrata/<slug>` for via ferrata rebuilt from several ways. It becomes the entity URI |
 | `name` | string | 100% | `Provincia Autonoma di Trento` 1 | label; unnamed objects get a generated label `{type} – {municipality}` |
 | `osmId` | string | 100% | `relation/45756` 1 | OSM relation |
-| `iso3166SubdivisionCode` | string | 100% | `IT-TN` 1 | ISO code |
+| `subdivisionCode` | string | 100% | `IT-TN` 1 | ISO code |
 | `latitude` | float | 100% | 46.0664228 – 46.0664228 | latitude (WGS84) of the representative point |
 | `longitude` | float | 100% | 11.1257601 – 11.1257601 | longitude (WGS84) of the representative point |
 | `wikidataId` | string | 100% | `Q16289` 1 | Wikidata QID, for external linking |
@@ -247,6 +247,6 @@ The weather of one municipality in one day (daily values + derived flags), 2024-
 | `dailyPrecipitationMm` | float | 100% | 0.0 – 158.8 | precipitation of the day (rain + melted snow), mm |
 | `snowfallCm` | float | 100% | 0.0 – 27.23 | snowfall of the day, cm |
 | `maxSnowDepthM` | float | 100% | 0.0 – 1.68 | maximum snow depth of the day (m) -- of the model grid cell, not corrected for the elevation |
-| `previousThreeDaysPrecipitationMm` | float | 100% | 0.0 – 192.0 | precipitation of the 3 previous days D-3..D-1 (mm) |
+| `previousPrecipitationMm` | float | 100% | 0.0 – 192.0 | precipitation of the 3 previous days D-3..D-1 (mm) |
 | `isDryDay` | boolean | 100% | `False` 88980, `True` 37180 | derived: < 1 mm today and in the 3 previous days, and no snow on the ground; null if an input is missing |
 | `hasSnow` | boolean | 100% | `False` 98097, `True` 28063 | derived: snow on the ground ≥ 2 cm or snowfall ≥ 0.5 cm; null if an input is missing |

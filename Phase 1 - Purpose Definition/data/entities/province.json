@@ -3,7 +3,7 @@
   "id": "022",
   "name": "Provincia Autonoma di Trento",
   "osmId": "relation/45756",
-  "iso3166SubdivisionCode": "IT-TN",
+  "subdivisionCode": "IT-TN",
   "latitude": 46.0664228,
   "longitude": 11.1257601,
   "wikidataId": "Q16289"
