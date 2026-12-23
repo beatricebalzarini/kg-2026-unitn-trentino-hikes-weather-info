@@ -8007,7 +8007,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/26143115",
@@ -15912,7 +15912,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/27701978",
@@ -29412,7 +29412,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/36781238",
@@ -31887,7 +31887,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/37737463",
@@ -36882,7 +36882,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/39406916",
@@ -37557,7 +37557,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2+"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/39687319",
@@ -37692,7 +37692,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/39690463",
@@ -38982,7 +38982,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/40530076",
@@ -41142,7 +41142,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/41833407",
@@ -41982,7 +41982,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3+"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/42037667",
@@ -42492,7 +42492,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/42229958",
@@ -43737,7 +43737,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/42720239",
@@ -44067,7 +44067,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/43085269",
@@ -59427,7 +59427,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": "no",
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/62116346",
@@ -68832,7 +68832,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/73989313",
@@ -70722,7 +70722,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/76618441",
@@ -71562,7 +71562,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/76778988",
@@ -71592,7 +71592,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/76778994",
@@ -71622,7 +71622,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/76778997",
@@ -71637,7 +71637,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/76779005",
@@ -71727,7 +71727,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "6"
+  "viaFerrataScale": 6
  },
  {
   "id": "way/76779030",
@@ -71787,7 +71787,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/76836813",
@@ -71832,7 +71832,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/76836837",
@@ -72192,7 +72192,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/77015501",
@@ -73107,7 +73107,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/79327391",
@@ -74637,7 +74637,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/81112157",
@@ -74667,7 +74667,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/81112161",
@@ -74712,7 +74712,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/81112175",
@@ -74727,7 +74727,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/81112187",
@@ -92247,7 +92247,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/121846496",
@@ -98142,7 +98142,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/131590290",
@@ -98607,7 +98607,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/133412551",
@@ -108717,7 +108717,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/160520295",
@@ -108852,7 +108852,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/160610261",
@@ -110532,7 +110532,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/162058468",
@@ -116862,7 +116862,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/170768641",
@@ -116877,7 +116877,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/170768643",
@@ -119202,7 +119202,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "5"
+  "viaFerrataScale": 5
  },
  {
   "id": "way/173123405",
@@ -119262,7 +119262,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/173177384",
@@ -119517,7 +119517,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": "no",
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/173349468",
@@ -120657,7 +120657,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3-"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/175551151",
@@ -120672,7 +120672,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/175579816",
@@ -121212,7 +121212,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2+"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/176233660",
@@ -122802,7 +122802,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/180602015",
@@ -124062,7 +124062,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4+"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/184620698",
@@ -126312,7 +126312,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/191712304",
@@ -133257,7 +133257,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/216224677",
@@ -134157,7 +134157,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/219243524",
@@ -149577,7 +149577,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/237483056",
@@ -151902,7 +151902,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/240797379",
@@ -167652,7 +167652,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/297966449",
@@ -168927,7 +168927,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2+"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/300974340",
@@ -168957,7 +168957,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/300974342",
@@ -177777,7 +177777,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/362050985",
@@ -180087,7 +180087,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/367453503",
@@ -180897,7 +180897,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/368973472",
@@ -181692,7 +181692,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/371343474",
@@ -184197,7 +184197,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/384042754",
@@ -184752,7 +184752,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/386479404",
@@ -184767,7 +184767,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/386479405",
@@ -184782,7 +184782,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/386479406",
@@ -184797,7 +184797,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/386479408",
@@ -184812,7 +184812,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/386479409",
@@ -184827,7 +184827,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/386479410",
@@ -184842,7 +184842,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/386663421",
@@ -185967,7 +185967,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/389876268",
@@ -185982,7 +185982,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3-"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/389876270",
@@ -194142,7 +194142,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/431035051",
@@ -196662,7 +196662,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/435329503",
@@ -223572,7 +223572,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/496436901",
@@ -227502,7 +227502,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/507624288",
@@ -227517,7 +227517,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/507624289",
@@ -227532,7 +227532,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/507624290",
@@ -228642,7 +228642,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3+"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/508797204",
@@ -230727,7 +230727,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/511322599",
@@ -233007,7 +233007,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/514994699",
@@ -233022,7 +233022,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/514994700",
@@ -233037,7 +233037,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/514994702",
@@ -233052,7 +233052,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/514994703",
@@ -233067,7 +233067,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/514994708",
@@ -233082,7 +233082,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/514994709",
@@ -242457,7 +242457,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/550646159",
@@ -245802,7 +245802,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/591560174",
@@ -246627,7 +246627,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/599810549",
@@ -246807,7 +246807,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/602132982",
@@ -249342,7 +249342,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/625109739",
@@ -250842,7 +250842,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/638010697",
@@ -255102,7 +255102,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/680720275",
@@ -259392,7 +259392,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/697179342",
@@ -260607,7 +260607,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/706107504",
@@ -260637,7 +260637,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/706107506",
@@ -260652,7 +260652,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/706125061",
@@ -261192,7 +261192,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3-"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/709901087",
@@ -261522,7 +261522,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/711305796",
@@ -261552,7 +261552,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/711330435",
@@ -262692,7 +262692,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/717259720",
@@ -264972,7 +264972,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/733908373",
@@ -264987,7 +264987,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/733908374",
@@ -269817,7 +269817,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/818657268",
@@ -270492,7 +270492,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/823463614",
@@ -274227,7 +274227,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/843302299",
@@ -274242,7 +274242,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/843302303",
@@ -274257,7 +274257,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/843302305",
@@ -274272,7 +274272,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/843302306",
@@ -274287,7 +274287,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/843302307",
@@ -274302,7 +274302,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/843302308",
@@ -274317,7 +274317,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/843512138",
@@ -274632,7 +274632,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/846698959",
@@ -274737,7 +274737,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3-"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/846698976",
@@ -274752,7 +274752,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2+"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/846698977",
@@ -274782,7 +274782,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2+"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/846698979",
@@ -274797,7 +274797,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2+"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/846698980",
@@ -274812,7 +274812,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2+"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/846698981",
@@ -275397,7 +275397,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/847299062",
@@ -275892,7 +275892,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/848090533",
@@ -275907,7 +275907,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/848090534",
@@ -286137,7 +286137,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/914729835",
@@ -287562,7 +287562,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/932975426",
@@ -291777,7 +291777,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/971417849",
@@ -292092,7 +292092,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/972948477",
@@ -292107,7 +292107,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/972948478",
@@ -292122,7 +292122,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/972948479",
@@ -292137,7 +292137,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/972948480",
@@ -292152,7 +292152,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/972948481",
@@ -292167,7 +292167,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/972948482",
@@ -292182,7 +292182,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/972948483",
@@ -292197,7 +292197,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/972949042",
@@ -294267,7 +294267,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/989377026",
@@ -297267,7 +297267,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": "no",
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1047401670",
@@ -302652,7 +302652,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1080502339",
@@ -303117,7 +303117,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1084400140",
@@ -304047,7 +304047,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1088271502",
@@ -304077,7 +304077,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1088325506",
@@ -312342,7 +312342,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/1122661795",
@@ -313662,7 +313662,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": "no",
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1124673814",
@@ -314862,7 +314862,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1125458737",
@@ -328062,7 +328062,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1146464573",
@@ -328392,7 +328392,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1146982245",
@@ -337767,7 +337767,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1195362048",
@@ -337782,7 +337782,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1195362050",
@@ -339522,7 +339522,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1204275733",
@@ -342102,7 +342102,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1212947425",
@@ -356322,7 +356322,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1305523382",
@@ -356412,7 +356412,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1306485887",
@@ -357822,7 +357822,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1312189672",
@@ -357837,7 +357837,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1312250339",
@@ -358317,7 +358317,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/1314015151",
@@ -358347,7 +358347,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1314015153",
@@ -358512,7 +358512,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1315850004",
@@ -358542,7 +358542,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1315881110",
@@ -358767,7 +358767,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1317512712",
@@ -359562,7 +359562,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "0"
+  "viaFerrataScale": 0
  },
  {
   "id": "way/1323387898",
@@ -360387,7 +360387,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1331591638",
@@ -364572,7 +364572,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3-"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1383371932",
@@ -364707,7 +364707,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1384167273",
@@ -364722,7 +364722,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1384167274",
@@ -364752,7 +364752,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1384167276",
@@ -364782,7 +364782,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1384167278",
@@ -364797,7 +364797,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3-"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1384167279",
@@ -364827,7 +364827,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1384334920",
@@ -368097,7 +368097,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1411644976",
@@ -368142,7 +368142,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1411644979",
@@ -368172,7 +368172,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1411667258",
@@ -369282,7 +369282,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "5"
+  "viaFerrataScale": 5
  },
  {
   "id": "way/1416460687",
@@ -370647,7 +370647,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "5"
+  "viaFerrataScale": 5
  },
  {
   "id": "way/1419430041",
@@ -374202,7 +374202,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1424951228",
@@ -376002,7 +376002,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1430574042",
@@ -376242,7 +376242,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1431683508",
@@ -376692,7 +376692,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1433521009",
@@ -376707,7 +376707,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1433530494",
@@ -383007,7 +383007,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1503562670",
@@ -383112,7 +383112,7 @@
   "mtbScale": null,
   "bicycleAllowed": false,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1+"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1503562677",
@@ -383592,7 +383592,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1512163843",
@@ -383607,7 +383607,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1514539474",
@@ -386262,7 +386262,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1535030424",
@@ -387312,7 +387312,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3-"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1545472294",
@@ -387327,7 +387327,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "3-"
+  "viaFerrataScale": 3
  },
  {
   "id": "way/1545477965",
@@ -388017,7 +388017,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "1"
+  "viaFerrataScale": 1
  },
  {
   "id": "way/1549325015",
@@ -389247,7 +389247,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1561324179",
@@ -389592,7 +389592,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "2"
+  "viaFerrataScale": 2
  },
  {
   "id": "way/1564124968",
@@ -389817,7 +389817,7 @@
   "mtbScale": null,
   "bicycleAllowed": null,
   "wheelchairAccessStatus": null,
-  "viaFerrataScale": "4"
+  "viaFerrataScale": 4
  },
  {
   "id": "way/1565264122",

@@ -128,6 +128,13 @@ User decision (after discussing with the teammate).
 - The full pipeline was **not rerun** (see L7).
 - Not yet applied: `PHASE2DOCS.tex` (table of the data properties 57 -> 61, Data Layer 83 -> 70 fields, the row "value and its source" of the missing values table in the recap, evaluation table 57 -> 61), and the ids `THW-xx` of the 4 terms.
 
+### L12. `via_ferrata_scale` without the `+` / `-` modifiers (2026-12-23)
+User decision, same rule already applied to `mtb_scale` in the cleaning (the modifiers of OSM are dropped). The field becomes an **integer 0-6** in routes and segments (`3+` and `3-` -> 3).
+
+**Why.** Simpler: the field is an ordinal number like `mtbScale` and `sacScale`, "difficulty <= 3" is a direct comparison, and the report no longer needs the "kept as text, ordered by rule" explanation. No CQ needs the modifier: CQ14 (equipped) only uses whether the scale is set. The route value (maximum over its ways) stays consistent. **Loss:** `3-`, `3`, `3+` are now the same value (routes with a modifier: 7 of 44 with a scale; segments: 39 of 181).
+
+**Applied 2026-12-23:** `rename_fields.py` (function `plain_scale`, applied to `viaFerrataScale`, idempotent) and `schema_report.py` (descriptions); `routes.json` and `segments.json` rewritten (values of all other fields unchanged); `SCHEMA.md` regenerated (type `int`). The Phase 1 documents (`data/clean/via_ferrata.md`, D-notes) keep the text values: they describe the cleaning. Not yet applied: row of the scale in `tab:scales` of `PHASE2DOCS.tex`.
+
 ## Open decisions (2026-12-15)
 
 ### D4. The 16 provenance fields (closed: see L11)
@@ -185,3 +192,6 @@ Closed by the team in the new chapter: L1 (camelCase with the unit as suffix: `e
 
 ### 2026-12-15. Phase 2 chapter updated with L6, L7, L8
 `PHASE2DOCS.tex`: relation `nearTo` (bullet, table of the object properties, evaluation table: 10 -> 9 object properties), data property table (-2 flags, +6 terms: 57 final; evaluation table: 54 -> 57), Data Layer (placeholder `[CHECK-LANGUAGE-DATA]` replaced with what was done: 107 -> 83 fields), purpose definition paragraph (scenario and persona 5, ids not renumbered), recap (107 fields at the end of Phase 1). Still open in the chapter: the placeholder `[CHECK-CRS]` (WGS84 of the weather points: the Phase 1 data are in WGS84, `SCHEMA.md`), the ids of the project concepts (D7), the treatment of the provenance fields (D4), the figure `protege-example.png`, the bib entries, and the questionnaire of the appendix.
+
+### 2026-12-22. Phase 2 chapter updated with L9, L11 (approved by the user)
+`PHASE2DOCS.tex`: 4 rows added to the data property table (`forwardDurationSource`, `backwardDurationSource`, `pavedSurfaceSource`, `surfaceSource`); missing values table (rows with `ele_source`, `surface_source`, `name_source` rewritten, new row "Route surface only partly declared"); Data Layer (107 -> 70 fields, the bullet on the 16 provenance fields replaced by two: 4 kept, 13 removed); evaluation table (data properties 54 -> 61); example of project id `THW-ET-01` -> `THW-01`. Not compiled after this change (the `knowdive` class is not buildable here). The properties get **no numeric id**: the chapter states that object and data properties use project terminology with no external alignment, identified by the term (see the discussion of D7).

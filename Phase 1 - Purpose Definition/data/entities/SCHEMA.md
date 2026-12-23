@@ -57,7 +57,7 @@ A path that can be followed from start to end. Built from: trails, mtb, foot_rou
 | `name` | string | 100% | e.g. `Senter del Lof` | label; unnamed objects get a generated label `{type} – {municipality}` |
 | `category` | string | 100% | `trail` 1585, `mtb` 85, `bicycle` 49, `via_ferrata` 26, `foot` 12 | the subtype of the entity (see the values) |
 | `caiScale` | string | 68% | `E` 865, `EE` 215, `EEA` 77, `T` 40 | CAI hiking difficulty: T, E, EE, EEA |
-| `viaFerrataScale` | string | 3% | `3` 16, `2` 10, `4` 5, `1` 3, `3+` 3, `2+` 2, `5` 2, `1+` 1, `4+` 1, `6` 1 | via ferrata difficulty (0–6, with +/-) |
+| `viaFerrataScale` | int | 3% | `3` 19, `2` 12, `4` 6, `1` 4, `5` 2, `6` 1 | via ferrata difficulty (integer 0–6; the +/- modifiers were dropped in Phase 2, L12) |
 | `mtbScale` | int | 0% | `3` 3, `2` 3, `1` 2 | MTB difficulty 0–6 |
 | `lengthKm` | float | 100% | 0.055 – 376.21 | length computed from the geometry |
 | `forwardDurationMin` | int | 91% | 1 – 8391 | walking time, forward (OSM tag, else estimated for `trail` and `foot`) |
@@ -98,7 +98,7 @@ One stretch of a route (an OSM way), shared by the routes it belongs to. Built f
 | `mtbScale` | int | 16% | `0` 1570, `1` 1150, `2` 833, `3` 380, `4` 99, `5` 37, `6` 22 | MTB difficulty 0–6 |
 | `bicycleAllowed` | boolean | 23% | `True` 5068, `False` 987 | bicycles allowed |
 | `wheelchairAccessStatus` | string | 1% | `no` 178, `yes` 123, `limited` 14 | `yes` / `limited` / `no` (OSM tag) |
-| `viaFerrataScale` | string | 1% | `2` 49, `3` 36, `1` 28, `1+` 21, `4` 14, `0` 11, `3-` 8, `2+` 7, `5` 3, `3+` 2, `6` 1, `4+` 1 | via ferrata difficulty |
+| `viaFerrataScale` | int | 1% | `2` 56, `1` 49, `3` 46, `4` 15, `0` 11, `5` 3, `6` 1 | via ferrata difficulty (integer 0–6; the +/- modifiers were dropped in Phase 2, L12) |
 
 ## Landmark — `landmarks.json` (9523)
 

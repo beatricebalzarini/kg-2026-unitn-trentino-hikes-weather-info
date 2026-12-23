@@ -11,6 +11,8 @@ L6, L7, L8, L11) and rewrites every entity file:
   - `keep`: unchanged.
 The values of `segments.surface_source` are simplified in the same step: `inferred_highway` and
 `inferred_tracktype` become `estimated` (the field is renamed `surfaceSource`, values `tag` / `estimated`).
+`via_ferrata_scale` (routes and segments) loses the `+` / `-` modifiers and becomes an integer 0-6 (e.g. `3+` -> 3), as
+`mtb_scale` already did in the cleaning (decision L12 in `Phase 2 - Language Definition/decisions.md`).
 The order of the fields does not change. The script can be run again: a field already renamed or dropped is skipped.
 
 It must be the LAST step that touches data/entities/ (run_all.py runs it after build_weather.py and before
@@ -27,6 +29,14 @@ MAPPING = HERE.parent.parent / "Phase 2 - Language Definition" / "field_mapping.
 NESTED = {"lat": "latitude", "lon": "longitude"}      # inside the objects start / end of the routes
 NESTED_FIELDS = ("start", "end")
 SURFACE_VALUES = {"inferred_highway": "estimated", "inferred_tracktype": "estimated"}   # D4, L11
+
+
+def plain_scale(v):
+    """`3+` / `3-` -> 3 (the modifiers of the via ferrata scale are dropped, L12); an integer is returned unchanged."""
+    if isinstance(v, str):
+        v = v.strip().rstrip("+-")
+        return int(v) if v.isdigit() else None
+    return v
 
 
 def derive_paved_source(row, v):
@@ -56,6 +66,8 @@ def convert(row, mapping):
             v = derive_paved_source(row, v)
         elif new == "surfaceSource":
             v = SURFACE_VALUES.get(v, v)
+        elif new == "viaFerrataScale":
+            v = plain_scale(v)
         out[new if action in ("rename", "derive") else k] = v
     return out
 

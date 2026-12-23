@@ -53,7 +53,7 @@ DOCS = {
         "ref": "trail number (e.g. SAT number)", "reg_ref": "SAT cadastre code (E/O + number)",
         "from": "start place (text)", "to": "end place (text)",
         "cai_scale": "CAI hiking difficulty: T, E, EE, EEA", "ferrata_grade": "grade of an EEA trail: F, PD, MD, D",
-        "via_ferrata_scale": "via ferrata difficulty (0–6, with +/-)", "via_ferrata_scale_source": "`relation` or `ways_max`",
+        "via_ferrata_scale": "via ferrata difficulty (integer 0–6; the +/- modifiers were dropped in Phase 2, L12)", "via_ferrata_scale_source": "`relation` or `ways_max`",
         "mtb_scale": "MTB difficulty 0–6", "cai_scale_mtb": "CAI MTB difficulty (MC, OC, ...)",
         "sac_scale_max": "highest SAC difficulty of the segments (via ferrata, 0–6)",
         "length_km": "length computed from the geometry",
@@ -79,7 +79,7 @@ DOCS = {
         "surface_source": "`tag`, `inferred_highway`, `inferred_tracktype`", "smoothness": "1 (excellent) – 8 (impassable)", "width_m": "width in metres",
         "sac_scale": "SAC hiking difficulty 0–6", "mtb_scale": "MTB difficulty 0–6",
         "bicycle_allowed": "bicycles allowed",
-        "via_ferrata_scale": "via ferrata difficulty",
+        "via_ferrata_scale": "via ferrata difficulty (integer 0–6; the +/- modifiers were dropped in Phase 2, L12)",
     },
     "landmarks": {
         "landmark_type": "`natural` or `cultural`", "mountain_pass": "the saddle is a mountain pass",
