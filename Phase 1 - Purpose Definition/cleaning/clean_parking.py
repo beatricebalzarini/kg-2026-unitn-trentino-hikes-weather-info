@@ -3,7 +3,7 @@
 Input:  data/raw/parking.json (Overpass export, 10,857 nodes/ways/relations, position from `center`)
 Output: data/clean/parking.json
 
-Rules (decisions.md, D13, OPEN_ISSUES #8 closed):
+Rules (decisions.md, D13):
   - inside the province polygon;
   - public: `access` = yes, permissive or not stated (private, customers, permit, no, ... are dropped);
   - not along a street: `parking` = street_side and lane are dropped (urban street parking);

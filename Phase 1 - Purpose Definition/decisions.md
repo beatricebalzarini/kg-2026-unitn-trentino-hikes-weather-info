@@ -1,11 +1,11 @@
 # Decision log (Phase 1)
 
-Record of the decisions taken in Phase 1 (Purpose Definition, information gathering) on the data: the problems solved while gathering the data, which attributes the entity files keep (field review, D1-D6), how the derived attributes are computed (D7-D11) and the changes to the model (D12, D13). Each decision was taken by the team, with the options considered and the reason. Questions still open are in `OPEN_ISSUES.md`.
+Record of the decisions taken in Phase 1 (Purpose Definition, information gathering) on the data: the problems solved while gathering the data, which attributes the entity files keep (field review, D1-D6), how the derived attributes are computed (D7-D11) and the changes to the model (D12, D13). Each decision was taken by the team, with the options considered and the reason. No question is left open at the end of the phase.
 
 The criterion is the list of the competency questions of the project report (18 after the withdrawal of CQ12 in Phase 2, L4) and the ER model (`ER-model.md`). The field review (D1-D6, 2026-11-19) was made on an earlier draft of the questions; its CQ numbers were converted to the final numbering.
 
 ## Data gathering issues (solved)
-Issue numbers as in the first version of `OPEN_ISSUES.md`.
+Issue numbers as in the first version of the list of open issues (the file `OPEN_ISSUES.md`, removed at the end of the phase).
 
 | # | Issue | File | Status | Possible fix |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ Taken by the team (user decisions), with the reason.
 | `segments.surface`, `smoothness`, `width_m`, `wheelchair` | input of the derived Route attributes `paved_pct`, `stroller_suitable`, `wheelchair_suitable` (CQ3, CQ6, CQ11) | `smoothness` 9%, `width_m` 8%, `wheelchair` 1%: the derived attributes use a **three-valued logic**: `true` only if every segment is known and suitable; `false` if at least one is known to be unsuitable; `null` (= not verified) otherwise. No value is guessed. Rules and thresholds agreed on 2026-11-30: see D7-D9 below, which replace this general statement where they differ |
 | `wikidata` on every entity | external linking | sparse by nature |
 | the structural fields (`area_km2`, `area_inside_pct`, `cuisine`, `duration_min`, `via_ferrata_scale`, ...) | empty only outside their category | the category is written in `SCHEMA.md` |
-| `facilities.on_kept_route` | the guideposts on a kept route | see "Open"; it no longer has the link to the route |
+| `facilities.on_kept_route` | the guideposts on a kept route | removed in Phase 2 (see "Closed at the end of the phase"); it no longer has the link to the route |
 
 ### Where the change is made (decision D6)
 The fields are removed **only in `Phase 1 - Purpose Definition/cleaning/build_entities.py`**, the script that builds `data/entities/` (the `*_ORDER` lists). The cleaned files in `data/clean/` and their `.md` documents are **not modified**: they keep every field extracted from OSM, including the trace of the OSM objects merged into one entity (`merged_osm_ids`, `duplicates`; described in `data/clean/cross_file_duplicates.md`, decision D5). Reason: the cleaning is the record of what the source contains; deciding which attributes the entity files keep is a separate choice, made on the basis of the CQs in a single place and can be changed without redoing the cleaning. The raw exports in `data/` are never modified.
@@ -78,9 +78,10 @@ The number of entities does not change (the review removes attributes, not entit
 - **Hospitality**: only `overnight` and `food_service` answer CQ4, CQ5; there is no capacity, opening hours, stars or wheelchair information any more.
 - **Guideposts**: the route → guidepost link is gone from the routes; guideposts remain Facilities.
 
-## Open
-- **D4, `routes.mtb_scale`** (8 of 85 MTB routes, from the OSM tag): derive it from the segments (decided in principle; the rule is still to be chosen). On the 85 MTB routes the maximum of the segment values gives a value for 67 routes, but where the route has its own tag the two agree in only 2 of 8 cases, and only 19 routes have the tagged segments on ≥ 50% of the length. Options: A (maximum, any coverage), B (maximum only if ≥ 50% of the length is tagged; 19 routes + the 8 with the tag), C (do not derive). The OSM tag always wins and a `mtb_scale_source` field (`tag` / `segments_max`) says where the value comes from.
-- **`facilities.on_kept_route`** is kept for now; to be confirmed.
+## Closed at the end of the phase (2026-12-23)
+The last two open points were closed when the file of the open issues was removed.
+- **D4, `routes.mtb_scale`:** **option C, no derivation from the segments.** The value of the route is the OSM tag where it exists (8 of 85 MTB routes) and `null` elsewhere. Reason: where a route has both its own tag and tagged segments, the maximum of the segments agrees with the tag in only 2 of 8 cases, and only 19 routes have the tagged segments on at least 50% of the length, so a derived value would not be reliable; no CQ asks for the MTB scale of a route. The `mtb_scale_source` field was never created.
+- **`facilities.on_kept_route`:** removed in Phase 2 (`Phase 2 - Language Definition/decisions.md`, L6: no term of the vocabulary defines it).
 
 ## Derived Route attributes (decisions of 2026-11-30)
 User decisions, taken one attribute at a time. Status: **computed on 2026-11-30** by `Phase 1 - Purpose Definition/cleaning/derive_routes.py` (step of `run_all.py` after `enrich_dem.py`). The counts of the computed files coincide with the ones used to take the decisions; they are recorded in `data/entities/derived_validation.json`. The counts of this section are those of this run.

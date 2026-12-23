@@ -2,7 +2,7 @@
 
 > These files are the intermediate step of the pipeline. The final data, **one file per entity type of the ER model**, is in `../entities/` (see `../entities/README.md` and `../entities/SCHEMA.md`).
 
-Cleaned versions of the OpenStreetMap exports in `../raw/` (OSM data © OpenStreetMap contributors, ODbL). The originals are never modified. Every output has a `.md` that documents what was kept, removed and transformed, and why. Decisions are in `../../decisions.md`, open questions in `../../OPEN_ISSUES.md`. The weather data is handled separately (not in this folder).
+Cleaned versions of the OpenStreetMap exports in `../raw/` (OSM data © OpenStreetMap contributors, ODbL). The originals are never modified. Every output has a `.md` that documents what was kept, removed and transformed, and why. Decisions are in `../../decisions.md`. The weather data is handled separately (not in this folder).
 
 How to rebuild, conventions (ids, provenance, generated labels, geometry, duplicates) and the whole process: `../../README.md`.
 

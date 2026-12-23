@@ -27,7 +27,7 @@ Inside Phase 1:
 | Cleaned files, one `.md` each | `data/clean/` |
 | **Entity files of the KG** (one per entity type) and their schema | `data/entities/`, `data/entities/SCHEMA.md` |
 | ER model | `ER-model.md`, `ER-diagram.mmd` |
-| Decisions and open questions | `decisions.md`, `OPEN_ISSUES.md` |
+| Decisions | `decisions.md` |
 
 ## How to rebuild the data
 From the repository root:

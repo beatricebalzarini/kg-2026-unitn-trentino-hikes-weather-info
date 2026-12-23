@@ -1,6 +1,6 @@
 """Build data/entities/trailheads.json: the starting points of the routes that are useful to reach them.
 
-Run by run_all.py after derive_routes.py. Rules, options and reasons: decisions.md, D13 (OPEN_ISSUES #6 closed).
+Run by run_all.py after derive_routes.py. Rules, options and reasons: decisions.md, D13.
 
   1. candidates: the `start` and `end` points of the routes inside the province, merged when they are linked by
      distances up to MERGE_M (single linkage); the trailhead is at the mean position of its points;

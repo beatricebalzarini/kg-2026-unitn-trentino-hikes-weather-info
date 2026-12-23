@@ -36,4 +36,4 @@ Raw exports not used as a source, and why: `data/clean/unused_sources.md`.
 | Scripts that produce every file, in order | `cleaning/run_all.py` (steps listed in `README.md`, section 9) |
 | Fingerprint (SHA-256) of every output of the last run | `cleaning/last_run_hashes.json` |
 | Provenance of single values | `*_source` fields and `source_dataset` in the entity files (see `SCHEMA.md`) |
-| Decisions taken on the data | `decisions.md`, `OPEN_ISSUES.md` |
+| Decisions taken on the data | `decisions.md` |

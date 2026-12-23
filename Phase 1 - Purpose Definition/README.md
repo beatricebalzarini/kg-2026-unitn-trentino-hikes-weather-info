@@ -16,7 +16,7 @@ Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the e
 | **Final entity files** (one per ER entity type) | `data/entities/` |
 | Elevation model and weather cache (downloaded, not in git) | `data/dem/`, `data/weather/` |
 | ER model (description, Mermaid diagram) | `ER-model.md`, `ER-diagram.mmd` |
-| Decision log, open questions | `decisions.md`, `OPEN_ISSUES.md` |
+| Decision log | `decisions.md` |
 | Report source (Phase 1 section) | `PDEF.tex` (not in git: the report is edited on Overleaf) |
 
 ---
@@ -144,7 +144,7 @@ Three things were not possible with the first exports and needed new Overpass qu
 - **Lakes had no polygons**, so large lakes (Garda) and border glaciers could not be filtered by province → `lakes_geom.json`.
 - **Car parks**: exported for the trailheads; the public ones off the street are cleaned (section 3.4) and used in section 7e.
 
-Solved issues and decisions are in `decisions.md`; the questions still open (two field choices) in `OPEN_ISSUES.md`.
+Solved issues and decisions are in `decisions.md`; no question is left open at the end of the phase.
 
 ---
 
@@ -223,7 +223,7 @@ Checked: the counts coincide with the simulations used for the decisions, and no
 - **Relationships** that need spatial joins: `passesBy`, `nearTo`, with the distances to be fixed (`crosses` is materialised as `routes.municipalities_istat`; the lift line – station link was dropped, D12; `startsNear` is replaced by the trailheads, D14).
 - **Weather link**: the weather is downloaded (section 7b) and the routes have their municipalities (section 7d); the relation `hasWeather` is built in Phase 4.
 - **Metadata** for the catalogue in `Metadata/` (from the `.md` files described here).
-- **Review of the `null` values**: done for the entity files (section 7c); still open: the `mtb_scale` derivation rule and `facilities.on_kept_route`. Also tracked as issue #10 in `OPEN_ISSUES.md`.
+- **Review of the `null` values**: done for the entity files (section 7c); the last two open choices (`mtb_scale` derivation, `facilities.on_kept_route`) were closed at the end of the phase (`decisions.md`, "Closed at the end of the phase").
 
 ---
 
@@ -259,7 +259,7 @@ It runs 23 steps in order (several scripts read the outputs of the previous ones
 |---|---|
 | Every cleaned file: kept/removed fields, rules, checks | `data/clean/<name>.md`, `data/clean/README.md` |
 | Duplicates between files | `data/clean/cross_file_duplicates.md` |
-| Decisions taken, and still open | `decisions.md`, `OPEN_ISSUES.md` |
+| Decisions taken | `decisions.md` |
 | Fields of the final files | `data/entities/SCHEMA.md`, `data/entities/README.md` |
 | Elevation enrichment | `data/entities/dem.md` |
 | Weather (source, rules, thresholds, limits) | `data/entities/weather.md`, `data/entities/weather_manifest.json` |
