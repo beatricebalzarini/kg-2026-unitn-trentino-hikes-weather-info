@@ -13,7 +13,7 @@
  },
  {
   "id": "node/11081826146",
-  "name": "Bivacco – Canal San Bovo",
+  "name": "Bivouac – Canal San Bovo",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -49,7 +49,7 @@
  },
  {
   "id": "node/11138929607",
-  "name": "Bivacco – Rabbi",
+  "name": "Bivouac – Rabbi",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -169,7 +169,7 @@
  },
  {
   "id": "node/12533599534",
-  "name": "Bivacco – Bleggio Superiore",
+  "name": "Bivouac – Bleggio Superiore",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -193,7 +193,7 @@
  },
  {
   "id": "node/13031438527",
-  "name": "Bivacco – Comano Terme",
+  "name": "Bivouac – Comano Terme",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -253,7 +253,7 @@
  },
  {
   "id": "node/14338247556",
-  "name": "Bivacco – Bieno",
+  "name": "Bivouac – Bieno",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -589,7 +589,7 @@
  },
  {
   "id": "node/8599711278",
-  "name": "Bivacco – Stenico",
+  "name": "Bivouac – Stenico",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -1201,7 +1201,7 @@
  },
  {
   "id": "way/125474653",
-  "name": "Rifugio – Peio",
+  "name": "Alpine hut – Peio",
   "category": "alpine_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -1321,7 +1321,7 @@
  },
  {
   "id": "way/1333788905",
-  "name": "Bivacco – Ospedaletto",
+  "name": "Bivouac – Ospedaletto",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -1489,7 +1489,7 @@
  },
  {
   "id": "way/1545964826",
-  "name": "Bivacco – Grigno",
+  "name": "Bivouac – Grigno",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -2341,7 +2341,7 @@
  },
  {
   "id": "way/255119472",
-  "name": "Rifugio – Primiero San Martino di Castrozza",
+  "name": "Alpine hut – Primiero San Martino di Castrozza",
   "category": "alpine_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -3721,7 +3721,7 @@
  },
  {
   "id": "way/627021864",
-  "name": "Bivacco – San Giovanni di Fassa - Sèn Jan",
+  "name": "Bivouac – San Giovanni di Fassa - Sèn Jan",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -4105,7 +4105,7 @@
  },
  {
   "id": "way/80974451",
-  "name": "Bivacco – Riva del Garda",
+  "name": "Bivouac – Riva del Garda",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -4537,7 +4537,7 @@
  },
  {
   "id": "way/95540954",
-  "name": "Bivacco – Rabbi",
+  "name": "Bivouac – Rabbi",
   "category": "wilderness_hut",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -5065,7 +5065,7 @@
  },
  {
   "id": "node/10963827309",
-  "name": "Appartamenti – Riva del Garda",
+  "name": "Apartments – Riva del Garda",
   "category": "apartment",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -6865,7 +6865,7 @@
  },
  {
   "id": "node/12286096015",
-  "name": "Campeggio – Canazei",
+  "name": "Campsite – Canazei",
   "category": "camp_site",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -6913,7 +6913,7 @@
  },
  {
   "id": "node/12321139104",
-  "name": "Campeggio – Valdaone",
+  "name": "Campsite – Valdaone",
   "category": "camp_site",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -8449,7 +8449,7 @@
  },
  {
   "id": "node/13615490737",
-  "name": "Affittacamere – Dimaro Folgarida",
+  "name": "Guest house – Dimaro Folgarida",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -8461,7 +8461,7 @@
  },
  {
   "id": "node/13615592471",
-  "name": "Affittacamere – Vermiglio",
+  "name": "Guest house – Vermiglio",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -8473,7 +8473,7 @@
  },
  {
   "id": "node/13615609654",
-  "name": "Affittacamere – Vermiglio",
+  "name": "Guest house – Vermiglio",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -8953,7 +8953,7 @@
  },
  {
   "id": "node/14161344014",
-  "name": "Appartamenti – Riva del Garda",
+  "name": "Apartments – Riva del Garda",
   "category": "apartment",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -12061,7 +12061,7 @@
  },
  {
   "id": "node/4426899931",
-  "name": "Appartamenti – Roncegno Terme",
+  "name": "Apartments – Roncegno Terme",
   "category": "apartment",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -12517,7 +12517,7 @@
  },
  {
   "id": "node/4806172407",
-  "name": "Affittacamere – Novella",
+  "name": "Guest house – Novella",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -13381,7 +13381,7 @@
  },
  {
   "id": "node/5805928657",
-  "name": "Affittacamere – Rovereto",
+  "name": "Guest house – Rovereto",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -13765,7 +13765,7 @@
  },
  {
   "id": "node/6440299185",
-  "name": "Affittacamere – Ospedaletto",
+  "name": "Guest house – Ospedaletto",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -14785,7 +14785,7 @@
  },
  {
   "id": "node/8506320846",
-  "name": "Affittacamere – Sella Giudicarie",
+  "name": "Guest house – Sella Giudicarie",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -19609,7 +19609,7 @@
  },
  {
   "id": "way/1280784571",
-  "name": "Appartamenti – Volano",
+  "name": "Apartments – Volano",
   "category": "apartment",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -19621,7 +19621,7 @@
  },
  {
   "id": "way/1280784573",
-  "name": "Affittacamere – Volano",
+  "name": "Guest house – Volano",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -25393,7 +25393,7 @@
  },
  {
   "id": "way/58732342",
-  "name": "Affittacamere – Calliano",
+  "name": "Guest house – Calliano",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -25825,7 +25825,7 @@
  },
  {
   "id": "way/59267160",
-  "name": "Affittacamere – Canazei",
+  "name": "Guest house – Canazei",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -27385,7 +27385,7 @@
  },
  {
   "id": "way/60132827",
-  "name": "Appartamenti – Riva del Garda",
+  "name": "Apartments – Riva del Garda",
   "category": "apartment",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -30901,7 +30901,7 @@
  },
  {
   "id": "way/861213043",
-  "name": "Affittacamere – Arco",
+  "name": "Guest house – Arco",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -30913,7 +30913,7 @@
  },
  {
   "id": "way/861213082",
-  "name": "Campeggio – Arco",
+  "name": "Campsite – Arco",
   "category": "camp_site",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -31069,7 +31069,7 @@
  },
  {
   "id": "way/87053504",
-  "name": "Affittacamere – Tione di Trento",
+  "name": "Guest house – Tione di Trento",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -31297,7 +31297,7 @@
  },
  {
   "id": "way/87522022",
-  "name": "Affittacamere – Pinzolo",
+  "name": "Guest house – Pinzolo",
   "category": "guest_house",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -32017,7 +32017,7 @@
  },
  {
   "id": "way/88570127",
-  "name": "Appartamenti – Tenno",
+  "name": "Apartments – Tenno",
   "category": "apartment",
   "offersOvernightStay": true,
   "offersFoodService": null,
@@ -32929,7 +32929,7 @@
  },
  {
   "id": "node/10012750174",
-  "name": "Caffè – Riva del Garda",
+  "name": "Café – Riva del Garda",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -33157,7 +33157,7 @@
  },
  {
   "id": "node/10262794211",
-  "name": "Caffè – Peio",
+  "name": "Café – Peio",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -33433,7 +33433,7 @@
  },
  {
   "id": "node/10694022566",
-  "name": "Caffè – Vermiglio",
+  "name": "Café – Vermiglio",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -33757,7 +33757,7 @@
  },
  {
   "id": "node/10935261238",
-  "name": "Caffè – Altavalle",
+  "name": "Café – Altavalle",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -33841,7 +33841,7 @@
  },
  {
   "id": "node/10994099749",
-  "name": "Caffè – Lavarone",
+  "name": "Café – Lavarone",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -34357,7 +34357,7 @@
  },
  {
   "id": "node/1127041223",
-  "name": "Ristorante – Andalo",
+  "name": "Restaurant – Andalo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -34633,7 +34633,7 @@
  },
  {
   "id": "node/11497347983",
-  "name": "Caffè – Ledro",
+  "name": "Café – Ledro",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -34993,7 +34993,7 @@
  },
  {
   "id": "node/1172385546",
-  "name": "Caffè – Borgo Valsugana",
+  "name": "Café – Borgo Valsugana",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -35461,7 +35461,7 @@
  },
  {
   "id": "node/12076477691",
-  "name": "Ristorante – Riva del Garda",
+  "name": "Restaurant – Riva del Garda",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -35533,7 +35533,7 @@
  },
  {
   "id": "node/12079928707",
-  "name": "Caffè – Terragnolo",
+  "name": "Café – Terragnolo",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -35941,7 +35941,7 @@
  },
  {
   "id": "node/1228464461",
-  "name": "Ristorante – San Giovanni di Fassa - Sèn Jan",
+  "name": "Restaurant – San Giovanni di Fassa - Sèn Jan",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -36169,7 +36169,7 @@
  },
  {
   "id": "node/12526527781",
-  "name": "Ristorante – Avio",
+  "name": "Restaurant – Avio",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -36325,7 +36325,7 @@
  },
  {
   "id": "node/12595723024",
-  "name": "Caffè – Ala",
+  "name": "Café – Ala",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -36433,7 +36433,7 @@
  },
  {
   "id": "node/12655703958",
-  "name": "Ristorante – Segonzano",
+  "name": "Restaurant – Segonzano",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -36925,7 +36925,7 @@
  },
  {
   "id": "node/12966946118",
-  "name": "Ristorante – Ruffré-Mendola",
+  "name": "Restaurant – Ruffré-Mendola",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -36985,7 +36985,7 @@
  },
  {
   "id": "node/13009415118",
-  "name": "Caffè – Borgo Chiese",
+  "name": "Café – Borgo Chiese",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -37345,7 +37345,7 @@
  },
  {
   "id": "node/13125262811",
-  "name": "Caffè – Mezzana",
+  "name": "Café – Mezzana",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -37933,7 +37933,7 @@
  },
  {
   "id": "node/13395663275",
-  "name": "Caffè – Sarnonico",
+  "name": "Café – Sarnonico",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38257,7 +38257,7 @@
  },
  {
   "id": "node/1357188733",
-  "name": "Caffè – San Lorenzo Dorsino",
+  "name": "Café – San Lorenzo Dorsino",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38341,7 +38341,7 @@
  },
  {
   "id": "node/13622887284",
-  "name": "Ristorante – Vallelaghi",
+  "name": "Restaurant – Vallelaghi",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38413,7 +38413,7 @@
  },
  {
   "id": "node/13651531013",
-  "name": "Ristorante – Predazzo",
+  "name": "Restaurant – Predazzo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38425,7 +38425,7 @@
  },
  {
   "id": "node/13651598180",
-  "name": "Ristorante – Campitello di Fassa",
+  "name": "Restaurant – Campitello di Fassa",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38593,7 +38593,7 @@
  },
  {
   "id": "node/13694725675",
-  "name": "Caffè – Peio",
+  "name": "Café – Peio",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38605,7 +38605,7 @@
  },
  {
   "id": "node/13694738714",
-  "name": "Caffè – Vermiglio",
+  "name": "Café – Vermiglio",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38689,7 +38689,7 @@
  },
  {
   "id": "node/13713174969",
-  "name": "Ristorante – Andalo",
+  "name": "Restaurant – Andalo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38701,7 +38701,7 @@
  },
  {
   "id": "node/13727703864",
-  "name": "Caffè – Brentonico",
+  "name": "Café – Brentonico",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -38809,7 +38809,7 @@
  },
  {
   "id": "node/1381612274",
-  "name": "Ristorante – Fai della Paganella",
+  "name": "Restaurant – Fai della Paganella",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39025,7 +39025,7 @@
  },
  {
   "id": "node/13906580344",
-  "name": "Caffè – Caldonazzo",
+  "name": "Café – Caldonazzo",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39313,7 +39313,7 @@
  },
  {
   "id": "node/1407526168",
-  "name": "Caffè – Giovo",
+  "name": "Café – Giovo",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39409,7 +39409,7 @@
  },
  {
   "id": "node/14111751406",
-  "name": "Caffè – Rabbi",
+  "name": "Café – Rabbi",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39433,7 +39433,7 @@
  },
  {
   "id": "node/14119918740",
-  "name": "Caffè – Madruzzo",
+  "name": "Café – Madruzzo",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39445,7 +39445,7 @@
  },
  {
   "id": "node/14119918741",
-  "name": "Ristorante – Madruzzo",
+  "name": "Restaurant – Madruzzo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39457,7 +39457,7 @@
  },
  {
   "id": "node/14122790729",
-  "name": "Caffè – Vallelaghi",
+  "name": "Café – Vallelaghi",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39469,7 +39469,7 @@
  },
  {
   "id": "node/14122790730",
-  "name": "Caffè – Vallelaghi",
+  "name": "Café – Vallelaghi",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39553,7 +39553,7 @@
  },
  {
   "id": "node/14158458717",
-  "name": "Caffè – Bondone",
+  "name": "Café – Bondone",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39613,7 +39613,7 @@
  },
  {
   "id": "node/14173113796",
-  "name": "Ristorante – Peio",
+  "name": "Restaurant – Peio",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39673,7 +39673,7 @@
  },
  {
   "id": "node/14228258394",
-  "name": "Caffè – Trento",
+  "name": "Café – Trento",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -39937,7 +39937,7 @@
  },
  {
   "id": "node/14331372417",
-  "name": "Caffè – Baselga di Piné",
+  "name": "Café – Baselga di Piné",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -40621,7 +40621,7 @@
  },
  {
   "id": "node/1562362389",
-  "name": "Ristorante – Storo",
+  "name": "Restaurant – Storo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -40813,7 +40813,7 @@
  },
  {
   "id": "node/1614314404",
-  "name": "Caffè – Ton",
+  "name": "Café – Ton",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -41605,7 +41605,7 @@
  },
  {
   "id": "node/1794791095",
-  "name": "Ristorante – Dimaro Folgarida",
+  "name": "Restaurant – Dimaro Folgarida",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -41629,7 +41629,7 @@
  },
  {
   "id": "node/1805481883",
-  "name": "Caffè – Caldes",
+  "name": "Café – Caldes",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -41737,7 +41737,7 @@
  },
  {
   "id": "node/1821410699",
-  "name": "Caffè – Scurelle",
+  "name": "Café – Scurelle",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -41785,7 +41785,7 @@
  },
  {
   "id": "node/1833250953",
-  "name": "Caffè – Trento",
+  "name": "Café – Trento",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -41881,7 +41881,7 @@
  },
  {
   "id": "node/1866311120",
-  "name": "Caffè – Peio",
+  "name": "Café – Peio",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -42037,7 +42037,7 @@
  },
  {
   "id": "node/1889737945",
-  "name": "Ristorante – Trento",
+  "name": "Restaurant – Trento",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -42409,7 +42409,7 @@
  },
  {
   "id": "node/2056798304",
-  "name": "Ristorante – Mezzana",
+  "name": "Restaurant – Mezzana",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -42505,7 +42505,7 @@
  },
  {
   "id": "node/2109610107",
-  "name": "Ristorante – Brentonico",
+  "name": "Restaurant – Brentonico",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -42805,7 +42805,7 @@
  },
  {
   "id": "node/2171057706",
-  "name": "Caffè – Rovereto",
+  "name": "Café – Rovereto",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -42853,7 +42853,7 @@
  },
  {
   "id": "node/2185695786",
-  "name": "Caffè – Mezzocorona",
+  "name": "Café – Mezzocorona",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43045,7 +43045,7 @@
  },
  {
   "id": "node/2235869689",
-  "name": "Caffè – Primiero San Martino di Castrozza",
+  "name": "Café – Primiero San Martino di Castrozza",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43093,7 +43093,7 @@
  },
  {
   "id": "node/2262105232",
-  "name": "Caffè – Predaia",
+  "name": "Café – Predaia",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43153,7 +43153,7 @@
  },
  {
   "id": "node/2305973682",
-  "name": "Ristorante – Ledro",
+  "name": "Restaurant – Ledro",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43273,7 +43273,7 @@
  },
  {
   "id": "node/2321204058",
-  "name": "Caffè – Castelnuovo",
+  "name": "Café – Castelnuovo",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43297,7 +43297,7 @@
  },
  {
   "id": "node/2338572873",
-  "name": "Caffè – Castel Ivano",
+  "name": "Café – Castel Ivano",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43357,7 +43357,7 @@
  },
  {
   "id": "node/2351214905",
-  "name": "Caffè – Trento",
+  "name": "Café – Trento",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43789,7 +43789,7 @@
  },
  {
   "id": "node/2416095112",
-  "name": "Ristorante – Storo",
+  "name": "Restaurant – Storo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43801,7 +43801,7 @@
  },
  {
   "id": "node/2418179246",
-  "name": "Caffè – Torcegno",
+  "name": "Café – Torcegno",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -43957,7 +43957,7 @@
  },
  {
   "id": "node/2458634962",
-  "name": "Ristorante – Bondone",
+  "name": "Restaurant – Bondone",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -44209,7 +44209,7 @@
  },
  {
   "id": "node/2509331932",
-  "name": "Caffè – Rovereto",
+  "name": "Café – Rovereto",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -45781,7 +45781,7 @@
  },
  {
   "id": "node/2888545663",
-  "name": "Ristorante – Vallarsa",
+  "name": "Restaurant – Vallarsa",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -45901,7 +45901,7 @@
  },
  {
   "id": "node/2906289314",
-  "name": "Caffè – Borgo Valsugana",
+  "name": "Café – Borgo Valsugana",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -45985,7 +45985,7 @@
  },
  {
   "id": "node/2929050449",
-  "name": "Ristorante – Molveno",
+  "name": "Restaurant – Molveno",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -46285,7 +46285,7 @@
  },
  {
   "id": "node/298086065",
-  "name": "Caffè – Trento",
+  "name": "Café – Trento",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -46477,7 +46477,7 @@
  },
  {
   "id": "node/303821900",
-  "name": "Caffè – Arco",
+  "name": "Café – Arco",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -46705,7 +46705,7 @@
  },
  {
   "id": "node/3079108426",
-  "name": "Ristorante – Scurelle",
+  "name": "Restaurant – Scurelle",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -47101,7 +47101,7 @@
  },
  {
   "id": "node/3234670151",
-  "name": "Caffè – Castello Tesino",
+  "name": "Café – Castello Tesino",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -47113,7 +47113,7 @@
  },
  {
   "id": "node/3234670872",
-  "name": "Ristorante – Castello Tesino",
+  "name": "Restaurant – Castello Tesino",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -47209,7 +47209,7 @@
  },
  {
   "id": "node/3267843891",
-  "name": "Caffè – Castello Tesino",
+  "name": "Café – Castello Tesino",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -47545,7 +47545,7 @@
  },
  {
   "id": "node/3382157053",
-  "name": "Caffè – Roncegno Terme",
+  "name": "Café – Roncegno Terme",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -47605,7 +47605,7 @@
  },
  {
   "id": "node/3400385705",
-  "name": "Caffè – Torcegno",
+  "name": "Café – Torcegno",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -48565,7 +48565,7 @@
  },
  {
   "id": "node/3934055421",
-  "name": "Caffè – Borgo Valsugana",
+  "name": "Café – Borgo Valsugana",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -48913,7 +48913,7 @@
  },
  {
   "id": "node/4057342002",
-  "name": "Ristorante – Vallarsa",
+  "name": "Restaurant – Vallarsa",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -48925,7 +48925,7 @@
  },
  {
   "id": "node/4065650341",
-  "name": "Ristorante – Pieve Tesino",
+  "name": "Restaurant – Pieve Tesino",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -49225,7 +49225,7 @@
  },
  {
   "id": "node/417409269",
-  "name": "Ristorante – Rovereto",
+  "name": "Restaurant – Rovereto",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -49369,7 +49369,7 @@
  },
  {
   "id": "node/4202838209",
-  "name": "Ristorante – Scurelle",
+  "name": "Restaurant – Scurelle",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -49705,7 +49705,7 @@
  },
  {
   "id": "node/427963784",
-  "name": "Caffè – Trento",
+  "name": "Café – Trento",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -49837,7 +49837,7 @@
  },
  {
   "id": "node/4294950135",
-  "name": "Caffè – Bieno",
+  "name": "Café – Bieno",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -50593,7 +50593,7 @@
  },
  {
   "id": "node/4357712766",
-  "name": "Caffè – Novella",
+  "name": "Café – Novella",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -50917,7 +50917,7 @@
  },
  {
   "id": "node/4426899933",
-  "name": "Caffè – Roncegno Terme",
+  "name": "Café – Roncegno Terme",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -51013,7 +51013,7 @@
  },
  {
   "id": "node/4456504126",
-  "name": "Caffè – Ledro",
+  "name": "Café – Ledro",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -51097,7 +51097,7 @@
  },
  {
   "id": "node/4512507232",
-  "name": "Caffè – Pieve Tesino",
+  "name": "Café – Pieve Tesino",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -51181,7 +51181,7 @@
  },
  {
   "id": "node/4570308788",
-  "name": "Caffè – Ospedaletto",
+  "name": "Café – Ospedaletto",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -52381,7 +52381,7 @@
  },
  {
   "id": "node/5077692981",
-  "name": "Caffè – Ala",
+  "name": "Café – Ala",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -53005,7 +53005,7 @@
  },
  {
   "id": "node/5506653050",
-  "name": "Ristorante – Ruffré-Mendola",
+  "name": "Restaurant – Ruffré-Mendola",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -53497,7 +53497,7 @@
  },
  {
   "id": "node/5662788361",
-  "name": "Ristorante – Caldonazzo",
+  "name": "Restaurant – Caldonazzo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -53533,7 +53533,7 @@
  },
  {
   "id": "node/5674787329",
-  "name": "Caffè – Rovereto",
+  "name": "Café – Rovereto",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -53725,7 +53725,7 @@
  },
  {
   "id": "node/5769878552",
-  "name": "Ristorante – Avio",
+  "name": "Restaurant – Avio",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -54085,7 +54085,7 @@
  },
  {
   "id": "node/5859346986",
-  "name": "Caffè – Riva del Garda",
+  "name": "Café – Riva del Garda",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -54769,7 +54769,7 @@
  },
  {
   "id": "node/6341426156",
-  "name": "Ristorante – Pinzolo",
+  "name": "Restaurant – Pinzolo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -54829,7 +54829,7 @@
  },
  {
   "id": "node/6397206520",
-  "name": "Caffè – Tesero",
+  "name": "Café – Tesero",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -55357,7 +55357,7 @@
  },
  {
   "id": "node/6710263604",
-  "name": "Ristorante – Vermiglio",
+  "name": "Restaurant – Vermiglio",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -55429,7 +55429,7 @@
  },
  {
   "id": "node/6736161992",
-  "name": "Ristorante – Vermiglio",
+  "name": "Restaurant – Vermiglio",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -55633,7 +55633,7 @@
  },
  {
   "id": "node/702251265",
-  "name": "Ristorante – Ala",
+  "name": "Restaurant – Ala",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -55717,7 +55717,7 @@
  },
  {
   "id": "node/7060626210",
-  "name": "Ristorante – Canazei",
+  "name": "Restaurant – Canazei",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -56317,7 +56317,7 @@
  },
  {
   "id": "node/7770051030",
-  "name": "Ristorante – Canazei",
+  "name": "Restaurant – Canazei",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -56737,7 +56737,7 @@
  },
  {
   "id": "node/806380609",
-  "name": "Caffè – Trento",
+  "name": "Café – Trento",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -56965,7 +56965,7 @@
  },
  {
   "id": "node/837195066",
-  "name": "Ristorante – Scurelle",
+  "name": "Restaurant – Scurelle",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -56977,7 +56977,7 @@
  },
  {
   "id": "node/837845204",
-  "name": "Caffè – Scurelle",
+  "name": "Café – Scurelle",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -57445,7 +57445,7 @@
  },
  {
   "id": "node/862967050",
-  "name": "Ristorante – Levico Terme",
+  "name": "Restaurant – Levico Terme",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -57457,7 +57457,7 @@
  },
  {
   "id": "node/863822467",
-  "name": "Ristorante – Pergine Valsugana",
+  "name": "Restaurant – Pergine Valsugana",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -59065,7 +59065,7 @@
  },
  {
   "id": "node/9156063622",
-  "name": "Caffè – Trento",
+  "name": "Café – Trento",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -59233,7 +59233,7 @@
  },
  {
   "id": "node/931627393",
-  "name": "Caffè – Altavalle",
+  "name": "Café – Altavalle",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -59245,7 +59245,7 @@
  },
  {
   "id": "node/931627410",
-  "name": "Caffè – Altavalle",
+  "name": "Café – Altavalle",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -59317,7 +59317,7 @@
  },
  {
   "id": "node/937687505",
-  "name": "Caffè – Segonzano",
+  "name": "Café – Segonzano",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -60709,7 +60709,7 @@
  },
  {
   "id": "node/9885619519",
-  "name": "Caffè – Vallelaghi",
+  "name": "Café – Vallelaghi",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -61129,7 +61129,7 @@
  },
  {
   "id": "way/1004053170",
-  "name": "Caffè – Trento",
+  "name": "Café – Trento",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -61525,7 +61525,7 @@
  },
  {
   "id": "way/1136138478",
-  "name": "Ristorante – Cles",
+  "name": "Restaurant – Cles",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -61969,7 +61969,7 @@
  },
  {
   "id": "way/1234926905",
-  "name": "Caffè – Ledro",
+  "name": "Café – Ledro",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -62053,7 +62053,7 @@
  },
  {
   "id": "way/127102539",
-  "name": "Ristorante – San Michele all'Adige",
+  "name": "Restaurant – San Michele all'Adige",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -62101,7 +62101,7 @@
  },
  {
   "id": "way/1280594758",
-  "name": "Ristorante – Nomi",
+  "name": "Restaurant – Nomi",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -62173,7 +62173,7 @@
  },
  {
   "id": "way/1283288690",
-  "name": "Ristorante – Nogaredo",
+  "name": "Restaurant – Nogaredo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -62257,7 +62257,7 @@
  },
  {
   "id": "way/134065951",
-  "name": "Caffè – Spormaggiore",
+  "name": "Café – Spormaggiore",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -63133,7 +63133,7 @@
  },
  {
   "id": "way/207360813",
-  "name": "Caffè – Primiero San Martino di Castrozza",
+  "name": "Café – Primiero San Martino di Castrozza",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -63373,7 +63373,7 @@
  },
  {
   "id": "way/229221034",
-  "name": "Caffè – Castello Tesino",
+  "name": "Café – Castello Tesino",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -63625,7 +63625,7 @@
  },
  {
   "id": "way/245305386",
-  "name": "Ristorante – Brentonico",
+  "name": "Restaurant – Brentonico",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -64453,7 +64453,7 @@
  },
  {
   "id": "way/368209215",
-  "name": "Ristorante – Avio",
+  "name": "Restaurant – Avio",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -64597,7 +64597,7 @@
  },
  {
   "id": "way/384982796",
-  "name": "Ristorante – San Lorenzo Dorsino",
+  "name": "Restaurant – San Lorenzo Dorsino",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -64873,7 +64873,7 @@
  },
  {
   "id": "way/434443300",
-  "name": "Caffè – Albiano",
+  "name": "Café – Albiano",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -64921,7 +64921,7 @@
  },
  {
   "id": "way/437868415",
-  "name": "Caffè – Rabbi",
+  "name": "Café – Rabbi",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -64993,7 +64993,7 @@
  },
  {
   "id": "way/449036456",
-  "name": "Ristorante – Predazzo",
+  "name": "Restaurant – Predazzo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -65077,7 +65077,7 @@
  },
  {
   "id": "way/491909836",
-  "name": "Ristorante – Avio",
+  "name": "Restaurant – Avio",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -65449,7 +65449,7 @@
  },
  {
   "id": "way/59296576",
-  "name": "Ristorante – Canazei",
+  "name": "Restaurant – Canazei",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -66037,7 +66037,7 @@
  },
  {
   "id": "way/67331503",
-  "name": "Ristorante – Brentonico",
+  "name": "Restaurant – Brentonico",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -66577,7 +66577,7 @@
  },
  {
   "id": "way/71550218",
-  "name": "Ristorante – Isera",
+  "name": "Restaurant – Isera",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -66637,7 +66637,7 @@
  },
  {
   "id": "way/72527979",
-  "name": "Caffè – Mezzolombardo",
+  "name": "Café – Mezzolombardo",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -66673,7 +66673,7 @@
  },
  {
   "id": "way/72735951",
-  "name": "Ristorante – Mori",
+  "name": "Restaurant – Mori",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -66793,7 +66793,7 @@
  },
  {
   "id": "way/73496855",
-  "name": "Ristorante – Mori",
+  "name": "Restaurant – Mori",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -67177,7 +67177,7 @@
  },
  {
   "id": "way/80529925",
-  "name": "Caffè – Cles",
+  "name": "Café – Cles",
   "category": "cafe",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -67237,7 +67237,7 @@
  },
  {
   "id": "way/81276183",
-  "name": "Ristorante – Besenello",
+  "name": "Restaurant – Besenello",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -67309,7 +67309,7 @@
  },
  {
   "id": "way/81550228",
-  "name": "Ristorante – Isera",
+  "name": "Restaurant – Isera",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -67429,7 +67429,7 @@
  },
  {
   "id": "way/83913962",
-  "name": "Ristorante – Madruzzo",
+  "name": "Restaurant – Madruzzo",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -67693,7 +67693,7 @@
  },
  {
   "id": "way/87555295",
-  "name": "Ristorante – Calliano",
+  "name": "Restaurant – Calliano",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -67945,7 +67945,7 @@
  },
  {
   "id": "way/912882570",
-  "name": "Ristorante – Mori",
+  "name": "Restaurant – Mori",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -67957,7 +67957,7 @@
  },
  {
   "id": "way/913911553",
-  "name": "Ristorante – Mori",
+  "name": "Restaurant – Mori",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,
@@ -67993,7 +67993,7 @@
  },
  {
   "id": "way/93462452",
-  "name": "Ristorante – Brentonico",
+  "name": "Restaurant – Brentonico",
   "category": "restaurant",
   "offersOvernightStay": false,
   "offersFoodService": true,

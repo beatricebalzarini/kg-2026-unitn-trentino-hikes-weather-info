@@ -157,7 +157,7 @@
  },
  {
   "id": "node/10036413202",
-  "name": "Stazione impianto – Giustino",
+  "name": "Lift station – Giustino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -170,7 +170,7 @@
  },
  {
   "id": "node/10036413203",
-  "name": "Stazione impianto – Giustino",
+  "name": "Lift station – Giustino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -183,7 +183,7 @@
  },
  {
   "id": "node/10053723423",
-  "name": "Fermata bus – Trambileno",
+  "name": "Bus stop – Trambileno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -209,7 +209,7 @@
  },
  {
   "id": "node/10057048111",
-  "name": "Fermata bus – Altopiano della Vigolana",
+  "name": "Bus stop – Altopiano della Vigolana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -313,7 +313,7 @@
  },
  {
   "id": "node/10156538085",
-  "name": "Fermata bus – Civezzano",
+  "name": "Bus stop – Civezzano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -339,7 +339,7 @@
  },
  {
   "id": "node/10156538089",
-  "name": "Fermata bus – Civezzano",
+  "name": "Bus stop – Civezzano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -352,7 +352,7 @@
  },
  {
   "id": "node/10156538094",
-  "name": "Fermata bus – Civezzano",
+  "name": "Bus stop – Civezzano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -365,7 +365,7 @@
  },
  {
   "id": "node/10156538095",
-  "name": "Fermata bus – Civezzano",
+  "name": "Bus stop – Civezzano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -404,7 +404,7 @@
  },
  {
   "id": "node/10156538326",
-  "name": "Fermata bus – Civezzano",
+  "name": "Bus stop – Civezzano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -1015,7 +1015,7 @@
  },
  {
   "id": "node/10262794051",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -1236,7 +1236,7 @@
  },
  {
   "id": "node/10548335763",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -1249,7 +1249,7 @@
  },
  {
   "id": "node/10548335764",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -1964,7 +1964,7 @@
  },
  {
   "id": "node/1071219140",
-  "name": "Stazione impianto – Castello Tesino",
+  "name": "Lift station – Castello Tesino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -1977,7 +1977,7 @@
  },
  {
   "id": "node/1071219143",
-  "name": "Stazione impianto – Castello Tesino",
+  "name": "Lift station – Castello Tesino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -1990,7 +1990,7 @@
  },
  {
   "id": "node/1071219160",
-  "name": "Stazione impianto – Castello Tesino",
+  "name": "Lift station – Castello Tesino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -2003,7 +2003,7 @@
  },
  {
   "id": "node/1071243141",
-  "name": "Stazione impianto – Castello Tesino",
+  "name": "Lift station – Castello Tesino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -2107,7 +2107,7 @@
  },
  {
   "id": "node/10767075080",
-  "name": "Fermata bus – Stenico",
+  "name": "Bus stop – Stenico",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -2458,7 +2458,7 @@
  },
  {
   "id": "node/11006215994",
-  "name": "Fermata bus – Frassilongo - Garait",
+  "name": "Bus stop – Frassilongo - Garait",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -2562,7 +2562,7 @@
  },
  {
   "id": "node/11072010190",
-  "name": "Fermata bus – Capriana",
+  "name": "Bus stop – Capriana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -2614,7 +2614,7 @@
  },
  {
   "id": "node/1108425657",
-  "name": "Fermata bus – Levico Terme",
+  "name": "Bus stop – Levico Terme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -2783,7 +2783,7 @@
  },
  {
   "id": "node/11159757135",
-  "name": "Fermata bus – Trambileno",
+  "name": "Bus stop – Trambileno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -2861,7 +2861,7 @@
  },
  {
   "id": "node/1118530198",
-  "name": "Stazione impianto – Lavarone",
+  "name": "Lift station – Lavarone",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -2887,7 +2887,7 @@
  },
  {
   "id": "node/1118530227",
-  "name": "Stazione impianto – Lavarone",
+  "name": "Lift station – Lavarone",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -2939,7 +2939,7 @@
  },
  {
   "id": "node/1119794193",
-  "name": "Stazione impianto – Lusérn - Luserna",
+  "name": "Lift station – Lusérn - Luserna",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -2952,7 +2952,7 @@
  },
  {
   "id": "node/1119794212",
-  "name": "Stazione impianto – Lavarone",
+  "name": "Lift station – Lavarone",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -2991,7 +2991,7 @@
  },
  {
   "id": "node/1119794239",
-  "name": "Stazione impianto – Lusérn - Luserna",
+  "name": "Lift station – Lusérn - Luserna",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -3004,7 +3004,7 @@
  },
  {
   "id": "node/1119794242",
-  "name": "Stazione impianto – Lavarone",
+  "name": "Lift station – Lavarone",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -3017,7 +3017,7 @@
  },
  {
   "id": "node/11204766091",
-  "name": "Fermata bus – Riva del Garda",
+  "name": "Bus stop – Riva del Garda",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -3043,7 +3043,7 @@
  },
  {
   "id": "node/1122649692",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -3056,7 +3056,7 @@
  },
  {
   "id": "node/1122649927",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -3472,7 +3472,7 @@
  },
  {
   "id": "node/1126287667",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -3706,7 +3706,7 @@
  },
  {
   "id": "node/1126419689",
-  "name": "Fermata bus – Spormaggiore",
+  "name": "Bus stop – Spormaggiore",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -3758,7 +3758,7 @@
  },
  {
   "id": "node/1126514042",
-  "name": "Fermata bus – Cavedago",
+  "name": "Bus stop – Cavedago",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -3927,7 +3927,7 @@
  },
  {
   "id": "node/1126514844",
-  "name": "Fermata bus – Cavedago",
+  "name": "Bus stop – Cavedago",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -4044,7 +4044,7 @@
  },
  {
   "id": "node/11302998308",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -4070,7 +4070,7 @@
  },
  {
   "id": "node/1131446799",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -4096,7 +4096,7 @@
  },
  {
   "id": "node/1131446837",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -4148,7 +4148,7 @@
  },
  {
   "id": "node/1131446877",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -4486,7 +4486,7 @@
  },
  {
   "id": "node/11522206286",
-  "name": "Fermata bus – Ledro",
+  "name": "Bus stop – Ledro",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -4681,7 +4681,7 @@
  },
  {
   "id": "node/11559713800",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -4707,7 +4707,7 @@
  },
  {
   "id": "node/11569515180",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -4720,7 +4720,7 @@
  },
  {
   "id": "node/11569515181",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -4798,7 +4798,7 @@
  },
  {
   "id": "node/11618931896",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -4837,7 +4837,7 @@
  },
  {
   "id": "node/1162788383",
-  "name": "Fermata bus – Valfloriana",
+  "name": "Bus stop – Valfloriana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -4902,7 +4902,7 @@
  },
  {
   "id": "node/1162788430",
-  "name": "Fermata bus – Valfloriana",
+  "name": "Bus stop – Valfloriana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -4928,7 +4928,7 @@
  },
  {
   "id": "node/1162788457",
-  "name": "Fermata bus – Valfloriana",
+  "name": "Bus stop – Valfloriana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -4941,7 +4941,7 @@
  },
  {
   "id": "node/1162788461",
-  "name": "Fermata bus – Valfloriana",
+  "name": "Bus stop – Valfloriana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -5006,7 +5006,7 @@
  },
  {
   "id": "node/1175115843",
-  "name": "Fermata bus – Ton",
+  "name": "Bus stop – Ton",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -5019,7 +5019,7 @@
  },
  {
   "id": "node/1175115900",
-  "name": "Fermata bus – Ton",
+  "name": "Bus stop – Ton",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -5045,7 +5045,7 @@
  },
  {
   "id": "node/1175116370",
-  "name": "Fermata bus – Ton",
+  "name": "Bus stop – Ton",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -5110,7 +5110,7 @@
  },
  {
   "id": "node/11777915192",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -5240,7 +5240,7 @@
  },
  {
   "id": "node/11903767579",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -5253,7 +5253,7 @@
  },
  {
   "id": "node/11903767601",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -5266,7 +5266,7 @@
  },
  {
   "id": "node/11903767605",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -5279,7 +5279,7 @@
  },
  {
   "id": "node/11903767608",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -5292,7 +5292,7 @@
  },
  {
   "id": "node/11903796069",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -5305,7 +5305,7 @@
  },
  {
   "id": "node/11903796070",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -5344,7 +5344,7 @@
  },
  {
   "id": "node/1190871842",
-  "name": "Fermata bus – Albiano",
+  "name": "Bus stop – Albiano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -5370,7 +5370,7 @@
  },
  {
   "id": "node/1193005152",
-  "name": "Stazione impianto – Lavarone",
+  "name": "Lift station – Lavarone",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -5383,7 +5383,7 @@
  },
  {
   "id": "node/1193005178",
-  "name": "Stazione impianto – Lavarone",
+  "name": "Lift station – Lavarone",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -5591,7 +5591,7 @@
  },
  {
   "id": "node/11959145467",
-  "name": "Fermata bus – Scurelle",
+  "name": "Bus stop – Scurelle",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -5604,7 +5604,7 @@
  },
  {
   "id": "node/11959152876",
-  "name": "Fermata bus – Castel Ivano",
+  "name": "Bus stop – Castel Ivano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -5773,7 +5773,7 @@
  },
  {
   "id": "node/11977968764",
-  "name": "Fermata bus – Ville di Fiemme",
+  "name": "Bus stop – Ville di Fiemme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -5968,7 +5968,7 @@
  },
  {
   "id": "node/12009825786",
-  "name": "Fermata bus – Civezzano",
+  "name": "Bus stop – Civezzano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -6241,7 +6241,7 @@
  },
  {
   "id": "node/12120879756",
-  "name": "Fermata bus – Borgo d'Anaunia",
+  "name": "Bus stop – Borgo d'Anaunia",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -6332,7 +6332,7 @@
  },
  {
   "id": "node/12173033307",
-  "name": "Fermata bus – Brentonico",
+  "name": "Bus stop – Brentonico",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -6345,7 +6345,7 @@
  },
  {
   "id": "node/12173117508",
-  "name": "Fermata bus – Brentonico",
+  "name": "Bus stop – Brentonico",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -6462,7 +6462,7 @@
  },
  {
   "id": "node/12192694483",
-  "name": "Fermata bus – Brentonico",
+  "name": "Bus stop – Brentonico",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -6683,7 +6683,7 @@
  },
  {
   "id": "node/1230700112",
-  "name": "Stazione impianto – Commezzadura",
+  "name": "Lift station – Commezzadura",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -6696,7 +6696,7 @@
  },
  {
   "id": "node/1230700212",
-  "name": "Stazione impianto – Mezzana",
+  "name": "Lift station – Mezzana",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -6748,7 +6748,7 @@
  },
  {
   "id": "node/1231572764",
-  "name": "Stazione impianto – Tre Ville",
+  "name": "Lift station – Tre Ville",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -6787,7 +6787,7 @@
  },
  {
   "id": "node/12379769617",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -6969,7 +6969,7 @@
  },
  {
   "id": "node/12641857803",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -7034,7 +7034,7 @@
  },
  {
   "id": "node/1268937582",
-  "name": "Fermata bus – Mezzolombardo",
+  "name": "Bus stop – Mezzolombardo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -10206,7 +10206,7 @@
  },
  {
   "id": "node/12882816356",
-  "name": "Fermata bus – Storo",
+  "name": "Bus stop – Storo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -10219,7 +10219,7 @@
  },
  {
   "id": "node/12882816357",
-  "name": "Fermata bus – Storo",
+  "name": "Bus stop – Storo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -10479,7 +10479,7 @@
  },
  {
   "id": "node/12888100755",
-  "name": "Fermata bus – Storo",
+  "name": "Bus stop – Storo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -10505,7 +10505,7 @@
  },
  {
   "id": "node/12895866219",
-  "name": "Fermata bus – Storo",
+  "name": "Bus stop – Storo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -10583,7 +10583,7 @@
  },
  {
   "id": "node/1291659049",
-  "name": "Fermata bus – Lavis",
+  "name": "Bus stop – Lavis",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -10752,7 +10752,7 @@
  },
  {
   "id": "node/12922736588",
-  "name": "Fermata bus – Ala",
+  "name": "Bus stop – Ala",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -11428,7 +11428,7 @@
  },
  {
   "id": "node/12943487866",
-  "name": "Fermata bus – Cavalese",
+  "name": "Bus stop – Cavalese",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -12871,7 +12871,7 @@
  },
  {
   "id": "node/12967356910",
-  "name": "Fermata bus – Borgo Chiese",
+  "name": "Bus stop – Borgo Chiese",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -12884,7 +12884,7 @@
  },
  {
   "id": "node/12969321646",
-  "name": "Fermata bus – Borgo Chiese",
+  "name": "Bus stop – Borgo Chiese",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -12897,7 +12897,7 @@
  },
  {
   "id": "node/12972065359",
-  "name": "Fermata bus – Borgo Chiese",
+  "name": "Bus stop – Borgo Chiese",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -12910,7 +12910,7 @@
  },
  {
   "id": "node/12972065360",
-  "name": "Fermata bus – Borgo Chiese",
+  "name": "Bus stop – Borgo Chiese",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -12923,7 +12923,7 @@
  },
  {
   "id": "node/12972120902",
-  "name": "Fermata bus – Pieve di Bono-Prezzo",
+  "name": "Bus stop – Pieve di Bono-Prezzo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -13261,7 +13261,7 @@
  },
  {
   "id": "node/12981527320",
-  "name": "Fermata bus – Sella Giudicarie",
+  "name": "Bus stop – Sella Giudicarie",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -13677,7 +13677,7 @@
  },
  {
   "id": "node/12987957261",
-  "name": "Fermata bus – Borgo Chiese",
+  "name": "Bus stop – Borgo Chiese",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -18136,7 +18136,7 @@
  },
  {
   "id": "node/13021731792",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -18461,7 +18461,7 @@
  },
  {
   "id": "node/13038081947",
-  "name": "Fermata bus – Vallelaghi",
+  "name": "Bus stop – Vallelaghi",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -19254,7 +19254,7 @@
  },
  {
   "id": "node/13046310889",
-  "name": "Fermata bus – Vallelaghi",
+  "name": "Bus stop – Vallelaghi",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -19813,7 +19813,7 @@
  },
  {
   "id": "node/13059034223",
-  "name": "Fermata bus – Vallelaghi",
+  "name": "Bus stop – Vallelaghi",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -19826,7 +19826,7 @@
  },
  {
   "id": "node/13059034233",
-  "name": "Fermata bus – Vallelaghi",
+  "name": "Bus stop – Vallelaghi",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20164,7 +20164,7 @@
  },
  {
   "id": "node/13155990332",
-  "name": "Stazione impianto – Mazzin",
+  "name": "Lift station – Mazzin",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -20216,7 +20216,7 @@
  },
  {
   "id": "node/13161449981",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -20229,7 +20229,7 @@
  },
  {
   "id": "node/13164935444",
-  "name": "Fermata bus – Grigno",
+  "name": "Bus stop – Grigno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -20242,7 +20242,7 @@
  },
  {
   "id": "node/13164935447",
-  "name": "Fermata bus – Grigno",
+  "name": "Bus stop – Grigno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -20268,7 +20268,7 @@
  },
  {
   "id": "node/1333500027",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20333,7 +20333,7 @@
  },
  {
   "id": "node/13395855707",
-  "name": "Fermata bus – Caldes",
+  "name": "Bus stop – Caldes",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20424,7 +20424,7 @@
  },
  {
   "id": "node/13483389802",
-  "name": "Fermata bus – Castel Ivano",
+  "name": "Bus stop – Castel Ivano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -20437,7 +20437,7 @@
  },
  {
   "id": "node/13503320168",
-  "name": "Fermata bus – Comano Terme",
+  "name": "Bus stop – Comano Terme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20476,7 +20476,7 @@
  },
  {
   "id": "node/13516909833",
-  "name": "Fermata bus – Bleggio Superiore",
+  "name": "Bus stop – Bleggio Superiore",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20489,7 +20489,7 @@
  },
  {
   "id": "node/13516909834",
-  "name": "Fermata bus – Bleggio Superiore",
+  "name": "Bus stop – Bleggio Superiore",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20554,7 +20554,7 @@
  },
  {
   "id": "node/13553667131",
-  "name": "Fermata bus – Riva del Garda",
+  "name": "Bus stop – Riva del Garda",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20567,7 +20567,7 @@
  },
  {
   "id": "node/1356089885",
-  "name": "Stazione impianto – Tre Ville",
+  "name": "Lift station – Tre Ville",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -20580,7 +20580,7 @@
  },
  {
   "id": "node/1356089886",
-  "name": "Stazione impianto – Tre Ville",
+  "name": "Lift station – Tre Ville",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -20593,7 +20593,7 @@
  },
  {
   "id": "node/1356089887",
-  "name": "Stazione impianto – Tre Ville",
+  "name": "Lift station – Tre Ville",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -20606,7 +20606,7 @@
  },
  {
   "id": "node/1356089888",
-  "name": "Stazione impianto – Tre Ville",
+  "name": "Lift station – Tre Ville",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -20671,7 +20671,7 @@
  },
  {
   "id": "node/13585288237",
-  "name": "Fermata bus – Fiavé",
+  "name": "Bus stop – Fiavé",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20723,7 +20723,7 @@
  },
  {
   "id": "node/13614638155",
-  "name": "Fermata bus – Stenico",
+  "name": "Bus stop – Stenico",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20736,7 +20736,7 @@
  },
  {
   "id": "node/13616574019",
-  "name": "Fermata bus – Stenico",
+  "name": "Bus stop – Stenico",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -20944,7 +20944,7 @@
  },
  {
   "id": "node/1363982134",
-  "name": "Fermata bus – Vallelaghi",
+  "name": "Bus stop – Vallelaghi",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -21347,7 +21347,7 @@
  },
  {
   "id": "node/1371177644",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -21360,7 +21360,7 @@
  },
  {
   "id": "node/1371177657",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -21438,7 +21438,7 @@
  },
  {
   "id": "node/13771427051",
-  "name": "Fermata bus – Isera",
+  "name": "Bus stop – Isera",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -21464,7 +21464,7 @@
  },
  {
   "id": "node/1381050928",
-  "name": "Fermata bus – Spormaggiore",
+  "name": "Bus stop – Spormaggiore",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -21516,7 +21516,7 @@
  },
  {
   "id": "node/13845521101",
-  "name": "Fermata bus – Vallelaghi",
+  "name": "Bus stop – Vallelaghi",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -21568,7 +21568,7 @@
  },
  {
   "id": "node/13861580063",
-  "name": "Fermata bus – Dro",
+  "name": "Bus stop – Dro",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -21711,7 +21711,7 @@
  },
  {
   "id": "node/13887161212",
-  "name": "Fermata bus – Dro",
+  "name": "Bus stop – Dro",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -21724,7 +21724,7 @@
  },
  {
   "id": "node/13890093444",
-  "name": "Fermata bus – Sanzeno",
+  "name": "Bus stop – Sanzeno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -21737,7 +21737,7 @@
  },
  {
   "id": "node/13891828355",
-  "name": "Fermata bus – Cavedine",
+  "name": "Bus stop – Cavedine",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -21750,7 +21750,7 @@
  },
  {
   "id": "node/13891828365",
-  "name": "Fermata bus – Cavedine",
+  "name": "Bus stop – Cavedine",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -22075,7 +22075,7 @@
  },
  {
   "id": "node/14072334677",
-  "name": "Fermata bus – Folgaria",
+  "name": "Bus stop – Folgaria",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22088,7 +22088,7 @@
  },
  {
   "id": "node/14074454232",
-  "name": "Fermata bus – Folgaria",
+  "name": "Bus stop – Folgaria",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22101,7 +22101,7 @@
  },
  {
   "id": "node/14074454233",
-  "name": "Fermata bus – Folgaria",
+  "name": "Bus stop – Folgaria",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22114,7 +22114,7 @@
  },
  {
   "id": "node/14074454257",
-  "name": "Fermata bus – Folgaria",
+  "name": "Bus stop – Folgaria",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22127,7 +22127,7 @@
  },
  {
   "id": "node/14074572871",
-  "name": "Fermata bus – Folgaria",
+  "name": "Bus stop – Folgaria",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22140,7 +22140,7 @@
  },
  {
   "id": "node/14101644007",
-  "name": "Fermata bus – San Giovanni di Fassa - Sèn Jan",
+  "name": "Bus stop – San Giovanni di Fassa - Sèn Jan",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -22270,7 +22270,7 @@
  },
  {
   "id": "node/14202414961",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -22283,7 +22283,7 @@
  },
  {
   "id": "node/14204578406",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22296,7 +22296,7 @@
  },
  {
   "id": "node/14204748807",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22309,7 +22309,7 @@
  },
  {
   "id": "node/14206111572",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22322,7 +22322,7 @@
  },
  {
   "id": "node/14208315020",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22335,7 +22335,7 @@
  },
  {
   "id": "node/14208353197",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22348,7 +22348,7 @@
  },
  {
   "id": "node/14211956947",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22361,7 +22361,7 @@
  },
  {
   "id": "node/14212237781",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22374,7 +22374,7 @@
  },
  {
   "id": "node/14212237782",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22426,7 +22426,7 @@
  },
  {
   "id": "node/14251427473",
-  "name": "Fermata bus – Vallarsa",
+  "name": "Bus stop – Vallarsa",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22439,7 +22439,7 @@
  },
  {
   "id": "node/14268184237",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -22452,7 +22452,7 @@
  },
  {
   "id": "node/14270840327",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22530,7 +22530,7 @@
  },
  {
   "id": "node/14333386010",
-  "name": "Fermata bus – Trambileno",
+  "name": "Bus stop – Trambileno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -22543,7 +22543,7 @@
  },
  {
   "id": "node/14363298950",
-  "name": "Fermata bus – Ala",
+  "name": "Bus stop – Ala",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22556,7 +22556,7 @@
  },
  {
   "id": "node/14363298955",
-  "name": "Fermata bus – Ala",
+  "name": "Bus stop – Ala",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -22647,7 +22647,7 @@
  },
  {
   "id": "node/1455130467",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -22660,7 +22660,7 @@
  },
  {
   "id": "node/1455130468",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -22673,7 +22673,7 @@
  },
  {
   "id": "node/1455130477",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -22686,7 +22686,7 @@
  },
  {
   "id": "node/1455130478",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -22920,7 +22920,7 @@
  },
  {
   "id": "node/1584746016",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -22933,7 +22933,7 @@
  },
  {
   "id": "node/1584746017",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -22959,7 +22959,7 @@
  },
  {
   "id": "node/1584746022",
-  "name": "Stazione impianto – Soraga di Fassa",
+  "name": "Lift station – Soraga di Fassa",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -22972,7 +22972,7 @@
  },
  {
   "id": "node/1584746023",
-  "name": "Stazione impianto – Soraga di Fassa",
+  "name": "Lift station – Soraga di Fassa",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -23271,7 +23271,7 @@
  },
  {
   "id": "node/1620985501",
-  "name": "Fermata bus – Borgo Valsugana",
+  "name": "Bus stop – Borgo Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -23284,7 +23284,7 @@
  },
  {
   "id": "node/1620985512",
-  "name": "Fermata bus – Borgo Valsugana",
+  "name": "Bus stop – Borgo Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -23362,7 +23362,7 @@
  },
  {
   "id": "node/1644770416",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -23583,7 +23583,7 @@
  },
  {
   "id": "node/1717098647",
-  "name": "Fermata bus – Romeno",
+  "name": "Bus stop – Romeno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -23661,7 +23661,7 @@
  },
  {
   "id": "node/1721009241",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -23674,7 +23674,7 @@
  },
  {
   "id": "node/1721009259",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -23869,7 +23869,7 @@
  },
  {
   "id": "node/1797510257",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -23882,7 +23882,7 @@
  },
  {
   "id": "node/1797510602",
-  "name": "Stazione impianto – Pellizzano",
+  "name": "Lift station – Pellizzano",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -23895,7 +23895,7 @@
  },
  {
   "id": "node/1797512169",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -23908,7 +23908,7 @@
  },
  {
   "id": "node/1797512254",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -24025,7 +24025,7 @@
  },
  {
   "id": "node/1805481692",
-  "name": "Fermata bus – Caldes",
+  "name": "Bus stop – Caldes",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -24051,7 +24051,7 @@
  },
  {
   "id": "node/1805481814",
-  "name": "Fermata bus – Caldes",
+  "name": "Bus stop – Caldes",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -24090,7 +24090,7 @@
  },
  {
   "id": "node/1805481879",
-  "name": "Fermata bus – Caldes",
+  "name": "Bus stop – Caldes",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -24168,7 +24168,7 @@
  },
  {
   "id": "node/1825438408",
-  "name": "Fermata bus – Sover",
+  "name": "Bus stop – Sover",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -24233,7 +24233,7 @@
  },
  {
   "id": "node/1843578610",
-  "name": "Fermata bus – Vermiglio",
+  "name": "Bus stop – Vermiglio",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -24376,7 +24376,7 @@
  },
  {
   "id": "node/1852004589",
-  "name": "Fermata bus – Commezzadura",
+  "name": "Bus stop – Commezzadura",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -24428,7 +24428,7 @@
  },
  {
   "id": "node/1852004596",
-  "name": "Fermata bus – Dimaro Folgarida",
+  "name": "Bus stop – Dimaro Folgarida",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -24441,7 +24441,7 @@
  },
  {
   "id": "node/1852004599",
-  "name": "Fermata bus – Dimaro Folgarida",
+  "name": "Bus stop – Dimaro Folgarida",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -24519,7 +24519,7 @@
  },
  {
   "id": "node/1860714147",
-  "name": "Fermata bus – Sagron Mis",
+  "name": "Bus stop – Sagron Mis",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -24753,7 +24753,7 @@
  },
  {
   "id": "node/1915292992",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -24766,7 +24766,7 @@
  },
  {
   "id": "node/1915292993",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -24779,7 +24779,7 @@
  },
  {
   "id": "node/1925994064",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -24870,7 +24870,7 @@
  },
  {
   "id": "node/1979135620",
-  "name": "Stazione impianto – Brentonico",
+  "name": "Lift station – Brentonico",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -24883,7 +24883,7 @@
  },
  {
   "id": "node/1979135638",
-  "name": "Stazione impianto – Brentonico",
+  "name": "Lift station – Brentonico",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -24896,7 +24896,7 @@
  },
  {
   "id": "node/1984744015",
-  "name": "Fermata bus – Caldonazzo",
+  "name": "Bus stop – Caldonazzo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -25169,7 +25169,7 @@
  },
  {
   "id": "node/2079120829",
-  "name": "Fermata bus – Lavis",
+  "name": "Bus stop – Lavis",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -25182,7 +25182,7 @@
  },
  {
   "id": "node/2079120845",
-  "name": "Fermata bus – Lavis",
+  "name": "Bus stop – Lavis",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -25260,7 +25260,7 @@
  },
  {
   "id": "node/2079120999",
-  "name": "Fermata bus – Lavis",
+  "name": "Bus stop – Lavis",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -25377,7 +25377,7 @@
  },
  {
   "id": "node/2079122087",
-  "name": "Fermata bus – Lavis",
+  "name": "Bus stop – Lavis",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -25416,7 +25416,7 @@
  },
  {
   "id": "node/2079122222",
-  "name": "Fermata bus – Giovo",
+  "name": "Bus stop – Giovo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -25637,7 +25637,7 @@
  },
  {
   "id": "node/2113094078",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -25650,7 +25650,7 @@
  },
  {
   "id": "node/2134781471",
-  "name": "Stazione impianto – Tesero",
+  "name": "Lift station – Tesero",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -25663,7 +25663,7 @@
  },
  {
   "id": "node/2134781487",
-  "name": "Stazione impianto – Tesero",
+  "name": "Lift station – Tesero",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -25858,7 +25858,7 @@
  },
  {
   "id": "node/2184360775",
-  "name": "Fermata bus – Campitello di Fassa",
+  "name": "Bus stop – Campitello di Fassa",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -25923,7 +25923,7 @@
  },
  {
   "id": "node/2205632304",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -25936,7 +25936,7 @@
  },
  {
   "id": "node/2205632313",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -25949,7 +25949,7 @@
  },
  {
   "id": "node/2208361801",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -26209,7 +26209,7 @@
  },
  {
   "id": "node/2258477135",
-  "name": "Fermata bus – Sover",
+  "name": "Bus stop – Sover",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -26300,7 +26300,7 @@
  },
  {
   "id": "node/2258853958",
-  "name": "Fermata bus – Segonzano",
+  "name": "Bus stop – Segonzano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -28406,7 +28406,7 @@
  },
  {
   "id": "node/2364540646",
-  "name": "Fermata bus – Andalo",
+  "name": "Bus stop – Andalo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -28419,7 +28419,7 @@
  },
  {
   "id": "node/2364540863",
-  "name": "Fermata bus – Andalo",
+  "name": "Bus stop – Andalo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -28432,7 +28432,7 @@
  },
  {
   "id": "node/2364540864",
-  "name": "Fermata bus – Andalo",
+  "name": "Bus stop – Andalo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -28445,7 +28445,7 @@
  },
  {
   "id": "node/2364540874",
-  "name": "Fermata bus – Andalo",
+  "name": "Bus stop – Andalo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -28458,7 +28458,7 @@
  },
  {
   "id": "node/2364540920",
-  "name": "Fermata bus – Andalo",
+  "name": "Bus stop – Andalo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -28536,7 +28536,7 @@
  },
  {
   "id": "node/2379112105",
-  "name": "Fermata bus – Telve",
+  "name": "Bus stop – Telve",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -28601,7 +28601,7 @@
  },
  {
   "id": "node/2386995629",
-  "name": "Fermata bus – Porte di Rendena",
+  "name": "Bus stop – Porte di Rendena",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -28887,7 +28887,7 @@
  },
  {
   "id": "node/2425308480",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -28900,7 +28900,7 @@
  },
  {
   "id": "node/2425308481",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -28913,7 +28913,7 @@
  },
  {
   "id": "node/2429895941",
-  "name": "Fermata bus – Dimaro Folgarida",
+  "name": "Bus stop – Dimaro Folgarida",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -29472,7 +29472,7 @@
  },
  {
   "id": "node/2533894103",
-  "name": "Fermata bus – Grigno",
+  "name": "Bus stop – Grigno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -29797,7 +29797,7 @@
  },
  {
   "id": "node/2639418116",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -29810,7 +29810,7 @@
  },
  {
   "id": "node/2639418128",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -29823,7 +29823,7 @@
  },
  {
   "id": "node/2639418134",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -29992,7 +29992,7 @@
  },
  {
   "id": "node/268256654",
-  "name": "Fermata bus – Valdaone",
+  "name": "Bus stop – Valdaone",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -30395,7 +30395,7 @@
  },
  {
   "id": "node/2779013760",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -30629,7 +30629,7 @@
  },
  {
   "id": "node/2802284347",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -30681,7 +30681,7 @@
  },
  {
   "id": "node/2825433067",
-  "name": "Stazione impianto – Lusérn - Luserna",
+  "name": "Lift station – Lusérn - Luserna",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -30694,7 +30694,7 @@
  },
  {
   "id": "node/2825433073",
-  "name": "Stazione impianto – Lusérn - Luserna",
+  "name": "Lift station – Lusérn - Luserna",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -30850,7 +30850,7 @@
  },
  {
   "id": "node/2884967027",
-  "name": "Fermata bus – Mori",
+  "name": "Bus stop – Mori",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -31006,7 +31006,7 @@
  },
  {
   "id": "node/2888959472",
-  "name": "Fermata bus – Vallarsa",
+  "name": "Bus stop – Vallarsa",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -31292,7 +31292,7 @@
  },
  {
   "id": "node/293119523",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -31344,7 +31344,7 @@
  },
  {
   "id": "node/2965251848",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -31448,7 +31448,7 @@
  },
  {
   "id": "node/298176069",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -31500,7 +31500,7 @@
  },
  {
   "id": "node/298987990",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -31695,7 +31695,7 @@
  },
  {
   "id": "node/303839443",
-  "name": "Fermata bus – Ziano di Fiemme",
+  "name": "Bus stop – Ziano di Fiemme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -32046,7 +32046,7 @@
  },
  {
   "id": "node/307127775",
-  "name": "Fermata bus – San Giovanni di Fassa - Sèn Jan",
+  "name": "Bus stop – San Giovanni di Fassa - Sèn Jan",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -32124,7 +32124,7 @@
  },
  {
   "id": "node/309505681",
-  "name": "Stazione impianto – Vallelaghi",
+  "name": "Lift station – Vallelaghi",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32410,7 +32410,7 @@
  },
  {
   "id": "node/3134305964",
-  "name": "Fermata bus – Sant'Orsola Terme",
+  "name": "Bus stop – Sant'Orsola Terme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -32436,7 +32436,7 @@
  },
  {
   "id": "node/3182485641",
-  "name": "Stazione impianto – Terragnolo",
+  "name": "Lift station – Terragnolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32449,7 +32449,7 @@
  },
  {
   "id": "node/3182485642",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32683,7 +32683,7 @@
  },
  {
   "id": "node/3299570449",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32735,7 +32735,7 @@
  },
  {
   "id": "node/3324429041",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32748,7 +32748,7 @@
  },
  {
   "id": "node/3324429042",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32761,7 +32761,7 @@
  },
  {
   "id": "node/3324434032",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32774,7 +32774,7 @@
  },
  {
   "id": "node/3324434033",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32787,7 +32787,7 @@
  },
  {
   "id": "node/3324640810",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32800,7 +32800,7 @@
  },
  {
   "id": "node/3324640811",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32813,7 +32813,7 @@
  },
  {
   "id": "node/3326359002",
-  "name": "Stazione impianto – Campitello di Fassa",
+  "name": "Lift station – Campitello di Fassa",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32826,7 +32826,7 @@
  },
  {
   "id": "node/3326359003",
-  "name": "Stazione impianto – Campitello di Fassa",
+  "name": "Lift station – Campitello di Fassa",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32865,7 +32865,7 @@
  },
  {
   "id": "node/3326375781",
-  "name": "Stazione impianto – Campitello di Fassa",
+  "name": "Lift station – Campitello di Fassa",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32878,7 +32878,7 @@
  },
  {
   "id": "node/3326375782",
-  "name": "Stazione impianto – Campitello di Fassa",
+  "name": "Lift station – Campitello di Fassa",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32917,7 +32917,7 @@
  },
  {
   "id": "node/3335389940",
-  "name": "Stazione impianto – Castello Tesino",
+  "name": "Lift station – Castello Tesino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32930,7 +32930,7 @@
  },
  {
   "id": "node/3335389941",
-  "name": "Stazione impianto – Castello Tesino",
+  "name": "Lift station – Castello Tesino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32943,7 +32943,7 @@
  },
  {
   "id": "node/3335411044",
-  "name": "Stazione impianto – Levico Terme",
+  "name": "Lift station – Levico Terme",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32956,7 +32956,7 @@
  },
  {
   "id": "node/3335411045",
-  "name": "Stazione impianto – Levico Terme",
+  "name": "Lift station – Levico Terme",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32969,7 +32969,7 @@
  },
  {
   "id": "node/3337225730",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32982,7 +32982,7 @@
  },
  {
   "id": "node/3337225731",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -32995,7 +32995,7 @@
  },
  {
   "id": "node/3337225732",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33008,7 +33008,7 @@
  },
  {
   "id": "node/3337225733",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33021,7 +33021,7 @@
  },
  {
   "id": "node/3337233021",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33034,7 +33034,7 @@
  },
  {
   "id": "node/3337233022",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33073,7 +33073,7 @@
  },
  {
   "id": "node/3337235287",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33086,7 +33086,7 @@
  },
  {
   "id": "node/3337235288",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33099,7 +33099,7 @@
  },
  {
   "id": "node/3337235289",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33112,7 +33112,7 @@
  },
  {
   "id": "node/3337235290",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33164,7 +33164,7 @@
  },
  {
   "id": "node/3337261213",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33177,7 +33177,7 @@
  },
  {
   "id": "node/3337261214",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33229,7 +33229,7 @@
  },
  {
   "id": "node/3337285809",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33255,7 +33255,7 @@
  },
  {
   "id": "node/333786223",
-  "name": "Stazione impianto – Mezzana",
+  "name": "Lift station – Mezzana",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33268,7 +33268,7 @@
  },
  {
   "id": "node/333786224",
-  "name": "Stazione impianto – Mezzana",
+  "name": "Lift station – Mezzana",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -33710,7 +33710,7 @@
  },
  {
   "id": "node/354914985",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -34009,7 +34009,7 @@
  },
  {
   "id": "node/3699718130",
-  "name": "Fermata bus – Madruzzo",
+  "name": "Bus stop – Madruzzo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34061,7 +34061,7 @@
  },
  {
   "id": "node/3755035015",
-  "name": "Fermata bus – Borgo Valsugana",
+  "name": "Bus stop – Borgo Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34074,7 +34074,7 @@
  },
  {
   "id": "node/3755140335",
-  "name": "Fermata bus – Castel Ivano",
+  "name": "Bus stop – Castel Ivano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34100,7 +34100,7 @@
  },
  {
   "id": "node/3755140374",
-  "name": "Fermata bus – Castel Ivano",
+  "name": "Bus stop – Castel Ivano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34126,7 +34126,7 @@
  },
  {
   "id": "node/3761993189",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -34139,7 +34139,7 @@
  },
  {
   "id": "node/3777449128",
-  "name": "Fermata bus – Vallelaghi",
+  "name": "Bus stop – Vallelaghi",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -34282,7 +34282,7 @@
  },
  {
   "id": "node/387881896",
-  "name": "Fermata bus – Mezzocorona",
+  "name": "Bus stop – Mezzocorona",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -34295,7 +34295,7 @@
  },
  {
   "id": "node/387882476",
-  "name": "Fermata bus – Mezzocorona",
+  "name": "Bus stop – Mezzocorona",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -34360,7 +34360,7 @@
  },
  {
   "id": "node/391926970",
-  "name": "Stazione impianto – Cavareno",
+  "name": "Lift station – Cavareno",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -34477,7 +34477,7 @@
  },
  {
   "id": "node/3937760710",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34503,7 +34503,7 @@
  },
  {
   "id": "node/3937983213",
-  "name": "Fermata bus – Baselga di Piné",
+  "name": "Bus stop – Baselga di Piné",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -34555,7 +34555,7 @@
  },
  {
   "id": "node/3980937522",
-  "name": "Fermata bus – Porte di Rendena",
+  "name": "Bus stop – Porte di Rendena",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34620,7 +34620,7 @@
  },
  {
   "id": "node/3986849653",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -34711,7 +34711,7 @@
  },
  {
   "id": "node/3995345067",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34724,7 +34724,7 @@
  },
  {
   "id": "node/3995345068",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34763,7 +34763,7 @@
  },
  {
   "id": "node/4003293716",
-  "name": "Fermata bus – Riva del Garda",
+  "name": "Bus stop – Riva del Garda",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -34776,7 +34776,7 @@
  },
  {
   "id": "node/4003293721",
-  "name": "Fermata bus – Riva del Garda",
+  "name": "Bus stop – Riva del Garda",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -34802,7 +34802,7 @@
  },
  {
   "id": "node/4019735627",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -34880,7 +34880,7 @@
  },
  {
   "id": "node/409504868",
-  "name": "Fermata bus – Villa Lagarina",
+  "name": "Bus stop – Villa Lagarina",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34893,7 +34893,7 @@
  },
  {
   "id": "node/409504869",
-  "name": "Fermata bus – Villa Lagarina",
+  "name": "Bus stop – Villa Lagarina",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -34906,7 +34906,7 @@
  },
  {
   "id": "node/411789747",
-  "name": "Fermata bus – Sant'Orsola Terme",
+  "name": "Bus stop – Sant'Orsola Terme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -35166,7 +35166,7 @@
  },
  {
   "id": "node/4165972588",
-  "name": "Fermata bus – Ton",
+  "name": "Bus stop – Ton",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -35231,7 +35231,7 @@
  },
  {
   "id": "node/417675826",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -35244,7 +35244,7 @@
  },
  {
   "id": "node/417675981",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -35257,7 +35257,7 @@
  },
  {
   "id": "node/417676057",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -35270,7 +35270,7 @@
  },
  {
   "id": "node/417676122",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -35283,7 +35283,7 @@
  },
  {
   "id": "node/417680263",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -35413,7 +35413,7 @@
  },
  {
   "id": "node/4232530610",
-  "name": "Fermata bus – Mezzolombardo",
+  "name": "Bus stop – Mezzolombardo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -35504,7 +35504,7 @@
  },
  {
   "id": "node/426311670",
-  "name": "Autostazione – Molveno",
+  "name": "Bus station – Molveno",
   "category": "bus_station",
   "transportMode": "bus",
   "hasShelter": null,
@@ -35517,7 +35517,7 @@
  },
  {
   "id": "node/426311676",
-  "name": "Stazione impianto – Molveno",
+  "name": "Lift station – Molveno",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -35530,7 +35530,7 @@
  },
  {
   "id": "node/426311678",
-  "name": "Stazione impianto – Molveno",
+  "name": "Lift station – Molveno",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -35608,7 +35608,7 @@
  },
  {
   "id": "node/426311734",
-  "name": "Fermata bus – Fai della Paganella",
+  "name": "Bus stop – Fai della Paganella",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -35725,7 +35725,7 @@
  },
  {
   "id": "node/427524186",
-  "name": "Fermata bus – Dro",
+  "name": "Bus stop – Dro",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -35790,7 +35790,7 @@
  },
  {
   "id": "node/427524199",
-  "name": "Fermata bus – Comano Terme",
+  "name": "Bus stop – Comano Terme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -36076,7 +36076,7 @@
  },
  {
   "id": "node/429880760",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -36089,7 +36089,7 @@
  },
  {
   "id": "node/429880762",
-  "name": "Stazione impianto – Peio",
+  "name": "Lift station – Peio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -36375,7 +36375,7 @@
  },
  {
   "id": "node/433997547",
-  "name": "Autostazione – Fai della Paganella",
+  "name": "Bus station – Fai della Paganella",
   "category": "bus_station",
   "transportMode": "bus",
   "hasShelter": null,
@@ -36427,7 +36427,7 @@
  },
  {
   "id": "node/434133584",
-  "name": "Fermata bus – Fai della Paganella",
+  "name": "Bus stop – Fai della Paganella",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -36440,7 +36440,7 @@
  },
  {
   "id": "node/434133585",
-  "name": "Fermata bus – Fai della Paganella",
+  "name": "Bus stop – Fai della Paganella",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -36713,7 +36713,7 @@
  },
  {
   "id": "node/4428970625",
-  "name": "Fermata bus – Civezzano",
+  "name": "Bus stop – Civezzano",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -36804,7 +36804,7 @@
  },
  {
   "id": "node/446335576",
-  "name": "Fermata bus – San Michele all'Adige",
+  "name": "Bus stop – San Michele all'Adige",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -36882,7 +36882,7 @@
  },
  {
   "id": "node/4512583156",
-  "name": "Fermata bus – Rabbi",
+  "name": "Bus stop – Rabbi",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -37090,7 +37090,7 @@
  },
  {
   "id": "node/4679361438",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -37428,7 +37428,7 @@
  },
  {
   "id": "node/473883394",
-  "name": "Fermata bus – Roveré della Luna",
+  "name": "Bus stop – Roveré della Luna",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -37753,7 +37753,7 @@
  },
  {
   "id": "node/5076888953",
-  "name": "Fermata bus – Predaia",
+  "name": "Bus stop – Predaia",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -37766,7 +37766,7 @@
  },
  {
   "id": "node/5081243966",
-  "name": "Fermata bus – Predaia",
+  "name": "Bus stop – Predaia",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -37779,7 +37779,7 @@
  },
  {
   "id": "node/5111592738",
-  "name": "Fermata bus – Mori",
+  "name": "Bus stop – Mori",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -38000,7 +38000,7 @@
  },
  {
   "id": "node/5214706770",
-  "name": "Fermata bus – Ospedaletto",
+  "name": "Bus stop – Ospedaletto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -38117,7 +38117,7 @@
  },
  {
   "id": "node/529896069",
-  "name": "Stazione impianto – Dimaro Folgarida",
+  "name": "Lift station – Dimaro Folgarida",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -38130,7 +38130,7 @@
  },
  {
   "id": "node/529896106",
-  "name": "Stazione impianto – Dimaro Folgarida",
+  "name": "Lift station – Dimaro Folgarida",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -38273,7 +38273,7 @@
  },
  {
   "id": "node/5310613724",
-  "name": "Fermata bus – Bieno",
+  "name": "Bus stop – Bieno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -38286,7 +38286,7 @@
  },
  {
   "id": "node/5330179705",
-  "name": "Fermata bus – Caldonazzo",
+  "name": "Bus stop – Caldonazzo",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -39014,7 +39014,7 @@
  },
  {
   "id": "node/5630570201",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -39027,7 +39027,7 @@
  },
  {
   "id": "node/5630570203",
-  "name": "Autostazione – Vermiglio",
+  "name": "Bus station – Vermiglio",
   "category": "bus_station",
   "transportMode": "bus",
   "hasShelter": null,
@@ -39040,7 +39040,7 @@
  },
  {
   "id": "node/5630570204",
-  "name": "Autostazione – Vermiglio",
+  "name": "Bus station – Vermiglio",
   "category": "bus_station",
   "transportMode": "bus",
   "hasShelter": null,
@@ -39092,7 +39092,7 @@
  },
  {
   "id": "node/5652437209",
-  "name": "Stazione impianto – Trento",
+  "name": "Lift station – Trento",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -39105,7 +39105,7 @@
  },
  {
   "id": "node/5652437212",
-  "name": "Stazione impianto – Trento",
+  "name": "Lift station – Trento",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -39482,7 +39482,7 @@
  },
  {
   "id": "node/5968593351",
-  "name": "Fermata bus – Bleggio Superiore",
+  "name": "Bus stop – Bleggio Superiore",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -40002,7 +40002,7 @@
  },
  {
   "id": "node/6128814086",
-  "name": "Stazione impianto – Ruffré-Mendola",
+  "name": "Lift station – Ruffré-Mendola",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -40015,7 +40015,7 @@
  },
  {
   "id": "node/6128814095",
-  "name": "Stazione impianto – Ruffré-Mendola",
+  "name": "Lift station – Ruffré-Mendola",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -40613,7 +40613,7 @@
  },
  {
   "id": "node/6268737685",
-  "name": "Fermata bus – Dimaro Folgarida",
+  "name": "Bus stop – Dimaro Folgarida",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -40847,7 +40847,7 @@
  },
  {
   "id": "node/6341429184",
-  "name": "Fermata bus – Mezzana",
+  "name": "Bus stop – Mezzana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -40912,7 +40912,7 @@
  },
  {
   "id": "node/6479014591",
-  "name": "Fermata bus – Predaia",
+  "name": "Bus stop – Predaia",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -41133,7 +41133,7 @@
  },
  {
   "id": "node/648492437",
-  "name": "Stazione impianto – Dimaro Folgarida",
+  "name": "Lift station – Dimaro Folgarida",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -41172,7 +41172,7 @@
  },
  {
   "id": "node/648510019",
-  "name": "Stazione impianto – Dimaro Folgarida",
+  "name": "Lift station – Dimaro Folgarida",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -41510,7 +41510,7 @@
  },
  {
   "id": "node/663551034",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -41536,7 +41536,7 @@
  },
  {
   "id": "node/663551037",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -41549,7 +41549,7 @@
  },
  {
   "id": "node/663551038",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -41562,7 +41562,7 @@
  },
  {
   "id": "node/663551044",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -41575,7 +41575,7 @@
  },
  {
   "id": "node/663551049",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -41588,7 +41588,7 @@
  },
  {
   "id": "node/663551050",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -41601,7 +41601,7 @@
  },
  {
   "id": "node/663551051",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -42095,7 +42095,7 @@
  },
  {
   "id": "node/6704376046",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -42108,7 +42108,7 @@
  },
  {
   "id": "node/6704376047",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -42186,7 +42186,7 @@
  },
  {
   "id": "node/6724656582",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -42199,7 +42199,7 @@
  },
  {
   "id": "node/6724656583",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -42563,7 +42563,7 @@
  },
  {
   "id": "node/6838249589",
-  "name": "Stazione impianto – Predazzo",
+  "name": "Lift station – Predazzo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -42940,7 +42940,7 @@
  },
  {
   "id": "node/7028509608",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -42953,7 +42953,7 @@
  },
  {
   "id": "node/7028509609",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -42979,7 +42979,7 @@
  },
  {
   "id": "node/7040367110",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -42992,7 +42992,7 @@
  },
  {
   "id": "node/7040367111",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -43031,7 +43031,7 @@
  },
  {
   "id": "node/7115269885",
-  "name": "Autostazione – San Giovanni di Fassa - Sèn Jan",
+  "name": "Bus station – San Giovanni di Fassa - Sèn Jan",
   "category": "bus_station",
   "transportMode": "bus",
   "hasShelter": null,
@@ -43174,7 +43174,7 @@
  },
  {
   "id": "node/721665847",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43200,7 +43200,7 @@
  },
  {
   "id": "node/721666042",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43213,7 +43213,7 @@
  },
  {
   "id": "node/721666111",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43239,7 +43239,7 @@
  },
  {
   "id": "node/721666303",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43252,7 +43252,7 @@
  },
  {
   "id": "node/721666636",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43265,7 +43265,7 @@
  },
  {
   "id": "node/721666982",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43291,7 +43291,7 @@
  },
  {
   "id": "node/722216073",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43304,7 +43304,7 @@
  },
  {
   "id": "node/722216169",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43499,7 +43499,7 @@
  },
  {
   "id": "node/758777421",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43512,7 +43512,7 @@
  },
  {
   "id": "node/758778067",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -43980,7 +43980,7 @@
  },
  {
   "id": "node/7707609979",
-  "name": "Stazione impianto – Campitello di Fassa",
+  "name": "Lift station – Campitello di Fassa",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44175,7 +44175,7 @@
  },
  {
   "id": "node/7978916152",
-  "name": "Fermata bus – Tenno",
+  "name": "Bus stop – Tenno",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -44214,7 +44214,7 @@
  },
  {
   "id": "node/8023660872",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -44461,7 +44461,7 @@
  },
  {
   "id": "node/8428535005",
-  "name": "Stazione impianto – Mezzana",
+  "name": "Lift station – Mezzana",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44474,7 +44474,7 @@
  },
  {
   "id": "node/8428535006",
-  "name": "Stazione impianto – Mezzana",
+  "name": "Lift station – Mezzana",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44487,7 +44487,7 @@
  },
  {
   "id": "node/8428535007",
-  "name": "Stazione impianto – Mezzana",
+  "name": "Lift station – Mezzana",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44500,7 +44500,7 @@
  },
  {
   "id": "node/8428535008",
-  "name": "Stazione impianto – Mezzana",
+  "name": "Lift station – Mezzana",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44513,7 +44513,7 @@
  },
  {
   "id": "node/8428553654",
-  "name": "Stazione impianto – Commezzadura",
+  "name": "Lift station – Commezzadura",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44526,7 +44526,7 @@
  },
  {
   "id": "node/8428553655",
-  "name": "Stazione impianto – Commezzadura",
+  "name": "Lift station – Commezzadura",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44552,7 +44552,7 @@
  },
  {
   "id": "node/8435731658",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -44578,7 +44578,7 @@
  },
  {
   "id": "node/8438552028",
-  "name": "Fermata bus – Rovereto",
+  "name": "Bus stop – Rovereto",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -44695,7 +44695,7 @@
  },
  {
   "id": "node/849318216",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44708,7 +44708,7 @@
  },
  {
   "id": "node/849318223",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44916,7 +44916,7 @@
  },
  {
   "id": "node/8645421829",
-  "name": "Stazione impianto – Predazzo",
+  "name": "Lift station – Predazzo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44929,7 +44929,7 @@
  },
  {
   "id": "node/8651664154",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -44942,7 +44942,7 @@
  },
  {
   "id": "node/8651664155",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -45202,7 +45202,7 @@
  },
  {
   "id": "node/8850306343",
-  "name": "Fermata bus – Ledro",
+  "name": "Bus stop – Ledro",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -45215,7 +45215,7 @@
  },
  {
   "id": "node/8851211577",
-  "name": "Fermata bus – Ledro",
+  "name": "Bus stop – Ledro",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -45540,7 +45540,7 @@
  },
  {
   "id": "node/900878288",
-  "name": "Fermata bus – Canazei",
+  "name": "Bus stop – Canazei",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -45696,7 +45696,7 @@
  },
  {
   "id": "node/9121823206",
-  "name": "Fermata bus – Arco",
+  "name": "Bus stop – Arco",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -45709,7 +45709,7 @@
  },
  {
   "id": "node/918934508",
-  "name": "Fermata bus – Terre d'Adige",
+  "name": "Bus stop – Terre d'Adige",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -45995,7 +45995,7 @@
  },
  {
   "id": "node/940214013",
-  "name": "Fermata bus – Mezzocorona",
+  "name": "Bus stop – Mezzocorona",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -46034,7 +46034,7 @@
  },
  {
   "id": "node/9448199551",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -46177,7 +46177,7 @@
  },
  {
   "id": "node/9502995796",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -46190,7 +46190,7 @@
  },
  {
   "id": "node/9502995797",
-  "name": "Stazione impianto – San Giovanni di Fassa - Sèn Jan",
+  "name": "Lift station – San Giovanni di Fassa - Sèn Jan",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -46385,7 +46385,7 @@
  },
  {
   "id": "node/961403467",
-  "name": "Fermata bus – Levico Terme",
+  "name": "Bus stop – Levico Terme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -46398,7 +46398,7 @@
  },
  {
   "id": "node/961403478",
-  "name": "Fermata bus – Levico Terme",
+  "name": "Bus stop – Levico Terme",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -46554,7 +46554,7 @@
  },
  {
   "id": "node/963751144",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -46580,7 +46580,7 @@
  },
  {
   "id": "node/963753237",
-  "name": "Fermata bus – Pergine Valsugana",
+  "name": "Bus stop – Pergine Valsugana",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -46723,7 +46723,7 @@
  },
  {
   "id": "node/972488356",
-  "name": "Fermata bus – Mezzocorona",
+  "name": "Bus stop – Mezzocorona",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -46736,7 +46736,7 @@
  },
  {
   "id": "node/972488357",
-  "name": "Fermata bus – Roveré della Luna",
+  "name": "Bus stop – Roveré della Luna",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -46762,7 +46762,7 @@
  },
  {
   "id": "node/9732243414",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -46775,7 +46775,7 @@
  },
  {
   "id": "node/9732243415",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": null,
@@ -46944,7 +46944,7 @@
  },
  {
   "id": "node/9797141418",
-  "name": "Fermata bus – Mezzocorona",
+  "name": "Bus stop – Mezzocorona",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -47087,7 +47087,7 @@
  },
  {
   "id": "node/983375146",
-  "name": "Stazione impianto – Canazei",
+  "name": "Lift station – Canazei",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47139,7 +47139,7 @@
  },
  {
   "id": "node/983446321",
-  "name": "Stazione impianto – Canazei",
+  "name": "Lift station – Canazei",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47152,7 +47152,7 @@
  },
  {
   "id": "node/983446323",
-  "name": "Stazione impianto – Canazei",
+  "name": "Lift station – Canazei",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47295,7 +47295,7 @@
  },
  {
   "id": "node/9865553257",
-  "name": "Fermata bus – Trento",
+  "name": "Bus stop – Trento",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -47308,7 +47308,7 @@
  },
  {
   "id": "node/9865901778",
-  "name": "Fermata bus – Riva del Garda",
+  "name": "Bus stop – Riva del Garda",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -47347,7 +47347,7 @@
  },
  {
   "id": "node/9871789609",
-  "name": "Fermata bus – Riva del Garda",
+  "name": "Bus stop – Riva del Garda",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -47399,7 +47399,7 @@
  },
  {
   "id": "node/9880484181",
-  "name": "Fermata bus – Riva del Garda",
+  "name": "Bus stop – Riva del Garda",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -47438,7 +47438,7 @@
  },
  {
   "id": "node/9893427891",
-  "name": "Stazione impianto – Predazzo",
+  "name": "Lift station – Predazzo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47451,7 +47451,7 @@
  },
  {
   "id": "node/9894439099",
-  "name": "Fermata bus – Riva del Garda",
+  "name": "Bus stop – Riva del Garda",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": false,
@@ -47724,7 +47724,7 @@
  },
  {
   "id": "node/9965550095",
-  "name": "Fermata bus – Stenico",
+  "name": "Bus stop – Stenico",
   "category": "bus_stop",
   "transportMode": "bus",
   "hasShelter": true,
@@ -47789,7 +47789,7 @@
  },
  {
   "id": "way/103118869",
-  "name": "Stazione impianto – Andalo",
+  "name": "Lift station – Andalo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47802,7 +47802,7 @@
  },
  {
   "id": "way/1084287012",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47815,7 +47815,7 @@
  },
  {
   "id": "way/1084287013",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47828,7 +47828,7 @@
  },
  {
   "id": "way/1084287014",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47841,7 +47841,7 @@
  },
  {
   "id": "way/1084287015",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47854,7 +47854,7 @@
  },
  {
   "id": "way/120195064",
-  "name": "Stazione impianto – Moena",
+  "name": "Lift station – Moena",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47867,7 +47867,7 @@
  },
  {
   "id": "way/1223810999",
-  "name": "Stazione impianto – Molveno",
+  "name": "Lift station – Molveno",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47880,7 +47880,7 @@
  },
  {
   "id": "way/1223811000",
-  "name": "Stazione impianto – Molveno",
+  "name": "Lift station – Molveno",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47893,7 +47893,7 @@
  },
  {
   "id": "way/1252972364",
-  "name": "Stazione impianto – Andalo",
+  "name": "Lift station – Andalo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47906,7 +47906,7 @@
  },
  {
   "id": "way/1252972365",
-  "name": "Stazione impianto – Andalo",
+  "name": "Lift station – Andalo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47919,7 +47919,7 @@
  },
  {
   "id": "way/1252972366",
-  "name": "Stazione impianto – Andalo",
+  "name": "Lift station – Andalo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47932,7 +47932,7 @@
  },
  {
   "id": "way/128666996",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47945,7 +47945,7 @@
  },
  {
   "id": "way/128666997",
-  "name": "Stazione impianto – Terragnolo",
+  "name": "Lift station – Terragnolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47958,7 +47958,7 @@
  },
  {
   "id": "way/137884858",
-  "name": "Stazione impianto – Molveno",
+  "name": "Lift station – Molveno",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47971,7 +47971,7 @@
  },
  {
   "id": "way/139159176",
-  "name": "Stazione impianto – Molveno",
+  "name": "Lift station – Molveno",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -47997,7 +47997,7 @@
  },
  {
   "id": "way/144884237",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48010,7 +48010,7 @@
  },
  {
   "id": "way/1474857981",
-  "name": "Autostazione – Trento",
+  "name": "Bus station – Trento",
   "category": "bus_station",
   "transportMode": "bus",
   "hasShelter": null,
@@ -48036,7 +48036,7 @@
  },
  {
   "id": "way/1567992905",
-  "name": "Autostazione – Mori",
+  "name": "Bus station – Mori",
   "category": "bus_station",
   "transportMode": "bus",
   "hasShelter": null,
@@ -48062,7 +48062,7 @@
  },
  {
   "id": "way/162602688",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48075,7 +48075,7 @@
  },
  {
   "id": "way/191076109",
-  "name": "Stazione impianto – Vallelaghi",
+  "name": "Lift station – Vallelaghi",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48088,7 +48088,7 @@
  },
  {
   "id": "way/191076111",
-  "name": "Stazione impianto – Vallelaghi",
+  "name": "Lift station – Vallelaghi",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48101,7 +48101,7 @@
  },
  {
   "id": "way/191077758",
-  "name": "Stazione impianto – Vallelaghi",
+  "name": "Lift station – Vallelaghi",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48114,7 +48114,7 @@
  },
  {
   "id": "way/191078021",
-  "name": "Stazione impianto – Andalo",
+  "name": "Lift station – Andalo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48127,7 +48127,7 @@
  },
  {
   "id": "way/191080007",
-  "name": "Stazione impianto – Vallelaghi",
+  "name": "Lift station – Vallelaghi",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48140,7 +48140,7 @@
  },
  {
   "id": "way/191101960",
-  "name": "Stazione impianto – Fai della Paganella",
+  "name": "Lift station – Fai della Paganella",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48153,7 +48153,7 @@
  },
  {
   "id": "way/191101962",
-  "name": "Stazione impianto – Fai della Paganella",
+  "name": "Lift station – Fai della Paganella",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48166,7 +48166,7 @@
  },
  {
   "id": "way/191101964",
-  "name": "Stazione impianto – Fai della Paganella",
+  "name": "Lift station – Fai della Paganella",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48192,7 +48192,7 @@
  },
  {
   "id": "way/223679393",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48205,7 +48205,7 @@
  },
  {
   "id": "way/223679398",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48231,7 +48231,7 @@
  },
  {
   "id": "way/233164960",
-  "name": "Stazione impianto – Valdaone",
+  "name": "Lift station – Valdaone",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48244,7 +48244,7 @@
  },
  {
   "id": "way/242496873",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48257,7 +48257,7 @@
  },
  {
   "id": "way/242496879",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48270,7 +48270,7 @@
  },
  {
   "id": "way/244423380",
-  "name": "Stazione – Avio",
+  "name": "Station – Avio",
   "category": "train_station",
   "transportMode": "train",
   "hasShelter": null,
@@ -48283,7 +48283,7 @@
  },
  {
   "id": "way/251393796",
-  "name": "Stazione impianto – Spiazzo",
+  "name": "Lift station – Spiazzo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48309,7 +48309,7 @@
  },
  {
   "id": "way/30409327",
-  "name": "Stazione – Caldes",
+  "name": "Station – Caldes",
   "category": "train_station",
   "transportMode": "train",
   "hasShelter": null,
@@ -48335,7 +48335,7 @@
  },
  {
   "id": "way/347990817",
-  "name": "Stazione impianto – Pieve Tesino",
+  "name": "Lift station – Pieve Tesino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48348,7 +48348,7 @@
  },
  {
   "id": "way/355326942",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48361,7 +48361,7 @@
  },
  {
   "id": "way/364308784",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48374,7 +48374,7 @@
  },
  {
   "id": "way/364308785",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48387,7 +48387,7 @@
  },
  {
   "id": "way/369510357",
-  "name": "Stazione impianto – Giustino",
+  "name": "Lift station – Giustino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48413,7 +48413,7 @@
  },
  {
   "id": "way/378752742",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48426,7 +48426,7 @@
  },
  {
   "id": "way/399234982",
-  "name": "Stazione – Ala",
+  "name": "Station – Ala",
   "category": "train_station",
   "transportMode": "train",
   "hasShelter": null,
@@ -48439,7 +48439,7 @@
  },
  {
   "id": "way/432386095",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48491,7 +48491,7 @@
  },
  {
   "id": "way/561699266",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48504,7 +48504,7 @@
  },
  {
   "id": "way/561699268",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48517,7 +48517,7 @@
  },
  {
   "id": "way/58779165",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48530,7 +48530,7 @@
  },
  {
   "id": "way/58780468",
-  "name": "Stazione impianto – Cavalese",
+  "name": "Lift station – Cavalese",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48569,7 +48569,7 @@
  },
  {
   "id": "way/66087744",
-  "name": "Stazione impianto – Trento",
+  "name": "Lift station – Trento",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48582,7 +48582,7 @@
  },
  {
   "id": "way/66087771",
-  "name": "Stazione impianto – Trento",
+  "name": "Lift station – Trento",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48595,7 +48595,7 @@
  },
  {
   "id": "way/662321159",
-  "name": "Stazione impianto – Dimaro Folgarida",
+  "name": "Lift station – Dimaro Folgarida",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48608,7 +48608,7 @@
  },
  {
   "id": "way/662321160",
-  "name": "Stazione impianto – Dimaro Folgarida",
+  "name": "Lift station – Dimaro Folgarida",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48621,7 +48621,7 @@
  },
  {
   "id": "way/662367215",
-  "name": "Stazione impianto – Dimaro Folgarida",
+  "name": "Lift station – Dimaro Folgarida",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48634,7 +48634,7 @@
  },
  {
   "id": "way/67092712",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48647,7 +48647,7 @@
  },
  {
   "id": "way/67104718",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48660,7 +48660,7 @@
  },
  {
   "id": "way/67104722",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48673,7 +48673,7 @@
  },
  {
   "id": "way/67106497",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48686,7 +48686,7 @@
  },
  {
   "id": "way/67220306",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48712,7 +48712,7 @@
  },
  {
   "id": "way/71376310",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48725,7 +48725,7 @@
  },
  {
   "id": "way/71376311",
-  "name": "Stazione impianto – Folgaria",
+  "name": "Lift station – Folgaria",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48751,7 +48751,7 @@
  },
  {
   "id": "way/71393319",
-  "name": "Stazione impianto – Andalo",
+  "name": "Lift station – Andalo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48764,7 +48764,7 @@
  },
  {
   "id": "way/71393335",
-  "name": "Stazione impianto – Vallelaghi",
+  "name": "Lift station – Vallelaghi",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48790,7 +48790,7 @@
  },
  {
   "id": "way/74948209",
-  "name": "Stazione – Ala",
+  "name": "Station – Ala",
   "category": "train_station",
   "transportMode": "train",
   "hasShelter": null,
@@ -48816,7 +48816,7 @@
  },
  {
   "id": "way/81084034",
-  "name": "Stazione impianto – Primiero San Martino di Castrozza",
+  "name": "Lift station – Primiero San Martino di Castrozza",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48829,7 +48829,7 @@
  },
  {
   "id": "way/823434783",
-  "name": "Stazione impianto – Spiazzo",
+  "name": "Lift station – Spiazzo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48842,7 +48842,7 @@
  },
  {
   "id": "way/82897611",
-  "name": "Stazione impianto – Valdaone",
+  "name": "Lift station – Valdaone",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48894,7 +48894,7 @@
  },
  {
   "id": "way/88059907",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48907,7 +48907,7 @@
  },
  {
   "id": "way/88073966",
-  "name": "Stazione impianto – Tre Ville",
+  "name": "Lift station – Tre Ville",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48933,7 +48933,7 @@
  },
  {
   "id": "way/88207687",
-  "name": "Stazione impianto – Brentonico",
+  "name": "Lift station – Brentonico",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48946,7 +48946,7 @@
  },
  {
   "id": "way/88207698",
-  "name": "Stazione impianto – Brentonico",
+  "name": "Lift station – Brentonico",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48959,7 +48959,7 @@
  },
  {
   "id": "way/88207700",
-  "name": "Stazione impianto – Brentonico",
+  "name": "Lift station – Brentonico",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48972,7 +48972,7 @@
  },
  {
   "id": "way/88208503",
-  "name": "Stazione impianto – Pinzolo",
+  "name": "Lift station – Pinzolo",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48985,7 +48985,7 @@
  },
  {
   "id": "way/88208504",
-  "name": "Stazione impianto – Commezzadura",
+  "name": "Lift station – Commezzadura",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -48998,7 +48998,7 @@
  },
  {
   "id": "way/88208505",
-  "name": "Stazione impianto – Commezzadura",
+  "name": "Lift station – Commezzadura",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49011,7 +49011,7 @@
  },
  {
   "id": "way/88208507",
-  "name": "Stazione impianto – Commezzadura",
+  "name": "Lift station – Commezzadura",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49024,7 +49024,7 @@
  },
  {
   "id": "way/88208509",
-  "name": "Stazione impianto – Commezzadura",
+  "name": "Lift station – Commezzadura",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49037,7 +49037,7 @@
  },
  {
   "id": "way/88223773",
-  "name": "Stazione impianto – Mezzana",
+  "name": "Lift station – Mezzana",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49063,7 +49063,7 @@
  },
  {
   "id": "way/92289730",
-  "name": "Stazione impianto – Castello Tesino",
+  "name": "Lift station – Castello Tesino",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49076,7 +49076,7 @@
  },
  {
   "id": "way/93669973",
-  "name": "Stazione impianto – Trento",
+  "name": "Lift station – Trento",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49089,7 +49089,7 @@
  },
  {
   "id": "way/93670059",
-  "name": "Stazione impianto – Trento",
+  "name": "Lift station – Trento",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49102,7 +49102,7 @@
  },
  {
   "id": "way/93670075",
-  "name": "Stazione impianto – Trento",
+  "name": "Lift station – Trento",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49115,7 +49115,7 @@
  },
  {
   "id": "way/93670079",
-  "name": "Stazione impianto – Trento",
+  "name": "Lift station – Trento",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49128,7 +49128,7 @@
  },
  {
   "id": "way/95616957",
-  "name": "Stazione impianto – Vermiglio",
+  "name": "Lift station – Vermiglio",
   "category": "lift_station",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -49141,7 +49141,7 @@
  },
  {
   "id": "way/99498213",
-  "name": "Stazione – Avio",
+  "name": "Station – Avio",
   "category": "train_station",
   "transportMode": "train",
   "hasShelter": null,
@@ -50467,7 +50467,7 @@
  },
  {
   "id": "way/326850880",
-  "name": "Impianto – Castello Tesino",
+  "name": "Lift – Castello Tesino",
   "category": "chair_lift",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -50558,7 +50558,7 @@
  },
  {
   "id": "way/347990818",
-  "name": "Impianto – Pieve Tesino",
+  "name": "Lift – Pieve Tesino",
   "category": "cable_car",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -51247,7 +51247,7 @@
  },
  {
   "id": "way/561699260",
-  "name": "Impianto – Pinzolo",
+  "name": "Lift – Pinzolo",
   "category": "lift_unknown",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -51260,7 +51260,7 @@
  },
  {
   "id": "way/561699267",
-  "name": "Impianto – Pinzolo",
+  "name": "Lift – Pinzolo",
   "category": "lift_unknown",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -51351,7 +51351,7 @@
  },
  {
   "id": "way/654013767",
-  "name": "Impianto – Ruffré-Mendola",
+  "name": "Lift – Ruffré-Mendola",
   "category": "chair_lift",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -51572,7 +51572,7 @@
  },
  {
   "id": "way/92289728",
-  "name": "Impianto – Castello Tesino",
+  "name": "Lift – Castello Tesino",
   "category": "chair_lift",
   "transportMode": "aerialway",
   "hasShelter": null,
@@ -51585,7 +51585,7 @@
  },
  {
   "id": "way/92289742",
-  "name": "Impianto – Castello Tesino",
+  "name": "Lift – Castello Tesino",
   "category": "chair_lift",
   "transportMode": "aerialway",
   "hasShelter": null,

@@ -107,7 +107,7 @@ A natural or cultural point of interest that a route reaches or passes by. Built
 | Field | Type | Filled | Values | Meaning |
 |---|---|---|---|---|
 | `id` | string | 100% | e.g. `node/10004194015` | identifying attribute: `{osm type}/{osm id}` (e.g. `way/123`); ISTAT code for municipalities and the province; `via_ferrata/<slug>` for via ferrata rebuilt from several ways. It becomes the entity URI |
-| `name` | string | 100% | e.g. `Punto panoramico – Pergine Valsugana` | label; unnamed objects get a generated label `{type} – {municipality}` |
+| `name` | string | 100% | e.g. `Viewpoint – Pergine Valsugana` | label; unnamed objects get a generated label `{type} – {municipality}` |
 | `category` | string | 100% | e.g. `viewpoint` | the subtype of the entity (see the values) |
 | `landmarkType` | string | 100% | `cultural` 4910, `natural` 4613 | `natural` or `cultural` |
 | `areaKm2` | float | 2% | 0.0 – 367.1768 | area (lakes, glaciers) |
@@ -141,7 +141,7 @@ A service along the way. Built from: water_points, rest_areas, guideposts, touri
 | Field | Type | Filled | Values | Meaning |
 |---|---|---|---|---|
 | `id` | string | 100% | e.g. `node/10121476469` | identifying attribute: `{osm type}/{osm id}` (e.g. `way/123`); ISTAT code for municipalities and the province; `via_ferrata/<slug>` for via ferrata rebuilt from several ways. It becomes the entity URI |
-| `name` | string | 100% | e.g. `Riparo – Segonzano` | label; unnamed objects get a generated label `{type} – {municipality}` |
+| `name` | string | 100% | e.g. `Emergency shelter – Segonzano` | label; unnamed objects get a generated label `{type} – {municipality}` |
 | `category` | string | 100% | `parking` 5556, `water_point` 3950, `guidepost` 1352, `emergency_shelter` 351, `rest_area` 268, `tourist_info` 105 | the subtype of the entity (see the values) |
 | `providesDrinkingWater` | boolean | 34% | `True` 3931, `False` 10 | drinkable water (water points) |
 | `elevationM` | int | 100% | 64 – 2897 | elevation in metres |
@@ -175,7 +175,7 @@ A starting point of routes that can be reached: route endpoints merged within 10
 | Field | Type | Filled | Values | Meaning |
 |---|---|---|---|---|
 | `id` | string | 100% | e.g. `trailhead/45.69602_10.97546` | identifying attribute: `trailhead/{lat}_{lon}` of its position (5 decimals) |
-| `name` | string | 100% | e.g. `Partenza sentieri – Ala` | label: the name of an OSM trailhead, else `Partenza – ` + the name of the nearest named stop, hut or car park, else `Partenza sentieri – {municipality}` |
+| `name` | string | 100% | e.g. `Trailhead – Ala` | label: the name of an OSM trailhead, else `Partenza – ` + the name of the nearest named stop, hut or car park, else `Partenza sentieri – {municipality}` |
 | `category` | string | 100% | `trailhead` 1043 | always `trailhead` |
 | `routeIds` | list | 100% | e.g. `["relation/11304214"]` | routes that start or end here (→ routes.id): relation startsAt |
 | `parkingIds` | list | 100% | e.g. `["way/825488257"]` | public car parks within 300 m, nearest first (→ facilities.id) |
