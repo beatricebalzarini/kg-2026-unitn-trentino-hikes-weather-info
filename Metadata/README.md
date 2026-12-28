@@ -27,7 +27,7 @@ Raw exports not used as a source, and why: `data/clean/unused_sources.md`.
 | 11 entity files, `data/entities/*.json` (one per entity type), with geometry files `*.geojson` | `data/entities/SCHEMA.md` (every field: type, fill rate, values, meaning; references between files; generated from the data), `data/entities/README.md` (files, counts, conventions) |
 | Trailheads (derived) and car parks | `decisions.md` (D13), `data/clean/parking.md` |
 | Derived Route attributes | `decisions.md` (D7-D11: rules, options, limits), `data/entities/derived_validation.json` (parameters, check of the duration formula, counts) |
-| ER model | `ER-model.md`, `ER-diagram.mmd` |
+| ER model | `ER-model.md`, `ER-diagram-phase1.mmd` |
 
 ## Provenance and reproducibility
 

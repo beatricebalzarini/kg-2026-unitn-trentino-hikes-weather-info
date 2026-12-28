@@ -15,7 +15,7 @@ Scope: Phase 1 (Purpose Definition, information gathering): OSM data, plus the e
 | Intermediate cleaned files (one per source) + one `.md` per file | `data/clean/` |
 | **Final entity files** (one per ER entity type) | `data/entities/` |
 | Elevation model and weather cache (downloaded, not in git) | `data/dem/`, `data/weather/` |
-| ER model (description, Mermaid diagram) | `ER-model.md`, `ER-diagram.mmd` |
+| ER model (description, Mermaid diagram) | `ER-model.md`, `ER-diagram-phase1.mmd` |
 | Decision log | `decisions.md` |
 | Report source (Phase 1 section) | `PDEF.tex` (not in git: the report is edited on Overleaf) |
 
@@ -264,6 +264,6 @@ It runs 23 steps in order (several scripts read the outputs of the previous ones
 | Elevation enrichment | `data/entities/dem.md` |
 | Weather (source, rules, thresholds, limits) | `data/entities/weather.md`, `data/entities/weather_manifest.json` |
 | Which attributes the entity files keep, derived attributes | `decisions.md` |
-| ER model, CQ coverage | `ER-model.md`, `ER-diagram.mmd` |
+| ER model, CQ coverage | `ER-model.md`, `ER-diagram-phase1.mmd` |
 | Raw exports | `data/raw/<name>.md` |
 | Sources not used | `data/clean/unused_sources.md` |

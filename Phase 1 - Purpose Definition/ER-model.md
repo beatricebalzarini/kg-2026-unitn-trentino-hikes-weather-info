@@ -2,7 +2,7 @@
 
 First (graphical) version of the KG structure: entity types (ETypes), their attributes and the relationships between them, derived from the personas, scenarios and competency questions in the project report (final list: 19 CQs, 18 after CQ12 was withdrawn in Phase 2, L4) and aligned with the data in `data/entities/` (2026-11-30).
 
-**Diagram:** [`ER-diagram.mmd`](ER-diagram.mmd) (Mermaid). It is the only copy of the diagram code.
+**Diagram:** [`ER-diagram-phase1.mmd`](ER-diagram-phase1.mmd) (Mermaid). It is the only copy of the diagram code.
 
 | Colour | Focus | ETypes |
 |---|---|---|

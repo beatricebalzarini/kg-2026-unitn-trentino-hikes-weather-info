@@ -26,7 +26,7 @@ Inside Phase 1:
 | Scripts (entry point `run_all.py`) | `cleaning/` |
 | Cleaned files, one `.md` each | `data/clean/` |
 | **Entity files of the KG** (one per entity type) and their schema | `data/entities/`, `data/entities/SCHEMA.md` |
-| ER model | `ER-model.md`, `ER-diagram.mmd` |
+| ER model | `ER-model.md`, `ER-diagram-phase1.mmd` |
 | Decisions | `decisions.md` |
 
 ## How to rebuild the data
