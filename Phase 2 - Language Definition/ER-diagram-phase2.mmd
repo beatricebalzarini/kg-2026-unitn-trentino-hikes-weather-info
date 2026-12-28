@@ -1,5 +1,5 @@
 %% Final ER model of the Trentino hikes KG, after the Language Definition phase (vocabulary terms, camelCase).
-%% Differences from the Purpose Definition diagram (Phase 1 - Purpose Definition/ER-diagram.mmd), see decisions.md L3-L13:
+%% Differences from the Purpose Definition diagram (Phase 1 - Purpose Definition/ER-diagram.mmd), see decisions.md L3-L16:
 %%  - distanceKm, hasGoodWeather, hasFrost removed; relation `near` merged into `nearTo`; `passesBy` also for Hospitality (instead of Route nearTo Hospitality);
 %%  - new terms: wikidataId, osmId and the 4 provenance terms (forwardDurationSource, backwardDurationSource, pavedSurfaceSource, surfaceSource);
 %%  - viaFerrataScale is an integer (no +/- modifiers).
@@ -8,17 +8,17 @@
 erDiagram
     ROUTE }o--|{ SEGMENT : hasSegment
     ROUTE }o--o{ LANDMARK : passesBy
-    ROUTE }o--o{ FACILITY : passesBy
+    ROUTE }o--o{ TRAILFACILITY : passesBy
     ROUTE }o--o{ HOSPITALITY : passesBy
     ROUTE }o--o{ TRAILHEAD : startsAt
-    TRAILHEAD }o--o{ FACILITY : nearTo
+    TRAILHEAD }o--o{ TRAILFACILITY : nearTo
     TRAILHEAD }o--o{ TRANSPORT : nearTo
     TRAILHEAD }o--o{ HOSPITALITY : nearTo
     TRAILHEAD }o--|| MUNICIPALITY : locatedIn
     ROUTE }o--|{ MUNICIPALITY : crosses
     LANDMARK }o--|{ MUNICIPALITY : locatedIn
     HOSPITALITY }o--|| MUNICIPALITY : locatedIn
-    FACILITY }o--|| MUNICIPALITY : locatedIn
+    TRAILFACILITY }o--|| MUNICIPALITY : locatedIn
     TRANSPORT }o--|| MUNICIPALITY : locatedIn
     MUNICIPALITY }|--|| PROVINCE : partOf
     WEATHERPOINT ||--|| MUNICIPALITY : locatedIn
@@ -39,12 +39,12 @@ erDiagram
         string backwardDurationSource
         int elevationGainM
         int elevationLossM
-        int maximumElevationM
-        int minimumElevationM
+        int maxElevationM
+        int minElevationM
         point startPoint
         point endPoint
         boolean isLoop
-        float slope95thPercentilePercent
+        float slopePct
         float pavedSurfacePct
         string pavedSurfaceSource
         boolean strollerSuitable
@@ -88,7 +88,7 @@ erDiagram
         float longitude
         string wikidataId
     }
-    FACILITY {
+    TRAILFACILITY {
         string id
         string name
         string category
@@ -166,4 +166,4 @@ erDiagram
 
     class LANDMARK,MUNICIPALITY,PROVINCE,COMMON_LEGEND common
     class ROUTE,HOSPITALITY,TRANSPORT,WEATHEROBSERVATION,CORE_LEGEND core
-    class SEGMENT,FACILITY,TRAILHEAD,WEATHERPOINT,CONTEXTUAL_LEGEND contextual
+    class SEGMENT,TRAILFACILITY,TRAILHEAD,WEATHERPOINT,CONTEXTUAL_LEGEND contextual

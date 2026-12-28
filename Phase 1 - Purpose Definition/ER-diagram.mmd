@@ -1,20 +1,21 @@
 %% ER model of the Trentino hikes KG. Companion of ER-model.md (attributes, relationships, CQ coverage).
 %% Provenance fields (*_source, paved_tagged_pct) are left out of the diagram to keep it compact: see ER-model.md.
+%% State at the end of Phase 1: distance_km, good_weather, frost and the relation near were removed in Phase 2 (see ../Phase 2 - Language Definition/ER-diagram-phase2.mmd).
 %% Colours = focus (see the legend boxes): blue = Common; green = Core; red = Contextual.
 erDiagram
     ROUTE }o--|{ SEGMENT : hasSegment
     ROUTE }o--o{ LANDMARK : passesBy
-    ROUTE }o--o{ FACILITY : passesBy
+    ROUTE }o--o{ TRAILFACILITY : passesBy
     ROUTE }o--o{ HOSPITALITY : nearTo
     ROUTE }o--o{ TRAILHEAD : startsAt
-    TRAILHEAD }o--o{ FACILITY : near
+    TRAILHEAD }o--o{ TRAILFACILITY : near
     TRAILHEAD }o--o{ TRANSPORT : near
     TRAILHEAD }o--o{ HOSPITALITY : near
     TRAILHEAD }o--|| MUNICIPALITY : locatedIn
     ROUTE }o--|{ MUNICIPALITY : crosses
     LANDMARK }o--|{ MUNICIPALITY : locatedIn
     HOSPITALITY }o--|| MUNICIPALITY : locatedIn
-    FACILITY }o--|| MUNICIPALITY : locatedIn
+    TRAILFACILITY }o--|| MUNICIPALITY : locatedIn
     TRANSPORT }o--|| MUNICIPALITY : locatedIn
     MUNICIPALITY }|--|| PROVINCE : partOf
     WEATHERPOINT ||--|| MUNICIPALITY : locatedIn
@@ -29,6 +30,7 @@ erDiagram
         string via_ferrata_scale
         int mtb_scale
         float length_km
+        float distance_km
         int duration_forward_min
         int duration_backward_min
         int ascent_m
@@ -75,7 +77,7 @@ erDiagram
         float lat
         float lon
     }
-    FACILITY {
+    TRAILFACILITY {
         string id
         string name
         string category
@@ -144,4 +146,4 @@ erDiagram
 
     class LANDMARK,MUNICIPALITY,PROVINCE,COMMON_LEGEND common
     class ROUTE,HOSPITALITY,TRANSPORT,WEATHEROBSERVATION,CORE_LEGEND core
-    class SEGMENT,FACILITY,TRAILHEAD,WEATHERPOINT,CONTEXTUAL_LEGEND contextual
+    class SEGMENT,TRAILFACILITY,TRAILHEAD,WEATHERPOINT,CONTEXTUAL_LEGEND contextual

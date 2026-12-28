@@ -27,10 +27,13 @@ routes,ascent_source,,drop,"provenance field removed (D4, L11): no CQ needs it, 
 routes,descent_source,,drop,"provenance field removed (D4, L11): no CQ needs it, documented in data/clean and Phase 1"
 routes,ele_from_m,,drop,not a term of the vocabulary (L6) / no relation (D5)
 routes,ele_to_m,,drop,not a term of the vocabulary (L6) / no relation (D5)
-routes,ele_max_m,maximumElevationM,rename,vocabulary term
-routes,ele_min_m,minimumElevationM,rename,vocabulary term
+routes,ele_max_m,maxElevationM,rename,"vocabulary term (name aligned with the report, L16)"
+routes,maximumElevationM,maxElevationM,rename,alias: name used by the data before L16 (keeps the script idempotent)
+routes,ele_min_m,minElevationM,rename,"vocabulary term (name aligned with the report, L16)"
+routes,minimumElevationM,minElevationM,rename,alias: name used by the data before L16 (keeps the script idempotent)
 routes,ele_source,,drop,"provenance field removed (D4, L11): no CQ needs it, documented in data/clean and Phase 1"
-routes,max_incline_pct,slope95thPercentilePercent,rename,vocabulary term
+routes,max_incline_pct,slopePct,rename,"vocabulary term (name aligned with the report, L16)"
+routes,slope95thPercentilePercent,slopePct,rename,alias: name used by the data before L16 (keeps the script idempotent)
 routes,max_incline_source,,drop,"provenance field removed (D4, L11): no CQ needs it, documented in data/clean and Phase 1"
 routes,paved_pct,pavedSurfacePct,rename,vocabulary term
 routes,paved_tagged_pct,pavedSurfaceSource,derive,"D4, L11: new field derived from paved_tagged_pct: tag if 100, else estimated (null if pavedSurfacePct is null); paved_tagged_pct is then removed"

@@ -66,9 +66,9 @@ A path that can be followed from start to end. Built from: trails, mtb, foot_rou
 | `backwardDurationSource` | string | 91% | `tag` 1092, `estimated` 505 | `tag` or `estimated` |
 | `elevationGainM` | int | 100% | 0 – 18969 | ascent (OSM tag, else DEM; DEM values measured from `startPoint` to `endPoint`) |
 | `elevationLossM` | int | 100% | 0 – 18698 | descent (OSM tag, else DEM; DEM values measured from `startPoint` to `endPoint`) |
-| `maximumElevationM` | int | 100% | 94 – 3717 | highest elevation |
-| `minimumElevationM` | int | 100% | 10 – 2943 | lowest elevation |
-| `slope95thPercentilePercent` | float | 100% | 1.5 – 136.8 | slope of the steepest stretches: 95th percentile of the slope over 100 m windows (DEM, see `dem.md`) |
+| `maxElevationM` | int | 100% | 94 – 3717 | highest elevation |
+| `minElevationM` | int | 100% | 10 – 2943 | lowest elevation |
+| `slopePct` | float | 100% | 1.5 – 136.8 | slope of the steepest stretches: 95th percentile of the slope over 100 m windows (DEM, see `dem.md`) |
 | `pavedSurfacePct` | float | 100% | 0.0 – 100.0 | derived: % of the length that is paved, over the segments with a known surface class (tagged or inferred); null if known on < 90% of the length |
 | `pavedSurfaceSource` | string | 100% | `estimated` 1472, `tag` 281 | `tag` if the surface of the whole route is written in OSM (`pavedTaggedPct` was 100), else `estimated` (D4, L11 in Phase 2 `decisions.md`) |
 | `strollerSuitable` | boolean | 99% | `False` 1734, `True` 10 | derived (D8): false = something known excludes it; true = nothing excludes it, slope <= 10% and surface tagged and suitable everywhere; null = not verified |
